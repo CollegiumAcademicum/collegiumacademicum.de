@@ -32,16 +32,6 @@ big_imgsize = "1800"
   languageName = 'English'
   weight = 2
 
-  [languages.fr]
-  languageName = 'Français'
-  disabled = true
-  weight = 3
-
-  [languages.ru]
-  languageName = 'Русский'
-  disabled = true
-  weight = 4
-
 [imaging]
 quality = 60
 resampleFilter = "lanczos"
