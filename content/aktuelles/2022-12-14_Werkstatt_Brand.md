@@ -5,7 +5,7 @@ date: 2022-12-14
 
 Letzte Woche, am 8. Dezember 2022, hat es in unserem Holzneubau gebrannt.
 Gegen 22 Uhr wurden zwei Mitglieder durch die starke Rauchentwicklung auf das Feuer in der neu eingerichteten
-Werkstatt aufmerksam und verständigten sofort die Feuerwehr. Diese war innerhalb weniger Minuten vor Ort, um den Brand zu löschen. 
+Werkstatt aufmerksam und verständigten sofort die Feuerwehr. Diese war innerhalb weniger Minuten vor Ort, um den Brand zu löschen.
 Die Brandursache ist aktuell unklar und wird noch ermittelt.
 
 Die Werkstatt befindet sich im Erdgeschoss des Gebäudes und verfügt über einen besonders guten Brandschutz.
@@ -22,7 +22,7 @@ Auswirkungen auf den bald bevorstehenden Einzug.
 Die Werkstatt war ein wichtiger Dreh- und Angelpunkt für die laufenden Arbeitseinsätze zum Einbau der Schiebewände,
 der Küchen sowie der Möbel.
 Wir werden nun versuchen unsere Logistik für diese Arbeiten umzuorganisieren, um diese schnellstmöglich wieder aufzunehmen.
-In der Werkstatt selbst müssen voraussichtlich Reparaturen erfolgen. 
+In der Werkstatt selbst müssen voraussichtlich Reparaturen erfolgen.
 
 Auch wenn der Brand ein Rückschlag für unser Projekt ist, sind wir vor allem froh und dankbar, dass niemand verletzt
 wurde und Schlimmeres durch schnelles Handeln verhindert werden konnte.

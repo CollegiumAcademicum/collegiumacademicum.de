@@ -37,10 +37,10 @@ verschiedene Aspekte des Projekts genauer zu informieren, wird es Raum für
 persönliche Gespräche und Austausch geben. Gerne können Sie Freunde und
 Bekannte mitbringen. Wir würden uns sehr über Ihre Teilnahme freuen.
 
-<div class="columns"> 
+<div class="columns">
 	<div id="anfahrt" class="column">
 	{{< img src="map_anfahrt_hospital" alt="Anfahrt zum Spatenstich." attr="Maurice Frank" />}}
-	</div> 
+	</div>
 	<div class="column">
 <h4 style="text-align:left">Anfahrt</h4>
  	<p>In der Umgebung des US Hospital ist es sehr schwierig einen Parkplatz zu
@@ -55,7 +55,7 @@ Bekannte mitbringen. Wir würden uns sehr über Ihre Teilnahme freuen.
 	Schwetzingen. Von dort aus folgen Sie der B535 bis zur Ausfahrt Leimen/
 	HD-Boxberg / HD-Emmertsgrund und bleiben auf der B3, die direkt am Gelände
 	vorbei führt. </p>
-	</div> 
+	</div>
 </div>
 Am Bahnhof Heidelberg Kirchheim/ Rohrbach gibt es einige Park &
 Ride Parkplätze, dort aus sind es allerdings 20 Minuten Fußweg bis zu unserem

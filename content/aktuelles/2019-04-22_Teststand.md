@@ -29,4 +29,3 @@ oder bei der Planung im Projekt einzubringen, melde dich - wir freuen uns!
 <figure>
 	<img src="/aktuelles/teststand.jpg" alt="Arbeiten am Teststand" />
 </figure>
-

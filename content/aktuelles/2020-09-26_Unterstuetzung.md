@@ -24,7 +24,7 @@ Bodenplatte betoniert, sodass damit die Bodenplatte nun komplett fertig ist und
 das Fundament steht! Eine Besonderheit ist, dass wir Recyclingbeton verwendet
 haben, der möglichst ressourcenschonend ist. Der Beton muss jetzt einen Monat
 aushärten und trocknen. Parallel ist die Vorproduktion im Werk des Holzbauers
-gestartet, sodass es nach dem Aushärten direkt weitergeht. 
+gestartet, sodass es nach dem Aushärten direkt weitergeht.
 
 <div style="display:flex; justify-content:center;">
 	<div style="margin-right: 1em; flex-basis:40%;">
@@ -46,7 +46,7 @@ den Umgang mit einer CNC-Fräse hat, ist in der Werkstatt immer willkommen! Bei
 Interesse melde dich gerne unter der E-Mail-Adresse
 [kontakt@collegiumacademicum.de](mailto:kontakt@collegiumacademicum.de).
 
-#### Altbauten: Das Architekturbüro steht fest 
+#### Altbauten: Das Architekturbüro steht fest
 
 Im Hinblick auf die Sanierung der Bestandsgebäude haben wir uns Ende August mit
 verschiedenen Architekturbüros getroffen. Unsere Wahl fiel auf das Heidelberger
@@ -68,4 +68,4 @@ Direktkredite und Spenden nötig. Diese werden, wie auch beim Neubau, als
 Eigenkapitalersatz für einen größeren Bankkredit fungieren. Bis Ende Oktober
 wollen wir die ersten **450.000 Euro Direktkredite** einsammeln, da wir diese für
 die Beauftragung der ersten Planungsleistungen und den Erwerb der Gebäude
-brauchen. Jeder Beitrag hilft uns weiter! 
+brauchen. Jeder Beitrag hilft uns weiter!

@@ -29,7 +29,7 @@ __öffentlichen Veranstaltungen__ mitgestalten.
   und es sogar bis ins __Fernsehen__
   geschafft:
   [https://collegiumacademicum.de/presse/](https://collegiumacademicum.de/presse/).
-  
+
 - Unser Projektteam ist auf mittlerweile etwa __30 Personen__ gewachsen, die
   sich gemeinsam für bezahlbaren und ökologisch-nachhaltigen Wohnraum und
   kreative Freiräume engagieren.

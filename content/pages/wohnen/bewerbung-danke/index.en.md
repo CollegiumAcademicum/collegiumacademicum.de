@@ -3,7 +3,7 @@ title: "Application sent!"
 novoigl: yes
 ---
 
-Thank you for your application to move into the CA! 
+Thank you for your application to move into the CA!
 
 You should have received a confirmation email at the email address you entered. If you have not received the confirmation email, please contact us at einziehen@collegiumacademicum.de.
 

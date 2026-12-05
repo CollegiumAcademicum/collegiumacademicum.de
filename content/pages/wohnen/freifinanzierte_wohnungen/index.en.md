@@ -103,7 +103,7 @@ Maisonette apartment, Second floor to attic floor
 
 |||
 |--------------------------|------------------------------------------------------------------------|
-|**Montly cold rent**|1910 €|
+|**Monthly cold rent**|1910 €|
 |**Incidental costs**|Expected 510 €|
 
 The apartment is well suited for a bigger group living in a shared apartment.

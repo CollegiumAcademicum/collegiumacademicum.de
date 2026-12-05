@@ -51,7 +51,7 @@ Auch das praktische Tun in unserer Werkstatt soll dabei nicht zu kurz kommen.
         {{< img src="gartenarbeit" alt="Gartenarbeit im CA." attr="CA Projektgruppe" />}}
     </div>
     <div class="column" style="text-align: justify">
-        Unser Ziel ist es, durch vielfältige Formate wie Workshops, Diskussionsabende und Vorträge selbstbestimmtes Lernen zu fördern und Menschen aus verschiedenen Lebensbereichen und Disziplinen Gehör zu verschaffen. 
+        Unser Ziel ist es, durch vielfältige Formate wie Workshops, Diskussionsabende und Vorträge selbstbestimmtes Lernen zu fördern und Menschen aus verschiedenen Lebensbereichen und Disziplinen Gehör zu verschaffen.
     </div>
 </div>
 
@@ -81,7 +81,7 @@ verschiedensten Hintergründen die Möglichkeit haben, sich treffen und austausc
 In Kombination mit der Selbstverwaltung entwickelt sich ein Fundament für nachhaltige, chancenvielfältige und selbstbestimmte Lebensläufe.
 </p>
 
-<div class="color-block">Bildung wird nicht nur als Ausbildung, sondern als Bildung von <em>freien, mündigen Bürger*innen</em> verstanden:</div> 
+<div class="color-block">Bildung wird nicht nur als Ausbildung, sondern als Bildung von <em>freien, mündigen Bürger*innen</em> verstanden:</div>
 
 <div class="columns" style="margin-top: 2em;">
     <div class="column" style="text-align: justify">

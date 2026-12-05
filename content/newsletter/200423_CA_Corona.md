@@ -129,4 +129,3 @@ früher) eine neue Bleibe für ca. 8-10 Personen. Für so viele Menschen? In
 Heidelberg und Umgebung? Klingt ein bisschen verrückt und ist es wohl auch! Sie
 haben eine Idee oder ein Haus bzw. eine größere Wohnung zur Vermietung? Dann
 wenden Sie sich gerne an uns unter [kontakt@collegiumacademicum.de](mailto:kontakt@collegiumacademicum.de).
-

@@ -20,7 +20,7 @@ Eine aktuelle Übersicht über kommende Veranstaltungen bei uns findest du in de
     </a>
 </div>
 
-Datum | Veranstaltung 
--------- | -------- 
+Datum | Veranstaltung
+-------- | --------
 **Februar 2027** |
 12.02. - 14.02. | <a href="https://collegiumacademicum.de/namibia/">Perspektive Widerstand: Namibia</a>

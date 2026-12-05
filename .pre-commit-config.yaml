@@ -18,17 +18,3 @@ repos:
       - id: trailing-whitespace
         args: [--markdown-linebreak-ext=md]
       - id: mixed-line-ending
-
-  - repo: https://github.com/codespell-project/codespell
-    rev: v2.3.0
-    hooks:
-      - id: codespell           # English only: codespell has no German dictionary
-        # Hugo convention here: *.en.* = English, everything else in content/ = German.
-        exclude: |
-          (?x)^(
-            content/(?!.*\.en\.).*|   # German content (no .en. in filename)
-            i18n/de\.toml|
-            static/.*|
-            data/.*
-          )$
-        # args: [-L, word1,word2]  # add English false positives here

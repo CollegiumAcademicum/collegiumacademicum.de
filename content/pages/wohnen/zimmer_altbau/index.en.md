@@ -6,7 +6,7 @@ novoigl: yes
 
 <p style="text-align:justify">
 <div class="notification is-primary">
-<!-- You want to move into one of our rooms in the old building in January 2027? Then apply right here until the 8th of November: 
+<!-- You want to move into one of our rooms in the old building in January 2027? Then apply right here until the 8th of November:
 </div>-->
 
 <!--
@@ -23,12 +23,12 @@ novoigl: yes
 Awesome that you're interested in a room in our old building! We are currently not accepting any further applications for rooms in the old building. The next move-in date is April 1, 2027. You can apply for this from the beginning of January on.
 The application day will take place on the 28th of February. We are looking forward to meeting you!
 
-</div> 
-<!-- <b>We are currently not accepting any further applications for temporary rooms. --> <!-- The next move-in date is October 1, 2025. You can apply for this from the beginning of July on. --> </b> 
+</div>
+<!-- <b>We are currently not accepting any further applications for temporary rooms. --> <!-- The next move-in date is October 1, 2025. You can apply for this from the beginning of July on. --> </b>
 
 Would you like to get a taste of self-administration and live in a sustainable community? Then you've come to the right place here at the ecological and self-managed CA (Collegium Academicum) housing project.
-    
-Our old building combines a variety of living concepts. Our goal is to bring together different living environments and to enable more people to be able to be a part of communal, self-managed living. In addition to six social housing apartments and two independently financed apartments, the old building mainly provides living space for young people who are interested in our project and would like to live communally. 
+
+Our old building combines a variety of living concepts. Our goal is to bring together different living environments and to enable more people to be able to be a part of communal, self-managed living. In addition to six social housing apartments and two independently financed apartments, the old building mainly provides living space for young people who are interested in our project and would like to live communally.
 <!-- up to 50 participants in the falt*r orientation year. As this is currently not fully occupied, we rent out the remaining rooms to people who are interested in our project and would like to live communally. -->
 
 <!-- Since we can not yet know how many participants the orientation year will have in the coming years, these rooms can be terminated by us with 6-week notice to 30.09. of each year if they are needed for the participants of the orientation year falt*r. -->

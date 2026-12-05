@@ -9,7 +9,7 @@ das erste Quartal 2021 liegt bereits fast hinter uns und trotz durchwachsener
 Wetterlage und anhaltender Pandemie ist unser Projekt seit Beginn des Jahres
 weiter gewachsen, so dass wir am Dienstag, den 30.03., ab 15 Uhr unser (digitales)
 Richtfest feiern können! Dazu sind Sie selbstverständlich herzlich eingeladen.
-Alle Details dazu finden Sie unten. 
+Alle Details dazu finden Sie unten.
 
 Im heutigen Newsletter erwarten Sie folgende Themen:
 
@@ -117,4 +117,3 @@ Mit herzlichen Grüßen
 Ihre Projektgruppe des CA  
 
 P.S.: Einblicke in die Arbeit der Projektgruppe finden Sie auch auf Facebook und Instagram
-

@@ -33,12 +33,12 @@ novoigl: yes
 
 <div style="text-align: justify">
 Die Konferenz lud dazu ein, sich mit der Geschichte und Gegenwart der Sahrauis auseinanderzusetzen – mit ihren Kämpfen, Hoffnungen und Stimmen. An drei Tagen entsteht ein Raum des Zuhörens, des Austauschs und der Solidarität, in dem Wissen, Kultur und gelebte Erfahrung miteinander in Dialog treten.
-Inhaltlich führte das Programm von den historischen Wurzeln des Konflikts um die Westsahara bis zu aktuellen politischen, gesellschaftlichen und menschlichen Fragen: Wie leben die Menschen in den Lagern? Welche Formen des Widerstands und der Selbstbestimmung entstehen unter Besatzung? Welche Verantwortung trägt Europa – politisch, wirtschaftlich, moralisch? Und welche Wege eröffnen sich für gemeinsames Handeln? 
+Inhaltlich führte das Programm von den historischen Wurzeln des Konflikts um die Westsahara bis zu aktuellen politischen, gesellschaftlichen und menschlichen Fragen: Wie leben die Menschen in den Lagern? Welche Formen des Widerstands und der Selbstbestimmung entstehen unter Besatzung? Welche Verantwortung trägt Europa – politisch, wirtschaftlich, moralisch? Und welche Wege eröffnen sich für gemeinsames Handeln?
 Es gab verschiedene Formate und Zugänge:
 
-- Panels, Lesungen und Gespräche eröffneten Perspektiven von Aktivist\*innen, Jurist\*innen, Künstler\*innen und Journalist\*innen – aus den Lagern, den besetzten Gebieten und der Diaspora.     
+- Panels, Lesungen und Gespräche eröffneten Perspektiven von Aktivist\*innen, Jurist\*innen, Künstler\*innen und Journalist\*innen – aus den Lagern, den besetzten Gebieten und der Diaspora.    
 - Workshops schafften Raum für eigenes Engagement und konkrete Solidarität.
-- Kulturprogramm am Abend: Film und Musik brachten Stimmen und Geschichten auf andere Weise zum Klingen – berührend, eindrücklich und verbindend.     
+- Kulturprogramm am Abend: Film und Musik brachten Stimmen und Geschichten auf andere Weise zum Klingen – berührend, eindrücklich und verbindend.    
 - Gemeinsame Mahlzeiten und offene Runden luden ein, Beziehungen zu knüpfen und den Austausch fortzusetzen. 
 - Der gemeinsame Abschluss mit Kundgebung, Musik und Redebeiträgen setzte ein Zeichen für Sichtbarkeit, für Zusammenhalt, für Hoffnung.
 
@@ -136,7 +136,7 @@ runden wir den Tag inhaltlich ab.
 
 <b>20:00 – 21:30 Uhr</b>: Podiumsdiskussion – Internationale Verantwortung
 
-- Was ist die Rolle Deutschlands, der EU und der UN im Bezug auf die Westsahara? Wo liegt die Verantwortung? Gemeinsam wollen wir uns vor allem auch fragen: Was muss sich ändern in der Politik, um eine befreite Westsahara zu erreichen? Es diskutieren: **Buhari Lehbib, Judith Tavakoli und Khadja Bedati**. 
+- Was ist die Rolle Deutschlands, der EU und der UN im Bezug auf die Westsahara? Wo liegt die Verantwortung? Gemeinsam wollen wir uns vor allem auch fragen: Was muss sich ändern in der Politik, um eine befreite Westsahara zu erreichen? Es diskutieren: **Buhari Lehbib, Judith Tavakoli und Khadja Bedati**.
 
 <div class="video-wrapper">
 <iframe width="560" height="315" src="https://www.youtube.com/embed/Lchi3nDkAa8?si=mjDRy3PSqivoqTAU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
@@ -251,7 +251,7 @@ Tagungs-Orga
 Deutsch
 <br><br>
 <b>Beschreibung:</b><br>
-In diesem Workshop wollen wir gemeinsam eine Kampagne für Klimagerechtigkeit planen. Marokko erhält seit Jahren internationale Aufmerksamkeit aufgrund seines guten Rangs im Klimaschutz-Ranking CCPI, an dessen Entwicklung die deutsche NGO Germanwatch beteiligt ist (siehe z. B. hier: <a href="https://fair-economics.de/marokko-belegt-den-neunten-platz-im-weltweiten-climate-performance-index/">Artikel: 
+In diesem Workshop wollen wir gemeinsam eine Kampagne für Klimagerechtigkeit planen. Marokko erhält seit Jahren internationale Aufmerksamkeit aufgrund seines guten Rangs im Klimaschutz-Ranking CCPI, an dessen Entwicklung die deutsche NGO Germanwatch beteiligt ist (siehe z. B. hier: <a href="https://fair-economics.de/marokko-belegt-den-neunten-platz-im-weltweiten-climate-performance-index/">Artikel:
 Marokko belegt den neunten Platz im weltweiten Climate Performance Index
 </a>). In dem CCPI-Bericht und der medialen Rezeption wird jedoch nicht erwähnt, dass dies maßgeblich auf den Ausbau erneuerbarer Energien in den besetzten Gebieten der Westsahara zurückzuführen ist. Marokko präsentiert sich weltweit als Klimaschutzheld und verpasst seiner fünfzigjährigen völkerrechtswidrigen Besatzung nahezu unbemerkt einen grünen Anstrich. Eine der dreistesten Greenwashing-Aktionen, die es je gab. Europäische Klimaschutz-NGOs merken nichts davon und machen bisher mit.
 <br>
@@ -461,7 +461,7 @@ Nina Matzik ist seit 2023 bei WSRW Germany aktiv und studiert derzeit im Master 
 <img alt="Portrait Saleh Mustafa" src="Bilder_Kurzbios/speaker_bild_saleh_mustafa.png" width="100%" style="display:block"/>
 </figure>
 <div class="" style="text-align: left">
-Saleh Mustafa ist in den sahrauischen Flüchtlingslagern in Algerien geboren, wo seine Familie nach der Vertreibung aus der Westsahara Zuflucht fand. Er war bis 2014 Vorsitzender des Ausschusses für Außenbeziehungen der sahrauischen Studierendenunion UESARIO. 
+Saleh Mustafa ist in den sahrauischen Flüchtlingslagern in Algerien geboren, wo seine Familie nach der Vertreibung aus der Westsahara Zuflucht fand. Er war bis 2014 Vorsitzender des Ausschusses für Außenbeziehungen der sahrauischen Studierendenunion UESARIO.
 2017 trat er zur Vertretung der Frente Polisario bei der Europäischen Union ein. Seit 2023 ist er stellvertretender Leiter der Vertretung in Deutschland.
 </div>
 </div>

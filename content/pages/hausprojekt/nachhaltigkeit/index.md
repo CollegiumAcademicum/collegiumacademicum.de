@@ -44,7 +44,7 @@ dient das Projekt dem IFEU (Institut für Energie- und Umweltforschung) als Prax
 Einen großen Beitrag zur effizienten, flächensparenden Raumnutzung leisten aber vor allem unsere zahlreichen
 Gemeinschaftsflächen in Alt- und Neubau: eine Aula mit Dachgarten für Veranstaltungen, Multifunktions- und Seminarrräume, Werkstätten und ein als Gemeinschaftsgarten gestalteter Außenbereich stehen nicht nur den
 Bewohner*innen sondern auch der restlichen Zivilgesellschaft offen.
-Insbesondere können diese Räume z. B. von Umwelt- und sozialen Initiativen für größere Veranstaltungen und Netzwerktreffen genutzt werden. 
+Insbesondere können diese Räume z. B. von Umwelt- und sozialen Initiativen für größere Veranstaltungen und Netzwerktreffen genutzt werden.
 Direkt am Karlsruher Platz ist im ehemaligen Pförtnerhaus ein offener Treffpunkt für das Quartier geplant.
 </p>
 

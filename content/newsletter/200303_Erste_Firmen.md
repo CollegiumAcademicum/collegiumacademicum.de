@@ -15,7 +15,7 @@ dürfen, und zu sehen, wie dieser Ort langsam zum Leben erwacht.
 Wenn Sie es nicht erwarten können, das nächste Mal von uns zu hören, hier ein
 kleiner Filmtipp: In der ARTE-Dokumentation „Metropolis – Heidelberg“ über
 Heidelbergs „[Hochkultur und
-Subkultur](https://www.arte.tv/de/videos/093841-004-A/metropolis-heidelberg/)“ 
+Subkultur](https://www.arte.tv/de/videos/093841-004-A/metropolis-heidelberg/)“
 wird über uns berichtet (7:43 – 9:20 min.). Sie finden die Dokumentation in der Arte Mediathek. Zu unseren heutigen
 Themen:
 
@@ -91,7 +91,7 @@ kann sich gerne bei uns melden. Wir freuen uns über jede helfende Hand!
 	</div>
 	<div style="flex-basis:40%;">
 		<img src="/newsletter/erster_selbstgebauter_schreibtisch.jpg" alt="Erster selbstgebauter Schreibtisch" title="Erster selbstgebauter Schreibtisch" width="100%" />
-		<p style="margin-bottom: 0; color: gray">Unser erster selbstgefertigter Schreibtisch</p>		
+		<p style="margin-bottom: 0; color: gray">Unser erster selbstgefertigter Schreibtisch</p>
 	</div>
 </div>
 

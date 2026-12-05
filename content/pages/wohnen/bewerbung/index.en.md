@@ -7,7 +7,7 @@ novoigl: yes
 <form action="/bewerbung/send.php" method="post" accept-charset="utf-8">
 <p>Awesome that you are interested in moving into the CA!
 
-Moving-in is always possible at the beginning of a quarter (January 1, April 1, July 1 and October 1). 
+Moving-in is always possible at the beginning of a quarter (January 1, April 1, July 1 and October 1).
 
 <!--The next possible move-in date is January 1st 2027. If you would like to move in in January, you can apply here <b>until Friday, November 6th 2026, 4 pm</b> at the latest.</p>-->
 
@@ -44,7 +44,7 @@ Unfortunately, we can no longer accept applications for the move-in in January 2
             <i class="icon-mail-alt"></i>
         </span>
     </div>
-</div> 
+</div>
 <div class="field">
     <label class="label" for="phone">Phone number *</label>
   	<div class="control has-icons-left">
@@ -56,10 +56,10 @@ Unfortunately, we can no longer accept applications for the move-in in January 2
 </div>
 -->
 
-<!-- Schutz vor der Benutzung des Formulars mit Computern. Es ist wird nicht angezeigt.-->
+<!-- Prevents the form from being used on computers. It will not be displayed.-->
 <!--
 <div class="field extra-field">
-    <label class="label" for="mail">Please do not enter your email address here.</label>
+    <label class="label" for="mail">Your email address is not requested here; please do not enter anything here.</label>
     <div class="control has-icons-left">
         <input type="email" name="mail" value="" class="input email"
             id="mail" size="55"/>
@@ -179,7 +179,7 @@ Unfortunately, we can no longer accept applications for the move-in in January 2
 </div>
 
 <div class="field">
-    <label class="label" for="children">Do you have childen that live with you?</label>
+    <label class="label" for="children">Do you have children that live with you?</label>
     <div class="control">
         <div class="select">
             <select name="children">
@@ -235,7 +235,7 @@ Unfortunately, we can no longer accept applications for the move-in in January 2
         <input class="input" type="text" placeholder="" maxlength="60" name="rooms_in_altbau">
     </div>
 </div>
--->	
+-->
 
 <!--
 <div class="field">
@@ -265,7 +265,7 @@ Unfortunately, we can no longer accept applications for the move-in in January 2
           <input type="hidden" name="language" value="en">
         <input type="submit" name="submit" value="Submit" class="button is-link" id="submit">
     </div>
-</div> 
+</div>
 
  </form>
  -->

@@ -23,7 +23,7 @@ In einer Zeit, in der Populismus und Rechtsextremismus weltweit auf dem Vormarsc
 
 Im Nordosten Syriens (auf kurdisch "Rojava") entwickelt sich seit über 12 Jahren ein inspirierendes Experiment auf der Basis von Selbstbestimmung, Frauenbefreiung, Rätedemokratie sowie multiethnischem und multireligiösem Zusammenleben. Feminismus, Solidarität und Gerechtigkeit werden hier auf einzigartige Weise gelebt.<br>
 
-Dieses gelebte Experiment, samt seiner Chancen und Herausforderungen, haben wir im Rahmen einer anderthalbtägigen Konferenz näher betrachtet und diskutiert. 
+Dieses gelebte Experiment, samt seiner Chancen und Herausforderungen, haben wir im Rahmen einer anderthalbtägigen Konferenz näher betrachtet und diskutiert.
 </p>
 
 <!--<blockquote>-->
@@ -80,7 +80,7 @@ Samstag, 25.01.2025
 
 
 <b>15:30 Uhr</b>: Workshops
-- Eine Vielzahl an Denkwerkstätten: ob Alltagserfahrungen & Geschichten aus Rojava, Ökologie und Klimawandel, Jineoloji ("Wissenschaft der Frauen"), das transnationale Mediennetzwerk der kurdischen Freiheitsbewegung, Dekolonialismus, Repression von Kurd*innen in Deutschland, Femizide als Kriegsführung - Perspektiven aus der Region Rojava und darüber hinaus wurden selbstkritisch und lebhaft diskutiert, erfahren, reflektiert (mit <b>Ayten Kaplan, Alexander Glasner-Hummel, Kerem Schamberger, Leonie Baumgarten Egemole, Ercan Ayboga, Anja Flach, Jineolojî Netzwerk Deutschland, Women Defend Rojava</b>). 
+- Eine Vielzahl an Denkwerkstätten: ob Alltagserfahrungen & Geschichten aus Rojava, Ökologie und Klimawandel, Jineoloji ("Wissenschaft der Frauen"), das transnationale Mediennetzwerk der kurdischen Freiheitsbewegung, Dekolonialismus, Repression von Kurd*innen in Deutschland, Femizide als Kriegsführung - Perspektiven aus der Region Rojava und darüber hinaus wurden selbstkritisch und lebhaft diskutiert, erfahren, reflektiert (mit <b>Ayten Kaplan, Alexander Glasner-Hummel, Kerem Schamberger, Leonie Baumgarten Egemole, Ercan Ayboga, Anja Flach, Jineolojî Netzwerk Deutschland, Women Defend Rojava</b>).
 
 <b>17:00 Uhr</b>: Pause
 - Kleine Pause mit Kaffee und Kuchen.
@@ -126,7 +126,7 @@ Sonntag, 26.01.2025
 <h3>Ausstellung: Jin Jiyan Azadî – die Errungenschaften der Frauenrevolution</h3>
 
 Die Ausstellung <a href="https://womendefendrojava.net/de/ausstellung-jin-jiyan-azadi-die-errungenschaften-der-frauenrevolution/
-">„Jin Jiyan Azadî – die Errungenschaften der Frauenrevolution“</a> wurde zusammen von Kongra Star (Nord- und Ostsyrien), dem Europakomitee der Stiftung der Freien Frauen Syriens (WJAS) und Women Defend Rojava erarbeitet. Sie wirft mit ihren aussagekräftigen Bildern und Texten einen Blick in die verschiedenen Lebensbereiche, in denen die Frauen der Region ihre selbst verwalteten Strukturen aufgebaut haben. Mit Blick auf 13 Themen erzählen insgesamt 26 Stoffbanner durch kurze, prägnante Texte und großformatige Fotos vom Leben und Wirken der Frauen. 
+">„Jin Jiyan Azadî – die Errungenschaften der Frauenrevolution“</a> wurde zusammen von Kongra Star (Nord- und Ostsyrien), dem Europakomitee der Stiftung der Freien Frauen Syriens (WJAS) und Women Defend Rojava erarbeitet. Sie wirft mit ihren aussagekräftigen Bildern und Texten einen Blick in die verschiedenen Lebensbereiche, in denen die Frauen der Region ihre selbst verwalteten Strukturen aufgebaut haben. Mit Blick auf 13 Themen erzählen insgesamt 26 Stoffbanner durch kurze, prägnante Texte und großformatige Fotos vom Leben und Wirken der Frauen.
 
 <h3>Unsere Gäst*innen</h3>
 
@@ -207,4 +207,3 @@ Die Tagung findet in den Räumlichkeiten des selbstverwalteten Wohnheims Collegi
  </tr>
 </table>
 </figure>
-

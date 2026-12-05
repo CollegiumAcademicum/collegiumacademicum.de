@@ -68,7 +68,7 @@ Wir haben viel darüber diskutiert, wie wir die Bewohner\*innen in einem möglic
 fairen und transparenten Prozess auswählen können. Bis Ende 2020 soll bereits
 ca. die Hälfte der zukünftigen Bewohner\*innenschaft feststehen. Nach einer
 schriftlichen Bewerbung wird es Gruppentreffen und Einzelgespräche geben.
- 
+
 Du hast Interesse und willst informiert werden, sobald es losgeht? Kein Problem!
 Am einfachsten ist es, wenn du Dich in dem „Neue-Bewohner\*innen-Newsletter“
 anmeldest. Das kannst du entweder

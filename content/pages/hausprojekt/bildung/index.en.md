@@ -29,16 +29,16 @@ __For us, education is not a product but a continuous, self-determined, changing
   </ul>
 </ul>  
 
-## How do we want to achieve this? 
+## How do we want to achieve this?
 
-The self-organised tutorial and event programme is also available to interested parties outside the CA. It is intended to reflect the interests of the residents and to deal with current social challenges as well as to offer space for exchange. We strive for a differentiated view beyond our own life horizon, for example, to different scientific disciplines. Practical activities in our workshop play an important role as well. 
+The self-organised tutorial and event programme is also available to interested parties outside the CA. It is intended to reflect the interests of the residents and to deal with current social challenges as well as to offer space for exchange. We strive for a differentiated view beyond our own life horizon, for example, to different scientific disciplines. Practical activities in our workshop play an important role as well.
 
 <div class="columns" style="margin-top: 2em;">
     <div class="column">
         {{< img src="gartenarbeit" alt="Gartenarbeit im CA." attr="CA Projektgruppe" />}}
     </div>
     <div class="column">
-        Our aim is to promote self-determined learning through a variety of formats such as workshops, discussion groups and lectures, and to make people from different walks of life and disciplines heard. 
+        Our aim is to promote self-determined learning through a variety of formats such as workshops, discussion groups and lectures, and to make people from different walks of life and disciplines heard.
     </div>
 </div>
 
@@ -49,7 +49,7 @@ Seminar rooms, workshops, the gatehouse (Pförtnerhäuschen) and the auditorium 
 
 A special feature of our educational concept is the orientation year, which is to start in October 2023: Between school and the next step in education (e.g. vocational training or university studies), young people living communally in the old building of the CA will be enabled to take part in a one-year interdisciplinary educational programme. The critical examination of different disciplines and topics will lay the foundation for a change of perspective and for interdisciplinary, collaborative work.
 
-We can all understand that it can be very overwhelming to already make a plan for your (professional) life directly after school. The world is more complex and interconnected than ever before, and this does not make the decision for the next educational step any easier. It is precisely here that the CA forms a unique opportunity to connect diverse training and life models in a common creative space, where people with different levels and paths of training with diverse backgrounds have the chance to meet and exchange ideas. In combination with self-management, this forms a foundation for sustainable, opportunity-diverse and self-determined lives. 
+We can all understand that it can be very overwhelming to already make a plan for your (professional) life directly after school. The world is more complex and interconnected than ever before, and this does not make the decision for the next educational step any easier. It is precisely here that the CA forms a unique opportunity to connect diverse training and life models in a common creative space, where people with different levels and paths of training with diverse backgrounds have the chance to meet and exchange ideas. In combination with self-management, this forms a foundation for sustainable, opportunity-diverse and self-determined lives.
 
 <div class="color-block">Education is understood not only as training or university study, but as fostering <em>free and active citizenship</em>.</div>
 

@@ -23,7 +23,7 @@ liegt. Vom Bismarckplatz erreichen Sie uns mit der Straßenbahn Linie 23 oder un
 
 Wenn	Sie mit dem Auto anreisen, nehmen Sie von der A5 die Ausfahrt 38 *Heidelberg/Schwetzingen*.
 Von dort aus folgen Sie der B535 bis zur Ausfahrt *Leimen/HD-Boxberg/HD-Emmertsgrund*
-und bleiben auf der B3, die direkt am Gelände vorbei führt. 
+und bleiben auf der B3, die direkt am Gelände vorbei führt.
 Am Bahnhof *Heidelberg-Kirchheim/Rohrbach* gibt es einige Park &
 Ride Parkplätze, dort aus sind es allerdings 20 Minuten Fußweg bis zu unserem
 Gelände.

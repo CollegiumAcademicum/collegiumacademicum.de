@@ -33,7 +33,7 @@ nachhaltigen Nutzung zur Verfügung stellen. Eine Spende an unseren
 eine gute Gelegenheit! Mit einer Spende unterstützt Ihr die Bildungsarbeit
 eines selbstverwalteten, ökologisch und sozial nachhaltigen Projekts in
 Heidelberg, welches jungen Menschen Freiräume und Gestaltungsmöglichkeiten
-bietet.   
+bietet.  
 Neben Geldspenden nehmen wir auch gerne Sachspenden an, um Ressourcen zu
 schonen.
 

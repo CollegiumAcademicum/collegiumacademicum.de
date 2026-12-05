@@ -9,7 +9,7 @@ novoigl: yes
 
 Unfortunately, applications are closed right now.
 
-The next possible move-in date is April 1st 2027. You can apply for this <!--using the application form below.--> starting beginning of January. The application day will take place on the 28th of February 2027. We are looking forward to meeting you!</p> 
+The next possible move-in date is April 1st 2027. You can apply for this <!--using the application form below.--> starting beginning of January. The application day will take place on the 28th of February 2027. We are looking forward to meeting you!</p>
 <!--
  <h2>General information</h2>
 <div class="field">
@@ -48,7 +48,7 @@ The next possible move-in date is April 1st 2027. You can apply for this <!--usi
             <i class="icon-mail-alt"></i>
         </span>
     </div>
-</div> 
+</div>
 <div class="field">
     <label class="label" for="phone">Phone number *</label>
   	<div class="control has-icons-left">
@@ -58,15 +58,14 @@ The next possible move-in date is April 1st 2027. You can apply for this <!--usi
         </span>
     </div>
 </div> -->
-<!-- Schutz vor der Benutzung des Formulars mit Computern. Es ist wird nicht angezeigt. -->
+<!-- Prevents the form from being used on computers. It will not be displayed. -->
 <!--
  <div class="field extra-field">
-    <label class="label" for="mail">Deine E-Mail-Adresse wird hier nicht
-    abgefragt, trage bitte hier nichts ein.</label>
+    <label class="label" for="mail">Your email address is not requested here; please do not enter anything here.</label>
     <div class="control has-icons-left">
         <input type="email" name="mail" value="" class="input email"
             id="mail" size="55"/>
-    </div> 
+    </div>
 </div>
 <div class="field">
     <label class="label" for="age">Date of birth *</label>
@@ -137,7 +136,7 @@ Not answering questions in this section will not have a negative impact on your 
     <div class="control">
         <textarea name="diversity" class="textarea" placeholder="Optional" maxlength="1000"></textarea>
     </div>
-    <p class="help">We use this information solely to ensure that we can cater to your needs as best as possible and act considerately during the application day.</p> 
+    <p class="help">We use this information solely to ensure that we can cater to your needs as best as possible and act considerately during the application day.</p>
 
 </div>
 
@@ -153,7 +152,7 @@ Not answering questions in this section will not have a negative impact on your 
             </select>
         </div>
     </div>
-    <p class="help">Please keep in mind that double rooms are cheaper. You can find informations about the rent prices under <a href="/zimmer_altbau">rooms in the old building</a>.</p>
+    <p class="help">Please keep in mind that double rooms are cheaper. You can find information about the rent prices under <a href="/zimmer_altbau">rooms in the old building</a>.</p>
 </div>
 <div class="field">
     <label class="label" for="double_room">If you are (also) applying for a double room: Would it be okay with you to share the room with the opposite gender?</label>

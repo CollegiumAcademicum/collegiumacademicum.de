@@ -9,7 +9,7 @@ es sich für uns von selbst, dass wir unseren Unterstützer*innen
 Einblick in die Finanzen von Alt- und Neubau ermöglichen und unsere Finanzierungspläne so
 transparent wie möglich gestalten. Im Folgenden erhaltet ihr einen
 Überblick zu Kosten und zur Finanzierung der
-Realisierung beider Gebäude sowie zum aktuellen Stand der jeweils 
+Realisierung beider Gebäude sowie zum aktuellen Stand der jeweils
 eingeworbenen Direktkredite.
 <br><br>
 Wir stehen gerne persönlich für Rückfragen zur Finanzierung zur
@@ -40,7 +40,7 @@ Finanzierung setzt sich zum einen aus Fördermitteln, privaten
 Direktkrediten und Spenden, sowie Sponsoring und Eigenleistungen zusammen. Zum anderen erhalten
 wir eine Förderung von der Kreditanstalt für Wiederaufbau (<a href="https://de.wikipedia.org/wiki/KfW"  target="_blank">KfW</a>).
 Da wir im Altbau mehrere Wohneinheiten im sozialen Wohnungsbau ermöglichen wollen,
-sind bei diesem die entsprechenden Fördergelder ein wichtiger zusätzlicher Finanzierungsbaustein. 
+sind bei diesem die entsprechenden Fördergelder ein wichtiger zusätzlicher Finanzierungsbaustein.
 </p>
 
 ### Neubau
@@ -88,7 +88,7 @@ sogenannten Direktkrediten basiert. Diese nachrangigen Darlehen werden
 von Privatpersonen vergeben, die das Projekt unterstützen möchten.
 <br><br>
 Für unser Projekt haben wir insgesamt etwa 4,6 Millionen Euro an nachrangigen Darlehen eingeworben.
-<b>Wir sagen Danke!</b> 
+<b>Wir sagen Danke!</b>
 Jeder finanzielle Beitrag hat uns näher an die Realisierung des
 Projekts gebracht haben und ermöglicht es uns weiterhin, unsere Visionen umzusetzen.
 <br><br>
@@ -144,19 +144,19 @@ Besonders viel Geld fließt hierbei in die energetische Sanierung des Gebäudes,
 Als IBA-Projekt und aufgrund der vielfältigen Besonderheiten (Holzbau,
 Nutzungskonzept und Modulbauweise) ist unser Vorhaben in der
 Öffentlichkeit sehr präsent. Eine Übersicht der Pressebeiträge befindet
-sich auf unserer <a href="{{< relref "/pages/ueber-uns/presse">}}">Presse-Seite</a>. 
+sich auf unserer <a href="{{< relref "/pages/ueber-uns/presse">}}">Presse-Seite</a>.
 </p>
 
 #### Eigenleistung
 
 
 <p style="text-align: justify">
-Eigenleistung bedeutet, dass wir als Projektgruppe selbst anpacken und handwerkliche sowie bauliche Arbeiten in 
-Eigenregie durchführen. 
-Das Projekt insgesamt ist auf Eigeninitiative und Mitarbeit ausgelegt ist und sieht Eigenleistung explizit vor. 
-Seit 2020 stehen daher Workcamps und Arbeitseinsätze auf der Baustelle regelmäßig in unseren Terminkalendern. 
-Viele Möglichkeiten zur Eigenleistung wurden von Anfang an eingeplant, 
-einige ergaben sich aber auch im Laufe des Baufortschritts. 
+Eigenleistung bedeutet, dass wir als Projektgruppe selbst anpacken und handwerkliche sowie bauliche Arbeiten in
+Eigenregie durchführen.
+Das Projekt insgesamt ist auf Eigeninitiative und Mitarbeit ausgelegt ist und sieht Eigenleistung explizit vor.
+Seit 2020 stehen daher Workcamps und Arbeitseinsätze auf der Baustelle regelmäßig in unseren Terminkalendern.
+Viele Möglichkeiten zur Eigenleistung wurden von Anfang an eingeplant,
+einige ergaben sich aber auch im Laufe des Baufortschritts.
 <br><br>
 Im Neubau beläuft sich die Finanzierung durch Eigenleistung auf etwa 400.000 Euro. Dies beinhaltet
 vor allem Arbeiten im Außenbereich, Malerarbeiten, die Herstellung von Möbeln

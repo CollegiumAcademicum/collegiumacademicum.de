@@ -4,7 +4,7 @@ date: 2024-10-17
 ---
 
 Die Stadt Heidelberg hat kürzlich einen neuen Imagefilm über die Konversionsfläche Hospital veröffentlicht.
-Darin könnt ihr sehen, was gerade auf den Baufeldern um uns herum entsteht. Der Schwerpunkt liegt auf bezahlbarem Wohnraum: 600 neue Wohnungen sollen es werden. 
+Darin könnt ihr sehen, was gerade auf den Baufeldern um uns herum entsteht. Der Schwerpunkt liegt auf bezahlbarem Wohnraum: 600 neue Wohnungen sollen es werden.
 
 Daneben wird es reichlich Begegnungsstätten geben:
 Aus dem alten Wilson-Theater wird das "Rohrbacher Kulturhaus", die ehemalige Sporthalle wird zur Beachhalle umgebaut und die
@@ -18,7 +18,7 @@ Und manches Umbauprojekt ist auch schon fertig: Das Montessori-Zentrum hat berei
 </div>
 <br>
 <br>
-<b>Weitere Infos unter</b>: 
+<b>Weitere Infos unter</b>:
 
 - <a href="https://www.hospital-heidelberg.de/">www.hospital-heidelberg.de</a>
 - <a href="https://www.heidelberg.de/hd/HD/service/04_09_2023+neues+vom+hospital-gelaende_+beachhalle+und+rohrbacher+kulturhaus.html">Pressemitteilung vom 04.09.2023</a>

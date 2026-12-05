@@ -6,7 +6,7 @@ slug: "Internet"
 
 # Einrichtung der WLANS
 
-Auf dieser Seite erklären wir dir, wie du dich im WLAN einloggen kannst.   
+Auf dieser Seite erklären wir dir, wie du dich im WLAN einloggen kannst.  
 Zunächst benötigst du deine persönlichen Zugangsdaten. Diese bekommst du bei der AG-Mietverwaltung. Es empfiehlt sich das Default-Passwort zu ändern. Dafür:
 
 1. Gehe auf das [Intranet](https://intranet.ca-hd.de/) und logge dich ein.
@@ -77,4 +77,3 @@ Zunächst benötigst du deine persönlichen Zugangsdaten. Diese bekommst du bei 
     - Identität: (erhälst du bei der AG IT oder mit Einzugsunterlagen)
     - Passwort: (erhälst du bei der AG IT oder mit Einzugunterlagen)
     - Verbinden klicken
-

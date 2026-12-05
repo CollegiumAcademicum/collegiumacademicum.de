@@ -87,7 +87,7 @@ auch auf [Facebook](https://de-de.facebook.com/CollegiumAcademicum/) vorbei und 
 Sie möchten den Fortschritt des Projekts mit eigenen Augen sehen? Wir laden Sie
 herzlich zu unseren Exkursionen im neuen Jahr ein:
 
-- __HEUTE, 26.01.__ | 14:00-15:30 Uhr | Spaziergang über das Gelände des zukünftigen CA | US-Hospital, Rohrbach 
+- __HEUTE, 26.01.__ | 14:00-15:30 Uhr | Spaziergang über das Gelände des zukünftigen CA | US-Hospital, Rohrbach
 - __So., 23.02.__ | 14:00-15:30 Uhr | Spaziergang über das Gelände des zukünftigen CA | US-Hospital, Rohrbach
 - __So., 22.03.__ | 14:00-15:30 Uhr | Spaziergang über das Gelände des zukünftigen CA | US-Hospital, Rohrbach
 

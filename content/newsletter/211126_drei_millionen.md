@@ -107,7 +107,7 @@ viele andere Unterstützer\*innen aus Heidelberg mit, sodass nicht nur während 
 Workcamps und Summer School, sondern jederzeit die Arbeiten vorangehen. In
 einigen – teilweise auch ganztägigen – Aktionen wurden die ELT-Schächte und
 Bodenschwellen im Neubau gefräst und angebracht. Des Weiteren wurden
-Malerarbeiten in der Aula vorgenommen. 
+Malerarbeiten in der Aula vorgenommen.
 
 Neben den selbstgefrästen Möbeln sammeln wir aktuell auch Möbelspenden für die
 Möblierung der Wohnheimszimmer. Derzeit finden dafür regelmäßig Möbelabholungen
@@ -161,10 +161,10 @@ Holzneubau, sehr groß. Im Folgenden finden Sie ausgewählte Links zu online
 verfügbaren Beiträgen. Wir freuen uns, wenn Sie diese an Interessierte
 weiterleiten!
 
-- ZDF planB „[Vier Wände für alle!](https://collegiumacademicum.de/media/2021_planb.mp4)“ 
+- ZDF planB „[Vier Wände für alle!](https://collegiumacademicum.de/media/2021_planb.mp4)“
 - SWR Aktuell: [Studierende bauen sich in Heidelberg ein eigenes
   Wohnheim](https://www.swr.de/swraktuell/baden-wuerttemberg/mannheim/selbstgebautes-studentenwohnheim-wg-heidelberg-100.html)
-- Galileo (ProSieben): [Wohnkonzepte der Zukunft](https://www.youtube.com/watch?v=wvc_hJ3Owsk) 
+- Galileo (ProSieben): [Wohnkonzepte der Zukunft](https://www.youtube.com/watch?v=wvc_hJ3Owsk)
 
 Weitere aktuelle Beiträge finden Sie auch auf unserer
 [Homepage](https://collegiumacademicum.de/presse/). Auch in Zukunft wird es
@@ -179,4 +179,3 @@ Viele Grüße
 Ihre Projektgruppe des Collegium Academicum
 
 P.S.: Weitere Einblicke in unsere Arbeit finden Sie auch auf [Facebook](https://www.facebook.com/CollegiumAcademicum/) und [Instagram](https://www.instagram.com/collegiumacademicum/).
-

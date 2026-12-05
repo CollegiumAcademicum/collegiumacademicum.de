@@ -6,7 +6,7 @@ novoigl: yes
 
 <p style="text-align:justify">
 <div class="notification is-primary">
-<!-- Du hast Interesse an einem Zimmer im Altbau ab Januar 2027? Dann bewirb dich bis zum 08. November hier: 
+<!-- Du hast Interesse an einem Zimmer im Altbau ab Januar 2027? Dann bewirb dich bis zum 08. November hier:
 </div>
 -->
 
@@ -18,16 +18,16 @@ novoigl: yes
         </span>
         <span>Bewirb dich jetzt!</span>
     </a>
-</div> 
+</div>
 -->
 
 <!--Der Auswahltag für den Altbau findet am 29.11.2026 statt. Wir freuen uns auf dich!-->
 
 Schön, dass du Interesse an einem Zimmer in unserem Altbau hast! Aktuell nehmen wir leider keine weiteren Bewerbungen entgegen. Der nächstmögliche Einzugstermin ist der 1. April 2027. Dafür kannst du dich ab Anfang Januar bewerben. Wir freuen uns auf dich!
-</div> 
+</div>
 
 Du hast Lust, mal in Selbstverwaltung reinzuschnuppern? Auf nachhaltiges und ökologisches Wohnen in der Gemeinschaft? Dann bist du bei uns, dem ökologischen und selbstverwalteten Wohnprojekt CA (Collegium Academicum), genau richtig.
-    
+
 Unser sanierter Altbau vereint eine Vielzahl an Wohnkonzepten. Damit wollen wir unterschiedliche Lebenswelten zusammenbringen und noch mehr Menschen Teilhabe am gemeinschaftlichen, selbstverwalteten Wohnen ermöglichen. Neben sechs sozialen Mietwohnungen und zwei freifinanzierten Wohnungen bietet der Altbau vor allem Wohnraum für junge Menschen in Studium und Ausbildung, die Interesse an unserem Projekt und gemeinschaftlichem Wohnen haben.
 <!-- die bis zu 50 Teilnehmenden des Orientierungsjahrs falt*r. Da dieses nächstes Jahr (2025/26) leider nicht stattfinden kann, vermieten wir die Zimmer an Menschen, die Interesse an unserem Projekt und gemeinschaftlichen Wohnen haben. -->
 <!-- die eine Zwischenmiete suchen, nur für begrenzte Zeit in Heidelberg sind und/oder unverbindlich in unser Wohnprojekt reinschnuppern möchten. -->
@@ -109,7 +109,7 @@ Uns ist Diversität unter den Mitbewohner*innen wichtig. Wir suchen vor allem na
 Für die Organisation des Bewerbungsverfahrens und die Auswahl der Einziehenden ist das Altbaubelegium zuständig. Wir sind Teil der Selbstverwaltung, also eine Gruppe aus Bewohner*innen des CA und organisieren die Belegung in unserer Freizeit.
 {{< /accordion >}}
 {{< accordion "Kann ich mich auch bewerben, wenn ich nicht studiere?" >}}
-Du kannst dich gerne bewerben. Die Mehrheit der Bewohnenden muss jedoch in einer Form der Ausbildung sein, deswegen müssen wir die Einzugsmöglichkeit für jeden Einzelfall neu bewerten. 
+Du kannst dich gerne bewerben. Die Mehrheit der Bewohnenden muss jedoch in einer Form der Ausbildung sein, deswegen müssen wir die Einzugsmöglichkeit für jeden Einzelfall neu bewerten.
 {{< /accordion >}}
 {{< accordion "Gibt es ein Mindestalter? Kann ich mich bewerben, wenn ich noch nicht volljährig bin?" >}}
 Aktuell musst du aus rechtlichen Gründen beim Einzug mindestens 18 Jahre alt sein. Du kannst dich aber schon vor deinem 18. Geburtstag bewerben.
@@ -150,7 +150,7 @@ Ja, das gesamte Projekt wird gemeinschaftlich durch alle Bewohner*innen genutzt.
 ## Pläne und Höhe der Mieten
 
 <!-- Nebenkosten: 80 € (für jede Person gleich) -->
-Die unten aufgeführten Mieten sind momentan noch Vorschläge, die im Projekt besprochen werden müssen. Sie bieten aber eine gute Orientierung zu der Höhe der Mieten. 
+Die unten aufgeführten Mieten sind momentan noch Vorschläge, die im Projekt besprochen werden müssen. Sie bieten aber eine gute Orientierung zu der Höhe der Mieten.
 Unten sind jeweils die Zimmergrößen gelistet, zur Miete gehören aber natürlich auch Gemeinschaftsküche und -bad
 sowie die Gemeinschaftsflächen des Wohnprojekts (Werkstätten, Aula, Multifunktionsraum, Seminarräume und Arbeitsräume). Die Warmmiete ist inklusive der Vorauszahlung auf Strom und Internet.
 

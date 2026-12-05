@@ -22,8 +22,8 @@ Heutige Themen:
 - Eigenleistung: Möbelselbstbau
 - (Nach-)Finanzierung – noch 100.000 € Direktkredite für den Neubau
 - Termine: Digitale Führung über das Gelände am **So, 31.05. um 14:00 Uhr**
-	
-## Baustart: Die Bagger rollen! 
+
+## Baustart: Die Bagger rollen!
 
 Nach sieben ereignisreichen Jahren des Engagements und unzähligen Arbeitsstunden
 vieler Menschen können wir seit Montag sehen, wie unser Neubau jeden Tag ein

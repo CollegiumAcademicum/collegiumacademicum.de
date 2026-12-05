@@ -19,4 +19,3 @@ novoigl: yes
 <h2>Democratic Vision from Northern and Eastern Syria</h2>
 
 Conference on 25 and 26 January 2025.
-

@@ -3,11 +3,11 @@ title: "Bewerbung Wohnheim (Neubau)"
 slug: "bewerbung"
 novoigl: yes
 ---
- 
+
 <form action="/bewerbung/send.php" method="post" accept-charset="utf-8">
 <p>Schön, dass du Lust hast, in unser Wohnheim einzuziehen!
 
-Wir haben immer zum Anfang eines Quartals (zum 1. Oktober, 1. Januar, 1. April und 1. Juli) freie Zimmer, für die wir neue Mitbewohner*innen suchen. 
+Wir haben immer zum Anfang eines Quartals (zum 1. Oktober, 1. Januar, 1. April und 1. Juli) freie Zimmer, für die wir neue Mitbewohner*innen suchen.
 
 <!--Der nächstmögliche Einzugstermin ist der 1. Januar 2027. Falls du im Januar bei uns einziehen möchtest, kannst du dich ab sofort <b>bis spätestens Freitag, 6. November um 16 Uhr </b> hier dafür bewerben.</p>-->
 
@@ -27,7 +27,7 @@ Für den Einzug im Januar 2027 können wir leider keine Bewerbungen mehr annehme
 
 <!-- Hier kannst du dich in unseren E-Mail-Verteiler eintragen. Dann informieren wir dich direkt, sobald das Bewerbungsverfahren startet.</p> -->
 
-<!-- 
+<!--
 <h2>Allgemein</h2>
 <div class="field">
     <label class="label" for="full_name">Name *</label>
@@ -48,7 +48,7 @@ Für den Einzug im Januar 2027 können wir leider keine Bewerbungen mehr annehme
             <i class="icon-mail-alt"></i>
         </span>
     </div>
-</div> 
+</div>
 <div class="field">
     <label class="label" for="phone">Telefonnummer *</label>
   	<div class="control has-icons-left">
@@ -57,21 +57,20 @@ Für den Einzug im Januar 2027 können wir leider keine Bewerbungen mehr annehme
             <i class="icon-phone"></i>
         </span>
     </div>
-</div> 
--->
-
-<!-- Schutz vor der Benutzung des Formulars mit Computern. Es ist wird nicht angezeigt. -->
-<!--<div class="field extra-field">
-    <label class="label" for="mail">Deine E-Mail-Adresse wird hier nicht
-    abgefragt, trage bitte hier nichts ein.</label>
-    <div class="control has-icons-left">
-        <input type="email" name="mail" value="" class="input email"
-            id="mail" size="55"/>
-    </div> 
 </div>
 -->
 
-<!-- 
+<!-- Prevents the form from being used on computers. It will not be displayed. -->
+<!--<div class="field extra-field">
+    <label class="label" for="mail">Your email address is not requested here; please do not enter anything here.</label>
+    <div class="control has-icons-left">
+        <input type="email" name="mail" value="" class="input email"
+            id="mail" size="55"/>
+    </div>
+</div>
+-->
+
+<!--
 <div class="field">
     <label class="label" for="age">Geburtstag *</label>
     <div class="control">
@@ -244,7 +243,7 @@ Für den Einzug im Januar 2027 können wir leider keine Bewerbungen mehr annehme
         <input class="input" type="text" placeholder="" maxlength="60" name="rooms_in_altbau">
     </div>
 </div>
--->		
+-->
 
 <!--
 <div class="field">

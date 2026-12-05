@@ -68,7 +68,7 @@ Am Samstag leitete Irina mit uns einen Workshop zum Thema Konsens. Im CA werden 
 </div>
 
 Unser Dank gilt der [Bürgerstiftung Heidelberg](http://www.buergerstiftung-heidelberg.de/), die diese Veranstaltungsreihe fördert.
-Die Bürgerstiftung unterstützt Projekte, die dem sozialen, kulturellen und ökologischen Wohl der Stadt Heidelberg dienen. 
+Die Bürgerstiftung unterstützt Projekte, die dem sozialen, kulturellen und ökologischen Wohl der Stadt Heidelberg dienen.
 
 <a href="http://www.buergerstiftung-heidelberg.de/">
          <img alt="logo Bürgerstiftung" src="Logo_Bürgerst_HD_rgb.png"

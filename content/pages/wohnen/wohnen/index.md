@@ -91,7 +91,7 @@ Das sind unsere weiteren Wohnungen:
     </a>
 </div>-->
 
-Hier gibt es noch mehr Infos: 
+Hier gibt es noch mehr Infos:
 
 <div class="buttons is-centered">
     <a href="{{< relref "/faq" >}}" class="button is-medium is-primary">

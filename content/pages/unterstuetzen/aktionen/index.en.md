@@ -7,7 +7,7 @@ aliases: [/summerschool/]
 ## Last work activities before Easter 🐣
 
 <div style="text-align: justify">
-Final spurt before Easter and before the next move-in! 
+Final spurt before Easter and before the next move-in!
 Here you can find the next dates for our own work in our old building:
 
 - Tue, &emsp; 19.03. &emsp; 18 Uhr️ - open end
@@ -20,7 +20,7 @@ We will then have another <strong>work camp week</strong> from <strong>Sat, 23 M
 <div class="columns">
 
 <div class="column" style="text-align: justify">
-The focus is on the final painting work and the final cleaning of the finished flats. 
+The focus is on the final painting work and the final cleaning of the finished flats.
 <br><br>
 We meet at Mendelejewplatz 1 (between the new and old buildings), 69126 Heidelberg-Rohrbach. To register, simply send us an informal email to <a href="mailto:kontakt@collegiumacademicum.de">kontakt@collegiumacademicum.de</a> or give us a call on +49 (0)6221 652236.<br><br>
 You can help out for a few hours, on individual days or for a whole week. We can also organise places to sleep.

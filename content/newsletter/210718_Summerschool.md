@@ -90,7 +90,7 @@ bereits Studierende und Auszubildende als auch den Altbau als Wohn- und
 Lernstätte für das Orientierungsjahr. Das Orientierungsjahr soll als plurales
 Bildungsprogramm sowohl akademische als auch handwerkliche und lebensweltliche
 Themen umfassen und jungen Menschen nach der Schule Orientierung für ihren
-weiteren Lebensweg geben. 
+weiteren Lebensweg geben.
 
 Dank einer großzügigen Spende konnten wir zwei Stellen für die Konzeption dieses
 besonderen Programms einrichten und besetzen. Wir freuen uns sehr über diese
@@ -115,7 +115,7 @@ anzumelden:
 Neben handwerklichen Aktivitäten gibt es jeweils am Nachmittag ein
 Bildungsprogramm aus den Bereichen nachhaltige Praktiken, Mensch und Umwelt und
 soziale Gerechtigkeit. Weitere Informationen finden Sie in der [Einladung](https://cloud.collegiumacademicum.de/s/tEwPX7jxQkMLBDp). Die
-Anmeldung erfolgt über folgenden [Link](https://erhebung.de/zu/E5-M_0_ejx/Workcamp_Teilnahme_CA_2021/#/survey). 
+Anmeldung erfolgt über folgenden [Link](https://erhebung.de/zu/E5-M_0_ejx/Workcamp_Teilnahme_CA_2021/#/survey).
 
 ## Termine
 
@@ -132,10 +132,9 @@ nächsten Termine lauten:
 
 Außerdem wird am Samstag, den 07.08.2021, um 17:35 Uhr auf ZDF die Sendung „Plan
 B“ ausgestrahlt, in der es unter dem Thema „Vier Wände für alle! – Wie Wohnraum
-bezahlbar werden kann“ auch um unser Projekt geht. 
+bezahlbar werden kann“ auch um unser Projekt geht.
 
 Mit herzlichen Grüßen aus Heidelberg,  
 Ihre Projektgruppe des Collegium Academicum
 
 P.S.: Weitere Einblicke in unsere Arbeit finden Sie auch auf [Facebook](https://www.facebook.com/CollegiumAcademicum/) und [Instagram](https://www.instagram.com/collegiumacademicum/).
-

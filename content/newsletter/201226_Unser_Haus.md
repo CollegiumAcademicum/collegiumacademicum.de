@@ -89,14 +89,14 @@ Höhe gewachsen ist!
 ## Spendenaufruf (oder Direktkredite!)
 
 Dieses Jahr war nicht nur wegen der gesundheitlichen, sozialen und gesellschaftlichen Einschränkungen schwierig. Auch finanziell war es für viele Menschen ein belastendes Jahr. In diesen Punkten sind wir gedanklich bei Ihnen und hoffen, es hat Sie nicht zu sehr getroffen.
-In der Advents- und Weihnachtszeit ist es oft üblich, sich zu besinnen, wofür wir dankbar sind und andere solidarisch unterstützen können. Daher möchten wir dieses Jahr besonders daran erinnern, dass nicht nur unser Projekt auf die Unterstützung durch Spenden oder Direktkredite angewiesen ist! Für den Aufbau von Kunst und Kultur, Bildung und Selbstwirksamkeit benötigen nicht nur wir finanziellen Beistand von außen. 
+In der Advents- und Weihnachtszeit ist es oft üblich, sich zu besinnen, wofür wir dankbar sind und andere solidarisch unterstützen können. Daher möchten wir dieses Jahr besonders daran erinnern, dass nicht nur unser Projekt auf die Unterstützung durch Spenden oder Direktkredite angewiesen ist! Für den Aufbau von Kunst und Kultur, Bildung und Selbstwirksamkeit benötigen nicht nur wir finanziellen Beistand von außen.
 Wenn Sie die Bildungsarbeit des CA, zum Beispiel in unserer offenen Werkstatt, unterstützen möchten, dann freuen wir uns sehr über eine Spende an unseren gemeinnützigen Förderverein:
 
 Spendenkonto:  
 Förderverein Collegium Academicum Heidelberg e.V.  
 IBAN: DE92 4306 0967 6036 6733 00  
 GLS Gemeinschaftsbank eG  
-Verwendungszweck: Spende CA, Ihr Name …. 
+Verwendungszweck: Spende CA, Ihr Name ….
 
 ## Aktuelle Presseberichte
 

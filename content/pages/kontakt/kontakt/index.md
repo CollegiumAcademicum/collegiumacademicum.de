@@ -8,7 +8,7 @@ novoigl: yes
     <h3>Gemeinsam leben und lernen</h3>
 </div>
 <div class="columns">
-	<div id="kontakt" class="column" style="text-align:left"> 
+	<div id="kontakt" class="column" style="text-align:left">
     <div style="text-align:left; height: 120px; display: flex; align-items: center;">
     <img src="phone.svg" alt="Phone icon"  height="80" width="80"/>
     </div>
@@ -30,7 +30,7 @@ novoigl: yes
     <img src="directions.svg" alt="Directions icon" height="109" width="109"/>
     </div>
     <p style="text-align:left">
-    Unsere Adressen in 69126 Heidelberg: 
+    Unsere Adressen in 69126 Heidelberg:
     <br><br>
     Förderverein, Pförtnerhäusschen:<br>
     &emsp;Mendelejewplatz 1
@@ -83,12 +83,12 @@ novoigl: yes
     </div>
 </div>
 
-<!-- Schutz vor der Benutzung des Formulars mit Computern. Es ist wird nicht angezeigt. -->
+<!-- Prevents the form from being used on computers. It will not be displayed. -->
 <div class="field extra-field">
-    <label class="label" for="mail">Deine E-Mail-Adresse wird hier nicht abgefragt, trage bitte hier nichts ein.</label>
+    <label class="label" for="mail">Your email address is not requested here; please do not enter anything here.</label>
     <div class="control has-icons-left">
         <input type="email" name="mail" value="" class="input email" id="mail" autocomplete="off" tabindex="-1"/>
-    </div> 
+    </div>
 </div>
 <div class="field">
     <label class="label" for="subject">Betreff *</label>

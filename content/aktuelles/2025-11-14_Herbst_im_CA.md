@@ -3,7 +3,7 @@ title: "Herbst im CA"
 date: 2025-11-19
 ---
 
-<p style="text-align: justify">Es liegt ein ereignisreicher Sommer hinter uns und wir starten in den Herbst mit neuer Energie. Hier wollen wir einen Überblick geben, was im CA passiert ist und welche Projekte für die kommende Zeit geplant sind. 
+<p style="text-align: justify">Es liegt ein ereignisreicher Sommer hinter uns und wir starten in den Herbst mit neuer Energie. Hier wollen wir einen Überblick geben, was im CA passiert ist und welche Projekte für die kommende Zeit geplant sind.
 
 ​
 <h3 id="faltr">Orientierungsjahr falt*r – Abschluss und Ausblick</h3>
@@ -34,12 +34,12 @@ date: 2025-11-19
 
 
 <div style="display: flex; align-items: flex-start; gap: 5px;">
-    <div style="flex: 1"> 
+    <div style="flex: 1">
         An all den ereignisreichen und anstrengenden Tagen wurden wir von unserem Küchenteam immer bestens mit leckerem Essen versorgt. Ein großes Dankeschön geht an die Vollkorn-Bäckerei Mahlzahn für die Spenden von leckerem Gebäck!</p>
     </div>
     <div style="flex: 2">
     <figure>
-    <img 
+    <img
         src="/newsletter/25_Herbst_im_CA/1_mahlzahn.png"
         alt="Leckere Backwaren von Mahlzahn bei unserem Frühstücks-Buffet (© CA)"
         style="display: block; width: 400px; margin: 0 auto 0 auto;" />
@@ -107,7 +107,7 @@ Momentan brauchen wir dringend weitere Direktkredite!
 
 <p style="text-align: justify">Nach langen Sanierungsarbeiten nach dem Brand im Dezember 2022 ist es endlich so weit: Die Neubauwerkstatt ist wieder bezugsfähig! Nachdem unsere alte Fräse bei dem Brand beschädigt wurde, konnte die neue Fräse, die im Altbau zwischengelagert wurde, nun endlich in die renovierte Werkstatt umziehen. In der Werkstatt konnten schon die ersten Schränke für den Neubau gefräst und zusammengebaut werden. In den kommenden Wochen wird die Werkstatt Schritt für Schritt neu ausgestattet – mit modernen Werkbänken, Werkzeugen und weiterem Inventar. Außerdem läuft bereits die Planung der „Offenen Werkstatt“, die voraussichtlich zum Jahreswechsel fertiggestellt wird. Stay tuned.</p>
 
- 
+
 
 <h3 id="einzuege">Rekord-Einzüge</h3>
 
@@ -115,7 +115,7 @@ Momentan brauchen wir dringend weitere Direktkredite!
 
 In zwei Wochen starten wir in den nächsten Auswahlprozess, wofür wir bereits viele spannende Bewerbungen erhalten haben.
 
- 
+
 
 <h3 id="westsahara">Westsahara – 50 Jahre sahrauischer Widerstand und der Kampf um Selbstbestimmung</h3>
 
@@ -135,6 +135,5 @@ Mit den verschiedenen Formaten möchten wir eine lebendige, offene Konferenz sch
 
 Mehr Informationen und Updates gibt es auf <a href="https://www.instagram.com/p/DQuN97bDJPh/?igsh=aGViajV4Z3o5NTJl">Instagram</a> von unserem Kanal <a href="https://www.instagram.com/perspektive_widerstand">perspektive_widerstand</a>.
 
- 
+
 Weitere geplante Termine findet ihr auf unserer Seite <a href="{{< relref "veranstaltungen" >}}">Veranstaltungen</a>.
- 
