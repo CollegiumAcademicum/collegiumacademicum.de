@@ -8,6 +8,7 @@ novoigl: yes
 <div class="notification is-primary">
 <!-- Du hast Interesse an einem Zimmer im Altbau ab Januar 2027? Dann bewirb dich bis zum 08. November hier: 
 
+<!--
 <div class="buttons is-centered">
     <a href="{{< relref "/bewerbung_oj" >}}" class="button is-medium is-primary">
         <span class="icon">
@@ -16,8 +17,9 @@ novoigl: yes
         <span>Bewirb dich jetzt!</span>
     </a>
 </div> 
+-->
 
-Der Auswahltag für den Altbau findet am 29.11.2026 statt. Wir freuen uns auf dich!-->
+<!--Der Auswahltag für den Altbau findet am 29.11.2026 statt. Wir freuen uns auf dich!-->
 
 Schön, dass du Interesse an einem Zimmer in unserem Altbau hast! Aktuell nehmen wir leider keine weiteren Bewerbungen entgegen. Der nächstmögliche Einzugstermin ist der 1. April 2027. Dafür kannst du dich ab Anfang Januar bewerben. Wir freuen uns auf dich!
 </div> 
