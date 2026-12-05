@@ -29,6 +29,16 @@ Falls Sie eine dieser Fragen mit „Ja” beantworten, sind Sie hier richtig. Wi
         </span>
     </div>
 </div> 
+<div class="field">
+    <label class="label" for="email">Telefon</label>
+    <div class="control has-icons-left">
+        <input type="tel" name="phone" value="" class="input"
+            id="phone" maxlength="20"/>
+        <span class="icon is-small is-left">
+            <i class="icon-phone"></i>
+        </span>
+    </div>
+</div> 
 <!-- Schutz vor der Benutzung des Formulars mit Computern. Es ist wird nicht angezeigt. -->
 <div class="field extra-field">
     <label class="label" for="mail">Ihre E-Mail-Adresse wird hier nicht
@@ -41,25 +51,25 @@ Falls Sie eine dieser Fragen mit „Ja” beantworten, sind Sie hier richtig. Wi
 <div class="field">
     <label class="label" for="number_people">Ungefähre Personenanzahl *</label>
     <div class="control">
-        <input class="label" type="number" id="number_people" name="number_people" value="10" min="10" max="150" required/>
+        <input class="input" type="number" id="number_people" name="number_people" value="10" min="10" max="150" required/>
     </div>
 </div>
 <div class="field">
     <label class="label" for="age">Wunschtermin *</label>
     <div class="control">
-        <input class="label" type="date" id="date" name="date" max="2030-12-31" required/>
+        <input class="input" type="date" id="date" name="date" max="2030-12-31" required/>
     </div>
     <div class="control">
-        <input class="label" type="time" id="time_start" name="time_start" value="15:00" min="00:00" max="23:59" required/>
+        <input class="input" type="time" id="time_start" name="time_start" value="15:00" min="00:00" max="23:59" required/>
     </div>
 </div>
 <div class="field">
     <label class="label" for="age">Alternativtermin *</label>
     <div class="control">
-        <input class="label" type="date" id="date_alt" name="date_alt" max="2030-12-31" required/>
+        <input class="input" type="date" id="date_alt" name="date_alt" max="2030-12-31" required/>
     </div>
     <div class="control">
-        <input class="label" type="time" id="time_start_alt" name="time_start_alt" value="15:00" min="00:00" max="23:59" required/>
+        <input class="input" type="time" id="time_start_alt" name="time_start_alt" value="15:00" min="00:00" max="23:59" required/>
     </div>
 </div>
 <div class="field">
@@ -100,13 +110,9 @@ Falls Sie eine dieser Fragen mit „Ja” beantworten, sind Sie hier richtig. Wi
     </div>
 </div>
 <div class="field">
-    <label class="label" for="spam_protection">Um sicherzustellen, dass Sie kein
-    Computer sind, bitten wir Sie, folgende Frage zu beantworten: Wieviel ist
-    2 + 7? </label>
-    <div class="spam_protection">
-        <input class="input" type="text" placeholder="" maxlength="10" name="spam_protection">
-    </div>
+    <altcha-widget challenge="/lib/altcha-challenge.php" auto="onsubmit"></altcha-widget>
 </div>
+<script type="module" src="/js/altcha.min.js"></script>
 <p>Nach dem Absenden bekommen Sie eine Bestätigungsmail an Ihre angegebene E-Mail-Adresse.</p>
 <p>Bitte haben Sie Verständnis dafür, dass wir aus Gründen der Kapazität aktuell nur Führungen für größere Gruppen (ab 10 Personen) anbieten können. </p>
 <p>Wir behalten diese Daten nur bis zum Tag der Führung. Danach werden sie gelöscht. In unserer <a href="https://collegiumacademicum.de/datenschutz/">Datenschutzerklärung</a> finden Sie weitere Informationen.</p>
