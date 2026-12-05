@@ -6,8 +6,10 @@ novoigl: yes
 
 <p style="text-align:justify">
 <div class="notification is-primary">
-<!-- You want to move into one of our rooms in the old building in January 2027? Then apply right here until the 8th of November: -->
+<!-- You want to move into one of our rooms in the old building in January 2027? Then apply right here until the 8th of November: 
+</div>-->
 
+<!--
 <div class="buttons is-centered">
     <a href="{{< relref "/bewerbung_oj" >}}" class="button is-medium is-primary">
         <span class="icon">
@@ -16,7 +18,8 @@ novoigl: yes
         <span>Apply now!</span>
     </a>
 </div>
-    -->
+-->
+
 Awesome that you're interested in a room in our old building! We are currently not accepting any further applications for rooms in the old building. The next move-in date is April 1, 2027. You can apply for this from the beginning of January on.
 The application day will take place on the 28th of February. We are looking forward to meeting you!
 

@@ -143,13 +143,9 @@ Wenn ihr zu zweit in ein Doppelzimmer ziehen möchtet, dann füllt gerne gemeins
     </div>
 </div>
 <div class="field">
-    <label class="label" for="spam_protection">Um sicherzustellen, dass ihr kein
-    Computer seid, bitten wir euch folgende Frage zu beantworten: Wie viel ist
-    5 + 3? </label>
-    <div class="spam_protection">
-        <input class="input" type="text" placeholder="" maxlength="10" name="spam_protection">
-    </div>
+    <altcha-widget challenge="/lib/altcha-challenge.php" auto="onsubmit"></altcha-widget>
 </div>
+<script type="module" src="/js/altcha.min.js"></script>
 <hr>
 <p>Nach dem Absenden bekommst du eine Bestätigungsmail an deine angegebene E-Mail-Adresse.</p>
 <p>Wir behalten diese Daten nur für die Dauer deiner Bewerbung. Danach werden sie gelöscht. In unserer <a href="https://collegiumacademicum.de/datenschutz/">Datenschutzerklärung</a> findest du weitere Informationen.</p>

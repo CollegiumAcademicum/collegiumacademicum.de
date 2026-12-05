@@ -10,6 +10,7 @@ require '../../php_libs/PHPMailer/src/SMTP.php';
 require_once '../../php_libs/formr/class.formr.php';
 
 require '../../php_libs/IPLogger/ip-logging.php';
+require __DIR__ . '/../lib/altcha.php';
 $log_file = 'spam-protection.log';
 
 // Check if the logfile exists, if not create it with the correct format
@@ -20,7 +21,7 @@ if (!file_exists($log_file)) {
 
 // NOTE:The field mail is a fake field for spam protection
 $fields = ['full_name', 'email', 'phone', 'event', 'date', 'time_start', 'time_end',
-'number_guests', 'freetext', 'mail', 'spam_protection'];
+'number_guests', 'freetext', 'mail'];
 
 $i18n = [
     "de" => [
@@ -38,6 +39,7 @@ $i18n = [
         "request" => "Anfrage",
         "mail-message" => "Vielen Dank für deine Raumanfrage!\nMit dieser Nachricht bestätigen wir, dass wir deine Anfrage erhalten haben. Wir werden uns in Kürze bei dir melden.",
         "with-data" => "Wir haben folgende Daten empfangen:",
+        "free-text-note" => "Hinweis: Längere Freitext-Antworten sind aus Sicherheits- und Datenschutzgründen in dieser Bestätigung nicht enthalten. Sie sind bei uns vollständig angekommen.",
         "spam-protection" => "spamschutz",
     ]];
 
@@ -66,9 +68,14 @@ function send_mail($from, $to, $data, $lang, $with_message) {
         $body .= $hr;
         $body .= "{$i18n[$lang]['with-data']}\n\n";
         foreach ($data as $key => $value) {
+            // do not echo free text back to the (unverified) address
+            if ($with_message && in_array($key, ['freetext'])) continue;
             $_val = wordwrap(str_replace("\n", "\n\t", $value), 60, "\n\t");
             $body .= "{$i18n[$lang][$key]}:\n";
             $body .= "\t{$_val}\n";
+        }
+        if ($with_message) {
+            $body .= "\n{$i18n[$lang]['free-text-note']}\n";
         }
         $body .= $hr;
 
@@ -99,6 +106,7 @@ if($form->submit()){
     $lang = $form->post("language");
     if (!in_array($lang, ['de'])) {
         header('Location:./');
+        exit;
     }
     // log ip address
     $ip_address = get_ip_addr();
@@ -108,12 +116,19 @@ if($form->submit()){
 
     // spam protection
     $spam = check_for_spam($logs, $ip_address);
-    $spam_protection = $form->post("spam_protection");
+    $altcha_ok = altcha_valid($_POST["altcha"] ?? "");
+    // the confirmation mail goes to this address, so it must be a real, single address
+    $email = trim((string) $form->post('email'));
+    $email_ok = filter_var($email, FILTER_VALIDATE_EMAIL) !== false && mb_strlen($email) <= 254;
     $fake_mail_field = $form->post("mail");
-    if ($spam_protection == 6 and $fake_mail_field == "" and ! $spam ) {
-        $data = ["email" => $form->post('email','Email','valid_email')];
+    if ($altcha_ok and $email_ok and $fake_mail_field == "" and ! $spam ) {
+        $data = [];
     	foreach ($fields as $field) {
-        	$_dat = $form->post($field);
+        	$_dat = ($field === 'email') ? $email : (string) $form->post($field);
+        	// single-line fields must not contain line breaks
+        	if (in_array($field, ['email', 'full_name', 'preferred_name', 'pronouns', 'phone', 'subject', 'age'])) {
+        	    $_dat = str_replace(["\r", "\n"], ' ', $_dat);
+        	}
         	// just a sanity check, shouldnt happen but if somebody does shenanigans this will cut it down
         	if (mb_strlen($_dat, 'utf8') > 2500) {
             	   $_dat = mb_substr($_dat, 0, 2500, 'utf8');
@@ -132,10 +147,13 @@ if($form->submit()){
     	send_mail($applicant, $contact, $data, $lang, False);
 
     	header("Location:/{$i18n[$lang]["request-sent"]}");
+    	exit;
     } else {
        header("Location:/{$i18n[$lang]["spam-protection"]}");
+       exit;
     }
 } else {
     header("Location:./");
+    exit;
 }
 ?>

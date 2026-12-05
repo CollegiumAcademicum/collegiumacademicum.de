@@ -215,11 +215,9 @@ Not answering questions in this section will not have a negative impact on your 
     </div>
 </div>
 <div class="field">
-    <label class="label" for="spam_protection">To make sure you're not a computer: What is 5 + 3? </label>
-    <div class="spam_protection">
-        <input class="input" type="text" placeholder="" maxlength="10" name="spam_protection">
-    </div>
+    <altcha-widget challenge="/lib/altcha-challenge.php" auto="onsubmit"></altcha-widget>
 </div>
+<script type="module" src="/js/altcha.min.js"></script>
 <hr>
 <p>After submitting your application, you will receive a confirmation email at the email address you provided.</p>
 <p>We will retain this information only for the duration of your application. After that, it will be deleted. You can find more information in our <a>href="https://collegiumacademicum.de/datenschutz/">Privacy Policy</a>.</p>

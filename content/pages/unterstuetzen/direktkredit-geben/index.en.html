@@ -2,7 +2,7 @@
 title: "Grant a direct loan"
 novoigl: yes
 ---
-<form method="POST" action="form_direktkredit.php" name="dk-form" onsubmit="return validateDKForm();">
+<form method="POST" action="form_direktkredit.php" name="dk-form">
     <div class="field is-horizontal">
         <div class="field-label"></div>
         <div class="field-body">
@@ -58,24 +58,12 @@ novoigl: yes
     <div class="field is-horizontal">
         <div class="field-label"></div>
         <div class="field-body">
-            <p>We would like to make sure that
-                your aren't a computer:  </p>
-        </div>
-    </div>
-    <div class="field is-horizontal">
-        <div class="field-label"><label class="label">
-            5 + 3?</label></div>
-        <div class="field-body">
             <div class="field">
-                <div class="control has-icons-left has-icons-right">
-                    <input class="input" type="number" name="spam" placeholder="42" value="" required>
-                    <span class="icon is-small is-right">
-                        <i class="icon-exclamation"></i>
-                    </span>
-                </div>
+                <altcha-widget challenge="/lib/altcha-challenge.php" auto="onsubmit"></altcha-widget>
             </div>
         </div>
     </div>
+    <script type="module" src="/js/altcha.min.js"></script>
 
     <div class="field is-horizontal">
         <div class="field-label"></div>

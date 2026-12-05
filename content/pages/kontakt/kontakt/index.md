@@ -47,7 +47,7 @@ novoigl: yes
 </div>
 
 <!-- Kontaktformular -->
-<!--<h2>
+<h2>
     Schreib uns!
 </h2>
 <form action="/kontakt/send.php" method="post" accept-charset="utf-8">
@@ -75,44 +75,38 @@ novoigl: yes
 <div class="field">
     <label class="label" for="phone">Telefonnummer</label>
     <div class="control has-icons-left">
-        <input type="phone" name="phone" value="" class="input"
-            id="phone" size="55"/>
+        <input type="tel" name="phone" value="" class="input"
+            id="phone" maxlength="20"/>
         <span class="icon is-small is-left">
             <i class="icon-phone"></i>
         </span>
     </div>
-</div>-->
+</div>
 
 <!-- Schutz vor der Benutzung des Formulars mit Computern. Es ist wird nicht angezeigt. -->
-<!--<div class="field extra-field">
-    <label class="label" for="mail">Deine E-Mail-Adresse wird hier nicht
-    abgefragt, trage bitte hier nichts ein.</label>
+<div class="field extra-field">
+    <label class="label" for="mail">Deine E-Mail-Adresse wird hier nicht abgefragt, trage bitte hier nichts ein.</label>
     <div class="control has-icons-left">
-        <input type="email" name="mail" value="" class="input email"
-            id="mail" size="55"/>
+        <input type="email" name="mail" value="" class="input email" id="mail" autocomplete="off" tabindex="-1"/>
     </div> 
 </div>
 <div class="field">
     <label class="label" for="subject">Betreff *</label>
     <div class="control">
-        <input class="input required" type="text" placeholder="" maxlength="60" name="subject">
+        <input class="input required" type="text" placeholder="" maxlength="60" name="subject" id="subject" required>
     </div>
 </div>
 
 <div class="field">
     <label class="label" for="freetext">Deine Nachricht an uns *</label>
     <div class="control">
-        <textarea class="textarea" minlength="100" maxlength="3000" rows="8" name="freetext" required></textarea>
+        <textarea class="textarea" minlength="20" maxlength="3000" rows="8" name="freetext" id="freetext" required></textarea>
     </div>
 </div>
 <div class="field">
-    <label class="label" for="spam_protection">Um sicherzustellen, dass du kein
-    Computer bist, bitten wir dich folgende Frage zu beantworten: Wie viel ist
-    9 - 3? </label>
-    <div class="spam_protection">
-        <input class="input" type="text" placeholder="" maxlength="10" name="spam_protection">
-    </div>
+    <altcha-widget challenge="/lib/altcha-challenge.php" auto="onsubmit"></altcha-widget>
 </div>
+<script type="module" src="/js/altcha.min.js"></script>
 <div class="field">
     <div class="control">
         <label class="sr-only" for="submit"></label>
@@ -120,4 +114,4 @@ novoigl: yes
         <input type="submit" name="submit" value="Abschicken" class="button is-link" id="submit">
     </div>
 </div>
-</form>-->
+</form>

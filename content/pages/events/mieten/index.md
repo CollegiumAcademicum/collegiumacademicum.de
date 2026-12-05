@@ -168,28 +168,28 @@ Schreibt uns an <a href="mailto:aula@collegiumacademicum.de">aula@collegiumacade
 <div class="field">
     <label class="label" for="age">Veranstaltungsdatum *</label>
     <div class="control">
-        <input class="label" type="date" id="date" name="date" max="2030-12-31" required/>
+        <input class="input" type="date" id="date" name="date" max="2030-12-31" required/>
     </div>
 </div>
 
 <div class="field">
     <label class="label" for="age">Beginn (inkl. Aufbau) *</label>
     <div class="control">
-        <input class="label" type="time" id="time_start" name="time_start" value="15:00" min="00:00" max="23:59" required/>
+        <input class="input" type="time" id="time_start" name="time_start" value="15:00" min="00:00" max="23:59" required/>
     </div>
 </div>
 
 <div class="field">
     <label class="label" for="age">Ende (inkl. Abbau) *</label>
     <div class="control">
-        <input class="label" type="time" id="time_end" name="time_end" value="19:00" min="00:00" max="23:59" required/>
+        <input class="input" type="time" id="time_end" name="time_end" value="19:00" min="00:00" max="23:59" required/>
     </div>
 </div>
 
 <div class="field">
     <label class="label" for="number_guests">Ungefähre Personenanzahl *</label>
     <div class="control">
-        <input class="label" type="number" id="number_guests" name="number_guests" value="50" min="5" max="660" required/>
+        <input class="input" type="number" id="number_guests" name="number_guests" value="50" min="5" max="660" required/>
     </div>
 </div>
 
@@ -200,13 +200,9 @@ Schreibt uns an <a href="mailto:aula@collegiumacademicum.de">aula@collegiumacade
     </div>
 </div>
 <div class="field">
-    <label class="label" for="spam_protection">Um sicherzustellen, dass du kein
-    Computer bist, bitten wir dich folgende Frage zu beantworten: Wie viel ist
-    9 - 3? </label>
-    <div class="spam_protection">
-        <input class="input" type="text" placeholder="" maxlength="10" name="spam_protection">
-    </div>
+    <altcha-widget challenge="/lib/altcha-challenge.php" auto="onsubmit"></altcha-widget>
 </div>
+<script type="module" src="/js/altcha.min.js"></script>
 <div class="field">
     <div class="control">
         <label class="sr-only" for="submit"></label>
