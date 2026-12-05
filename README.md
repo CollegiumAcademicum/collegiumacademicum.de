@@ -50,6 +50,27 @@ git clone https://github.com/CollegiumAcademicum/collegiumacademicum.de
 yarn install
 ```
 
+## Pre-commit hooks
+
+Please install the [pre-commit](https://pre-commit.com) hooks once after cloning. They run automatically on every `git commit` and block commits that contain secrets (via [Betterleaks](https://github.com/betterleaks/betterleaks)), large files, broken TOML/YAML/JSON, merge-conflict markers or whitespace errors. The hooks are defined in [.pre-commit-config.yaml](.pre-commit-config.yaml).
+
+```bash
+pipx install pre-commit   # or: pip install --user pre-commit
+pre-commit install        # run once inside the cloned repo
+```
+
+The first commit afterwards is slow, because pre-commit downloads the hook tools (Betterleaks is built with Go, which pre-commit fetches automatically).
+
+| Command                          | Function                                                    |
+| -------------------------------- | ----------------------------------------------------------- |
+| `pre-commit run --all-files`     | Run all hooks on every file, not only on the staged ones    |
+| `pre-commit autoupdate`          | Update the hook versions in `.pre-commit-config.yaml`       |
+| `git commit --no-verify`         | Skip the hooks. Please don't, especially not for secrets!   |
+
+Some hooks fix files automatically (e.g. trailing whitespace). In that case the commit is aborted: review the changes, `git add` them and commit again.
+
+If a secret was committed by accident, **rotate it immediately**. Removing it from the git history is not enough.
+
 ## Compiling
 
 | Command      | Function                                                             |
