@@ -90,7 +90,7 @@ function send_mail($from, $to, $data, $lang, $with_message) {
         call_user_func_array(array($mail, "addAddress"), $to);
         call_user_func_array(array($mail, "addReplyTo"), $from);
 
-        $mail->Subject = "{$i18n[$lang]['registration']} {$data['full_name']}";
+        $mail->Subject = "{$i18n[$lang]['registration']} | {$data['full_name']}";
         $body = "";
 
         if ($with_message) {
