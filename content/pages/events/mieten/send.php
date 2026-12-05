@@ -39,6 +39,7 @@ $i18n = [
         "request" => "Anfrage",
         "mail-message" => "Vielen Dank für deine Raumanfrage!\nMit dieser Nachricht bestätigen wir, dass wir deine Anfrage erhalten haben. Wir werden uns in Kürze bei dir melden.",
         "with-data" => "Wir haben folgende Daten empfangen:",
+        "free-text-note" => "Hinweis: Längere Freitext-Antworten sind aus Sicherheits- und Datenschutzgründen in dieser Bestätigung nicht enthalten. Sie sind bei uns vollständig angekommen.",
         "spam-protection" => "spamschutz",
     ]];
 
@@ -67,9 +68,14 @@ function send_mail($from, $to, $data, $lang, $with_message) {
         $body .= $hr;
         $body .= "{$i18n[$lang]['with-data']}\n\n";
         foreach ($data as $key => $value) {
+            // do not echo free text back to the (unverified) address
+            if ($with_message && in_array($key, ['freetext'])) continue;
             $_val = wordwrap(str_replace("\n", "\n\t", $value), 60, "\n\t");
             $body .= "{$i18n[$lang][$key]}:\n";
             $body .= "\t{$_val}\n";
+        }
+        if ($with_message) {
+            $body .= "\n{$i18n[$lang]['free-text-note']}\n";
         }
         $body .= $hr;
 
