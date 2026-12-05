@@ -1,0 +1,34 @@
+repos:
+  - repo: https://github.com/betterleaks/betterleaks
+    rev: v1.9.0
+    hooks:
+      - id: betterleaks
+
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v5.0.0
+    hooks:
+      - id: check-added-large-files
+        args: [--maxkb=1500]    # static/ is 33M; catches huge images
+      - id: check-merge-conflict
+      - id: check-toml          # config.toml
+      - id: check-yaml          # workflows, front matter data
+      - id: check-json
+      - id: detect-private-key
+      - id: end-of-file-fixer
+      - id: trailing-whitespace
+        args: [--markdown-linebreak-ext=md]
+      - id: mixed-line-ending
+
+  - repo: https://github.com/codespell-project/codespell
+    rev: v2.3.0
+    hooks:
+      - id: codespell           # English only: codespell has no German dictionary
+        # Hugo convention here: *.en.* = English, everything else in content/ = German.
+        exclude: |
+          (?x)^(
+            content/(?!.*\.en\.).*|   # German content (no .en. in filename)
+            i18n/de\.toml|
+            static/.*|
+            data/.*
+          )$
+        # args: [-L, word1,word2]  # add English false positives here
