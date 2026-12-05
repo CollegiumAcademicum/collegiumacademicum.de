@@ -2,7 +2,7 @@
 title: "Direktkredit geben"
 novoigl: yes
 ---
-<form method="POST" action="form_direktkredit.php" name="dk-form" onsubmit="return validateDKForm();">
+<form method="POST" action="form_direktkredit.php" name="dk-form">
     <div class="field is-horizontal">
         <div class="field-label"></div>
         <div class="field-body" style="text-align: justify">
@@ -65,25 +65,12 @@ novoigl: yes
     <div class="field is-horizontal">
         <div class="field-label"></div>
         <div class="field-body">
-            <p>Um sicher zustellen, dass Sie kein Computer sind, bitten wir Sie folgende Frage zu beantworten: </p>
-        </div>
-    </div>
-    <div class="field is-horizontal">
-        <div class="field-label"><label class="label">
-            Wieviel ist 5 + 3?</label>
-        </div>
-        <div class="field-body">
             <div class="field">
-                <div class="control has-icons-left has-icons-right">
-                    <input class="input" type="number" name="spam" placeholder="42" value="" required>
-                    <span class="icon is-small is-right">
-                        <i class="icon-exclamation"></i>
-                        <?php echo $SpamErr;?>
-                    </span>
-                </div>
+                <altcha-widget challenge="/lib/altcha-challenge.php" auto="onsubmit"></altcha-widget>
             </div>
         </div>
     </div>
+    <script type="module" src="/js/altcha.min.js"></script>
     <div class="field is-horizontal">
         <div class="field-label"></div>
         <div class="field-body">

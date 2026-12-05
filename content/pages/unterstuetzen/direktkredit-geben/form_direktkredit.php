@@ -30,7 +30,6 @@ $name = trim((string)filter_input(INPUT_POST, 'name', FILTER_UNSAFE_RAW));
 $name = strip_tags($name);
 
 $amount = trim((string)filter_input(INPUT_POST, 'amount', FILTER_UNSAFE_RAW));
-$spam_protection = filter_input(INPUT_POST, 'spam', FILTER_VALIDATE_INT);
 
 $gdpr_check = filter_input(INPUT_POST, 'gdpr', FILTER_VALIDATE_BOOLEAN, FILTER_NULL_ON_FAILURE);
 if ($gdpr_check !== true) {
@@ -44,6 +43,7 @@ if (!is_readable($mail_lib)) {
     redirect_fail('mail_lib_missing');
 }
 require_once $mail_lib;
+require_once __DIR__ . '/../lib/altcha.php';
 
 if (!function_exists('send_mail_without_attachments')) {
     log_form_event('mail_function_missing', ['path' => $mail_lib]);
@@ -66,7 +66,7 @@ $message = "Eingegangen ist:\r\n"
          . "----------------\r\n\r\n"
          . "Eingang-Daten: " . date('Y-m-d H:i:s') . "\r\n\r\n";
 
-if ($spam_protection === 8) {
+if (altcha_valid($_POST['altcha'] ?? '')) {
     try {
         $result = send_mail_without_attachments($to, $subject, $message, $sender, $sender_email);
         log_form_event('mail_send_called', [
@@ -85,7 +85,7 @@ if ($spam_protection === 8) {
         redirect_fail('mail_send_exception');
     }
 } else {
-    log_form_event('spam_check_failed', ['spam_value' => $spam_protection]);
+    log_form_event('spam_check_failed', ['reason' => 'altcha_invalid']);
 
     $fallback = 'https://collegiumacademicum.de/unterstuetzen/direktkredit-geben/';
     $referer = $_SERVER['HTTP_REFERER'] ?? $fallback;
