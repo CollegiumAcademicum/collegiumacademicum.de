@@ -168,28 +168,28 @@ Schreibt uns an <a href="mailto:aula@collegiumacademicum.de">aula@collegiumacade
 <div class="field">
     <label class="label" for="age">Veranstaltungsdatum *</label>
     <div class="control">
-        <input class="label" type="date" id="date" name="date" max="2030-12-31" required/>
+        <input class="input" type="date" id="date" name="date" max="2030-12-31" required/>
     </div>
 </div>
 
 <div class="field">
     <label class="label" for="age">Beginn (inkl. Aufbau) *</label>
     <div class="control">
-        <input class="label" type="time" id="time_start" name="time_start" value="15:00" min="00:00" max="23:59" required/>
+        <input class="input" type="time" id="time_start" name="time_start" value="15:00" min="00:00" max="23:59" required/>
     </div>
 </div>
 
 <div class="field">
     <label class="label" for="age">Ende (inkl. Abbau) *</label>
     <div class="control">
-        <input class="label" type="time" id="time_end" name="time_end" value="19:00" min="00:00" max="23:59" required/>
+        <input class="input" type="time" id="time_end" name="time_end" value="19:00" min="00:00" max="23:59" required/>
     </div>
 </div>
 
 <div class="field">
     <label class="label" for="number_guests">Ungefähre Personenanzahl *</label>
     <div class="control">
-        <input class="label" type="number" id="number_guests" name="number_guests" value="50" min="5" max="660" required/>
+        <input class="input" type="number" id="number_guests" name="number_guests" value="50" min="5" max="660" required/>
     </div>
 </div>
 
