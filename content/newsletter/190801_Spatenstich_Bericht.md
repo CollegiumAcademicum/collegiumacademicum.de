@@ -53,6 +53,3 @@ Mehr Informationen, wie Sie uns finanziell unterstützen können, finden Sie
 
 Mit besten Grüßen,  
 Ihre Projektgruppe Collegium Academicum
-
-
-

@@ -21,7 +21,7 @@ Kooperation mit dem ifeu – auch im Dezember ist wieder viel passiert. Ein
 Highlight stellte der alternative Weihnachtsmarkt am 08.12. auf dem
 Wilhelmsplatz dar. Trotz des durchwachsenen Wetters kamen viele Menschen vorbei.
 Und so konnten wir mit vielen Interessierten bei gemütlicher Atmosphäre und
-Punsch ins Gespräch über das CA und den Fortschritt des Projekts kommen. 
+Punsch ins Gespräch über das CA und den Fortschritt des Projekts kommen.
 
 <div style="display:flex; justify-content:center;">
 	<div style="margin-right: 1em; flex-basis:40%;">
@@ -97,7 +97,7 @@ natürlich dem Möbel-Selbstbau im Altbau mit der CNC-Fräse aktiv mitgestalten.
 Sie möchten den Fortschritt des Projekts mit eigenen Augen sehen? Wir laden Sie
 ganz herzlich zu unseren Exkursionen im neuen Jahr ein:
 
-- __So., 26.01.__ | 14:00-15:30 Uhr | Spaziergang über das Gelände des zukünftigen CA | US-Hospital, Rohrbach 
+- __So., 26.01.__ | 14:00-15:30 Uhr | Spaziergang über das Gelände des zukünftigen CA | US-Hospital, Rohrbach
 - __So., 23.02.__ | 14:00-15:30 Uhr | Spaziergang über das Gelände des zukünftigen CA | US-Hospital, Rohrbach
 - __So., 22.03.__ | 14:00-15:30 Uhr | Spaziergang über das Gelände des zukünftigen CA | US-Hospital, Rohrbach
 

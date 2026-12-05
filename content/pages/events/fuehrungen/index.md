@@ -28,7 +28,7 @@ Falls Sie eine dieser Fragen mit „Ja” beantworten, sind Sie hier richtig. Wi
             <i class="icon-mail-alt"></i>
         </span>
     </div>
-</div> 
+</div>
 <div class="field">
     <label class="label" for="email">Telefon</label>
     <div class="control has-icons-left">
@@ -38,8 +38,8 @@ Falls Sie eine dieser Fragen mit „Ja” beantworten, sind Sie hier richtig. Wi
             <i class="icon-phone"></i>
         </span>
     </div>
-</div> 
-<!-- Schutz vor der Benutzung des Formulars mit Computern. Es ist wird nicht angezeigt. -->
+</div>
+<!-- Prevents the form from being used on computers. It will not be displayed. -->
 <div class="field extra-field">
     <label class="label" for="mail">Ihre E-Mail-Adresse wird hier nicht
     abgefragt, tragen Sie bitte hier nichts ein.</label>

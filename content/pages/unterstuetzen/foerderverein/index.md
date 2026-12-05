@@ -4,11 +4,11 @@ slug: "foerderverein"
 ---
 
 <p style="text-align:justify">
-Über 100 Menschen unterstützen uns regelmäßig als Mitglieder. Diese Unterstützung ist zentral für 
+Über 100 Menschen unterstützen uns regelmäßig als Mitglieder. Diese Unterstützung ist zentral für
 <!--das Orientierungsjahr <a href="https://faltr.de/">falt*r</a>,-->
 das selbstorganisierte, fächerübergreifende Bildungsprogramm aus Workshops, Tutorien und Vorträgen sowie die praxisnahen Bildungsräume wie die öffenen Werkstätten oder den Gemeinschaftsgarten.
 Der Förderverein möchte die Erinnerung an <a href="{{< relref "/pages/ueber-uns/geschichte">}}">das frühere Collegium Academicum in der Seminarstraße 2</a> pflegen, das als Vorbild studentischen Lebens in Selbstverwaltung diente.
-Er fördert somit auch den Austausch zwischen ehemaligen und aktuellen Bewohner*innen und baut eine Gemeinschaft von Förder*innen auf, die hinter dem Gesamtprojekt stehen und zu dessen Erfolg beitragen. 
+Er fördert somit auch den Austausch zwischen ehemaligen und aktuellen Bewohner*innen und baut eine Gemeinschaft von Förder*innen auf, die hinter dem Gesamtprojekt stehen und zu dessen Erfolg beitragen.
 <br><br>
 Hier gibt es einen aktuellen Bericht mit einer Auswahl unserer Vereinstätigkeiten: <a href="/docs/Newsletter_FV_25-04.pdf">Newsletter April 2025</a>.
 <br><br>

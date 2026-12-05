@@ -3,7 +3,7 @@ title: "Geldkompass"
 date: 2018-09-23
 ---
 
-Als Collegium Academicum unterstützen wir das Netzwerk Geldkompass und möchten 
+Als Collegium Academicum unterstützen wir das Netzwerk Geldkompass und möchten
 euch auf folgende Veranstaltung aufmerksam machen:
 
 __Neue Finanzwege gehen! - Exkursion zu Geldanlagen der Zukunft__
@@ -19,7 +19,7 @@ spekuliert. Nachhaltigkeit spielt bei Geldanlagen kaum eine Rolle.
 Wir wollen dagegen mit unserer Exkursion an Hand von Beispielen verschiedene
 Möglichkeiten aufzeigen, wie Geld sinnvoll angelegt werden kann. Dabei
 vermitteln wir zudem Basisinformationen zu einer ökologischen und sozialen
-Geldanlage. 
+Geldanlage.
 
 Uhrzeit:     __16:30 bis ca. 20:00 Uhr.__  
 Treffpunkt:  __Rheinstr. 4, 69126 Heidelberg__  

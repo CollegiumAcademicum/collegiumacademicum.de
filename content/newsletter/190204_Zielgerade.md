@@ -27,7 +27,7 @@ in München, der weltweit größten Fachmesse für Architektur, Materialien und
 Systeme. Dort waren wir mit einem Modell unseres Neubaus auf dem Stand der
 Zukunftsinitiative Bau des Bauministeriums vertreten. Wir konnten zahlreiche
 interessante Gespräche führen und vielversprechende Kontakte in Hinblick auf das
-Thema Sponsoring knüpfen. 
+Thema Sponsoring knüpfen.
 
 ## Ausblick
 

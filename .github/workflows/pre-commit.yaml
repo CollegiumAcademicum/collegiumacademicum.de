@@ -1,0 +1,22 @@
+name: pre-commit
+on:
+  pull_request:
+  push:
+    branches: [master, test]
+
+permissions:
+  contents: read
+
+jobs:
+  pre-commit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: pre-commit/action@v3.0.1
+        env:
+          # betterleaks hook only scans *staged* changes, so it would scan
+          # nothing in CI. Secrets are checked locally (see README).
+          SKIP: betterleaks

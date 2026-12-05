@@ -5,7 +5,7 @@ date: 2024-03-18
 
 
 <div style="text-align: justify">
-Endspurt vor Ostern und vor dem nächsten Einzug! 
+Endspurt vor Ostern und vor dem nächsten Einzug!
 Hier findet ihr die nächsten Eigenleistungstermine in unserem Altbau:
 
 - Di, &emsp;&nbsp;&nbsp; 19.03. &emsp; 18 Uhr️ - open end
@@ -18,7 +18,7 @@ Daraufhin machen wir von <strong>Sa, 23.03. bis Fr, 29.03.2024</strong> nochmal 
 <div class="columns">
 
 <div class="column" style="text-align: justify">
-Schwerpunkt liegt auf den letzten Streicharbeiten, dem Anbringen von Fußleisten und der Endreinigung der fertigen Wohnungen. 
+Schwerpunkt liegt auf den letzten Streicharbeiten, dem Anbringen von Fußleisten und der Endreinigung der fertigen Wohnungen.
 <br><br>
 Wir treffen uns am Mendelejewplatz 1 (zwischen Neu- und Altbau), 69126 Heidelberg-Rohrbach. Um dich anzumelden, schicke uns einfach eine formlose Mail an <a href="mailto:kontakt@collegiumacademicum.de">kontakt@collegiumacademicum.de</a> oder ruf kurz an unter +49 (0)6221 652236.
 <br><br>

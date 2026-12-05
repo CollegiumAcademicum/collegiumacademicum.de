@@ -10,10 +10,10 @@ sich seinem Abschluss und das Orientierungsjahr nimmt Gestalt an. Deshalb gibt
 es auch jetzt wieder einiges zu berichten:
 
 -  Neubau: Außenarbeiten am Laubengang
--  Altbauten: Erste Treffen im Pförtnerhäuschen 
--  Eigenleistung: Mit Tatkraft Richtung Baufertigstellung 
--  Bildung: Planung des Orientierungsjahrs und erste Einzug-Workshops 
--  Finanzierung: Ein solides Fundament 
+-  Altbauten: Erste Treffen im Pförtnerhäuschen
+-  Eigenleistung: Mit Tatkraft Richtung Baufertigstellung
+-  Bildung: Planung des Orientierungsjahrs und erste Einzug-Workshops
+-  Finanzierung: Ein solides Fundament
 -  Termine
 
 #### Neubau: Außenarbeiten am Laubengang
@@ -23,7 +23,7 @@ Laubengang, der unser Fluchtweg sein wird, ist aus nicht brennbaren
 Betonfertigteilen. Warum ein Laubengang? Damit sparen wir beheizte, ungenutzte
 Flächen, wie Treppenhäuser und Flure,  und durch die Offenheit in Richtung
 Innenhof wird der Laubengang zum zentralen Begegnungsort. Von Woche zu Woche
-können fortan über den Laubengang mehr Geschosse erreicht werden. 
+können fortan über den Laubengang mehr Geschosse erreicht werden.
 
 <figure>
 <img alt="Die Treppen-Elemente des Laubengangs stehen schon an Ort und Stelle." src="/newsletter/treppen_elemente_laubengang.jpg" width="100%" />
@@ -41,7 +41,7 @@ sodass die ersten dort abgehaltenen AG-Treffen nicht lange auf sich warten
 ließen. Denn im Erdgeschoss entsteht ein gemütlich eingerichtetes Wohnzimmer,
 das später zum selbstverwalteten Ladencafé werden soll. Es wird als kultureller
 Treffpunkt und Veranstaltungsort sowohl für Bewohner\*innen als auch für die
-umliegende Bevölkerung, externe Initiativen und Gruppen dienen. 
+umliegende Bevölkerung, externe Initiativen und Gruppen dienen.
 
 #### Eigenleistung: Mit Tatkraft Richtung Baufertigstellung
 
@@ -132,7 +132,7 @@ Wir freuen uns über die Umweltbank als verlässliche Partnerin, mit der wir
 erfolgreich einen neuen Kreditvertrag zur Finanzierung des Altbaus abgeschlossen
 haben. Außerdem haben wir sowohl eine Zwischen- als auch Nachfinanzierung für
 den Neubau erhalten. Allerdings sind dadurch gleichzeitig die Gesamtkosten
-gestiegen. 
+gestiegen.
 
 Zudem haben wir mittlerweile eine Summe von dreieinhalb Millionen Euro durch
 Direktkredite unserer Unterstützer\*innen zusammengetragen! Davon kommt eine

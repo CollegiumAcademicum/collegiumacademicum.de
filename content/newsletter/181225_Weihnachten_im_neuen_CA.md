@@ -8,7 +8,7 @@ zahlreiche Menschen haben uns auf unserem bisherigen Weg hin zum CA unterstützt
 Hierfür möchten wir uns noch einmal sehr herzlich bedanken: Nur dank Ihnen
 konnten wir auch in diesem Jahr wieder kräftig voranschreiten und uns dem Ziel des
 Wohnheims ein großes Stück nähern. Einen kleinen [Jahresrückblick](https://collegiumacademicum.de/aktuelles/) können Sie im Bereich Aktuelles auf unserer
-Webseite finden. Wir freuen uns schon sehr auf das nächste Jahr! 
+Webseite finden. Wir freuen uns schon sehr auf das nächste Jahr!
 
 ## Ein Blick nach vorne
 Aber wagen wir einen Blick noch weiter nach vorne: In zwei Jahren werden die

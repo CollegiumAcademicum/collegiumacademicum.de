@@ -18,7 +18,7 @@ im Sommer mit dem Bau starten zu können.
 
 Im Februar, waren wir wieder vermehrt in den Medien vertreten. So gab es neben
 vielen kleineren Beiträgen zwei schöne Fernsehberichte im ZDF Mittagsmagazin
-sowie in der SWR Landesschau: 
+sowie in der SWR Landesschau:
 
 - [SWR Landesschau: Die Studierenden aus Heidelberg bauen ihr eigenes Wohnheim](https://www.swr.de/landesschau-bw/studiogaeste/hannah-hoffmann-und-margarete-over-die-studierenden-aus-heidelberg-bauen-ihr-eigenes-wohnheim/-/id=2248750/did=23280934/nid=2248750/eudlg1/index.html)
 

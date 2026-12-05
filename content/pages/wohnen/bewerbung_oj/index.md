@@ -9,7 +9,7 @@ novoigl: yes
 
 Leider nehmen wir aktuell keine weiteren Bewerbungen entgegen.
 
-Der nächstmögliche Einzugstermin ist der 1. April 2027. Dafür kannst du dich ab Anfang Januar hier bewerben. Der Auswahltag findet am 28.02.2027 statt. Wir freuen uns auf dich!</p> 
+Der nächstmögliche Einzugstermin ist der 1. April 2027. Dafür kannst du dich ab Anfang Januar hier bewerben. Der Auswahltag findet am 28.02.2027 statt. Wir freuen uns auf dich!</p>
 <!--
  <h2>Allgemein</h2>
 <div class="field">
@@ -48,7 +48,7 @@ Der nächstmögliche Einzugstermin ist der 1. April 2027. Dafür kannst du dich 
             <i class="icon-mail-alt"></i>
         </span>
     </div>
-</div> 
+</div>
 <div class="field">
     <label class="label" for="phone">Telefonnummer *</label>
   	<div class="control has-icons-left">
@@ -58,15 +58,14 @@ Der nächstmögliche Einzugstermin ist der 1. April 2027. Dafür kannst du dich 
         </span>
     </div>
 </div> -->
-<!-- Schutz vor der Benutzung des Formulars mit Computern. Es ist wird nicht angezeigt. -->
+<!-- Prevents the form from being used on computers. It will not be displayed. -->
 <!--
 <div class="field extra-field">
-    <label class="label" for="mail">Deine E-Mail-Adresse wird hier nicht
-    abgefragt, trage bitte hier nichts ein.</label>
+    <label class="label" for="mail">Your email address is not requested here; please do not enter anything here.</label>
     <div class="control has-icons-left">
         <input type="email" name="mail" value="" class="input email"
             id="mail" size="55"/>
-    </div> 
+    </div>
 </div>
 <div class="field">
     <label class="label" for="age">Geburtstag *</label>

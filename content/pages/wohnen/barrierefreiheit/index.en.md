@@ -28,7 +28,7 @@ Steps in the building and paths through the building are marked.
 <!--All doors inside the flats have a minimum width of 90 cm and do not have a threshold. The bath door opens to the outside.-->
 <br><br>
 A ramp was built on the south side of the building for access to the old building.
-<!-- Barrierefreie Wohneinheiten im Altbau befinden sich sowohl im Erd- als auch im ersten Obergeschoss. -->
+<!-- Accessible living units in the older building are located on both the ground floor and the first floor. -->
 Four residential units are located on the ground floor and are accessible via the common areas.
 Two further residential units are located on the first floor and are accessible via a stair lift.
 <br><br>

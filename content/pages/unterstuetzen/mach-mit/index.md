@@ -22,14 +22,14 @@ Komm gerne vorbei, wenn du am Projekt interessiert bist, einsteigen möchtest od
     <div class="grid-col">
         {{< img src="ag_werkstatt" attr="CA"/>}}
         <div class="" style="text-align: justify">
-            Die AG Werkstatt steht für gemeinsames Bohren, Basteln und Bauen – und ist damit der perfekte Ausgleich zum Arbeitsalltag am Laptop! Das Beste dabei ist, es entstehen ziemlich coole und praktische Dinge für unser Wohnheim. Denn je mehr wir selbst herstellen, desto kostengünstiger und ressourcenschonender leben wir. Unsere Schränke, Betten und Schreibtische haben wir beispielsweise mit unserer eigenen CNC-Fräse hergestellt. Auch die Schiebetüren für unsere flexiblen Zimmer haben wir in Eigenleistung konzeptioniert, ausprobiert und schließlich in Serienproduktion für das gesamte Wohnheim angefertigt. Jede Woche legen wir als AG Werkstatt einen Termin fest, an dem wir die unterschiedlichsten Bau und Reparaturarbeiten angehen. 
+            Die AG Werkstatt steht für gemeinsames Bohren, Basteln und Bauen – und ist damit der perfekte Ausgleich zum Arbeitsalltag am Laptop! Das Beste dabei ist, es entstehen ziemlich coole und praktische Dinge für unser Wohnheim. Denn je mehr wir selbst herstellen, desto kostengünstiger und ressourcenschonender leben wir. Unsere Schränke, Betten und Schreibtische haben wir beispielsweise mit unserer eigenen CNC-Fräse hergestellt. Auch die Schiebetüren für unsere flexiblen Zimmer haben wir in Eigenleistung konzeptioniert, ausprobiert und schließlich in Serienproduktion für das gesamte Wohnheim angefertigt. Jede Woche legen wir als AG Werkstatt einen Termin fest, an dem wir die unterschiedlichsten Bau und Reparaturarbeiten angehen.
 
 
         </div>
     </div>
 <br>
 <p style="text-align: justify">
-Das Coolste ist: Man lernt immer etwas Neues! Vom Lattenrost bauen, übers Wasserhahn reparieren bis hin zum Wände einreißen, gibt es immer wieder was anderes zu tun. Und wenn das Baustellenradio läuft, macht die Arbeit an Fußleisten, Holzbänken und Co. noch mehr Spaß. Auch die unzähligen Kaffees, Kuchenstücke oder Lieblingsgerichte, die uns während der Arbeiten in den WGs angeboten werden, tragen zwar nicht unbedingt zur Produktivität wohl aber zur Motivation bei. 
+Das Coolste ist: Man lernt immer etwas Neues! Vom Lattenrost bauen, übers Wasserhahn reparieren bis hin zum Wände einreißen, gibt es immer wieder was anderes zu tun. Und wenn das Baustellenradio läuft, macht die Arbeit an Fußleisten, Holzbänken und Co. noch mehr Spaß. Auch die unzähligen Kaffees, Kuchenstücke oder Lieblingsgerichte, die uns während der Arbeiten in den WGs angeboten werden, tragen zwar nicht unbedingt zur Produktivität wohl aber zur Motivation bei.
 <br>
 <br>
 Doch das ist noch nicht alles: Die AG Werkstatt ist verbunden mit verschiedenen Untergruppen, dazu gehören…
@@ -41,7 +41,7 @@ Doch das ist noch nicht alles: Die AG Werkstatt ist verbunden mit verschiedenen 
   <li><b>die Fahrrad Gruppe:</b><br>Die Fahrrad Gruppe koordiniert einen Raum im Altbau, in dem sowohl CA-Bewohnende als auch Menschen aus der Umgebung ihr Fahrrad reparieren können. Zu den Öffnungszeiten wird Werkzeug bereitgestellt und es gibt Unterstützung durch erfahrene Fahrradbastler*innen aus der Fahrrad Initiative. Weitere Informationen und die aktuellen Öffnungszeiten der Fahrrad-Werkstatt gibt es unter <a href="{{< relref "/pages/hausprojekt/fahrradwerkstatt" >}}">Hausprojekt > Fahrradwerkstatt</a>. </li>
 </ul>
 <br>
-Die Gruppen arbeiten selbstverständlich eng zusammen, das ist nicht nur wichtig für die Koordination der Aufgaben, sondern auch für unser Gemeinschaftsgefühl! 
+Die Gruppen arbeiten selbstverständlich eng zusammen, das ist nicht nur wichtig für die Koordination der Aufgaben, sondern auch für unser Gemeinschaftsgefühl!
 </div>
 
 
@@ -50,7 +50,7 @@ Die Gruppen arbeiten selbstverständlich eng zusammen, das ist nicht nur wichtig
     <div class="grid-col">
         {{< img src="ag_raum" attr="CA"/>}}
         <div class="" style="text-align: justify">
-            Hey, wir sind die AG Raum, ein offener und bunt gemischter Haufen an Personen, die Bock auf Kultur, Austausch und Begegnung haben. Wir kümmern uns vorwiegend um die öffentlichen und zu mietenden Räumlichkeiten unseres Projektes. Darunter zählt zum Einen unsere große Aula mit der Gemeinschaftsküche, Bar, unserer Musikanlage, Beamer, Leinwand und vielen individuellen Nutzungsmöglichkeiten, zum anderen unser Seminarraum, der durch eine flexible Trennwand in zwei kleinere Räume geteilt werden kann. In unseren Räumlichkeiten finden regelmäßig Veranstaltungen verschiedenster Art statt. Von Partys und Feiern über Vorträge und Lesungen bis hin zu Workshops, Austauschtreffen und Tagungen ist alles mit dabei. 
+            Hey, wir sind die AG Raum, ein offener und bunt gemischter Haufen an Personen, die Bock auf Kultur, Austausch und Begegnung haben. Wir kümmern uns vorwiegend um die öffentlichen und zu mietenden Räumlichkeiten unseres Projektes. Darunter zählt zum Einen unsere große Aula mit der Gemeinschaftsküche, Bar, unserer Musikanlage, Beamer, Leinwand und vielen individuellen Nutzungsmöglichkeiten, zum anderen unser Seminarraum, der durch eine flexible Trennwand in zwei kleinere Räume geteilt werden kann. In unseren Räumlichkeiten finden regelmäßig Veranstaltungen verschiedenster Art statt. Von Partys und Feiern über Vorträge und Lesungen bis hin zu Workshops, Austauschtreffen und Tagungen ist alles mit dabei.
         </div>
     </div>
 <br>
@@ -59,7 +59,7 @@ Wir als AG Raum sind die erste Anlaufstelle für alle, die eine Veranstaltung au
 <br><br>
 An unsere AG angegliedert existiert seit April 2024 der Kulturverein über den wir hin und wieder auch eigene Veranstaltungen organisieren, zum Beispiel unsere regelmäßige Wohnheimsparty RambaCAmba. Hierfür gilt es, Getränke zu besorgen, Bar- und andere Schichten zu füllen und die Aula zu dekorieren und technisch auszustatten. Bei allen öffentlichen Veranstaltungen sind jederzeit alle Interessierte willkommen, sich mit eigenen Ideen und Beiträgen einzubringen.
 <br><br>
-Kurzum, wir sind stets darum bemüht, das Gemeinschaftsleben etwas bunter zu gestalten und den Alltag der Menschen durch vielfältige kulturelle Beiträge zu bereichern. Darüber hinaus sind wir als AG Raum auch für die Verwaltungsarbeiten rund um die Räumlichkeiten zuständig, z.B. für die Verwaltung der Raumnutzungsverträge und die Buchhaltung der Mieteinnahmen. 
+Kurzum, wir sind stets darum bemüht, das Gemeinschaftsleben etwas bunter zu gestalten und den Alltag der Menschen durch vielfältige kulturelle Beiträge zu bereichern. Darüber hinaus sind wir als AG Raum auch für die Verwaltungsarbeiten rund um die Räumlichkeiten zuständig, z.B. für die Verwaltung der Raumnutzungsverträge und die Buchhaltung der Mieteinnahmen.
 <br><br>
 Wir freuen uns immer über neue Anfragen und  Kooperationsmöglichkeiten sowie helfende Hände und kreative Ideen. Vielleicht bist ja auch du interessiert, dann melde dich einfach bei uns!
 </p>
@@ -85,7 +85,7 @@ Wir freuen uns immer über neue Anfragen und  Kooperationsmöglichkeiten sowie h
   <li>Online-Auftritte mit Text- und Fotobeiträgen pflegen (Homepage, <a href="https://www.facebook.com/CollegiumAcademicum">Facebook</a>, <a href="https://www.instagram.com/collegiumacademicum">Instagram</a> etc.)</li>
   <li>Newsletter schreiben</li>
 </ul>
-  
+
 </div>
 
 <div x-show="activeSlide === 4">
@@ -113,7 +113,7 @@ Die Unterarbeitsgruppe Buchhaltung ist für die Dokumentation unserer Finanzen z
   <li>Sponsor*innen finden, verhandeln, Gegenleistungen erbringen</li>
   <li>Buchhaltung/Verwaltung: Rechnungen einpflegen, Kredite verwalten, Konten verwalten, Steuererklärungen …</li>
 </ul>
-  
+
 </div>
 
 <div x-show="activeSlide === 5">
@@ -155,7 +155,7 @@ Die einzige Voraussetzung ist, dass du Lust hast, mit Linux zu arbeiten und in d
   <li>Ansprechen von Betrieben und Institutionen, um Kooperationen zu entwickeln</li>
   <li>Planung des Besuchs von Bildungsveranstaltungen und Vorträgen</li>
 </ul>
-  
+
 </div>
 
 
@@ -177,7 +177,7 @@ Die einzige Voraussetzung ist, dass du Lust hast, mit Linux zu arbeiten und in d
   <li>Rahmenprogramm für Arbeitseinsätze gestalten</li>
   <li>Gesprächsrunden</li>
 </ul>
-  
+
 </div>
 
 <div x-show="activeSlide === 8">

@@ -15,7 +15,7 @@ innovative Holzbauweise unseres Neubaus. Diese europäischen Fördermittel werde
 vom Ministerium für Ländlichen Raum und Verbraucherschutz Baden-Württemberg
 vergeben. Insgesamt erhalten wir also aus dem Förderprogramm „Holz Innovativ“
 und den schon bewilligten Bundesfördermitteln aus dem Programm „Variowohnen“
-2,69 Millionen Euro! 
+2,69 Millionen Euro!
 
 ## Direktkredite und Spenden über 1 Million – Danke!
 In den letzten Wochen konnten wir erfreut die eine Millionen-Euro-Marke an

@@ -5,23 +5,23 @@ date: 2022-04-20
 
 #### Gemeinschaftsbildung, Selbstverwaltung und Wissensvermittlung
 
-In den letzten zwei Monaten haben wir uns intensiv der Planung von Veranstaltungen rund um den Einzug gewidmet. 
+In den letzten zwei Monaten haben wir uns intensiv der Planung von Veranstaltungen rund um den Einzug gewidmet.
 Die bevorstehende Eröffnung des CA in diesem Sommer ist etwas ganz Besonderes.
 
 Das Zusammenleben in einer so großen Gemeinschaft sehen wir als Lernprozess, der Zeit und auch aktive Anstrengungen
-braucht. Deshalb wollen wir diesen Prozess schon vor dem Einzug anstoßen und die Menschen mit Workshops, Vorträgen und 
-Gruppenaktivitäten auf das selbstverwaltete Wohnen vorbereiten. Dazu gehören Beiträge/Skillshares für ein gutes 
-soziales Miteinander, z.B. Konsensfindung, Moderation und Vermeidung von Diskriminierung. Auch theoretisches Wissen 
-über unser eigenes Wohnprojekt und dessen Geschichte, Suffizienzpraktiken und zur sozialökologischen 
+braucht. Deshalb wollen wir diesen Prozess schon vor dem Einzug anstoßen und die Menschen mit Workshops, Vorträgen und
+Gruppenaktivitäten auf das selbstverwaltete Wohnen vorbereiten. Dazu gehören Beiträge/Skillshares für ein gutes
+soziales Miteinander, z.B. Konsensfindung, Moderation und Vermeidung von Diskriminierung. Auch theoretisches Wissen
+über unser eigenes Wohnprojekt und dessen Geschichte, Suffizienzpraktiken und zur sozialökologischen
 Transformation wollen wir vermitteln. Bei der Programmgestaltung arbeiten wir eng mit anderen Initiativen/Organisationen
 in Heidelberg und Umgebung zusammen.
 
 Die Veranstaltungen ermöglichen es den zukünftigen Bewohner\*innen, schon vor Einzug im Projekt anzukommen und als Gruppe
-zusammenzuwachsen. 
+zusammenzuwachsen.
 
-An dem Veranstaltungswochenende geht es um den Einstieg in die Selbstverwaltung und um die Werte, die uns im CA 
-verbinden. Dazu haben wir am Samstag, dem 30. April, die angehenden Wohnprojektberater\*innen Magnus Pagendarm 
-(https://www.gemeinschaftlich-leben.vision/) und Afra Höck zu Gast, die einen Tagesworkshop zur praktischen 
+An dem Veranstaltungswochenende geht es um den Einstieg in die Selbstverwaltung und um die Werte, die uns im CA
+verbinden. Dazu haben wir am Samstag, dem 30. April, die angehenden Wohnprojektberater\*innen Magnus Pagendarm
+(https://www.gemeinschaftlich-leben.vision/) und Afra Höck zu Gast, die einen Tagesworkshop zur praktischen
 Demokratiebildung geben. Der Workshop wird gefördert durch die [Rosa Luxemburg Stiftung Baden-Württemberg](https://bw.rosalux.de/).
 
 <div class="columns" style="margin-top: 2em;">

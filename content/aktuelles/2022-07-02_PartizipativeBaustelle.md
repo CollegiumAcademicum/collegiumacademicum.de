@@ -145,18 +145,18 @@ unserem [Facebook-Profil](https://de-de.facebook.com/CollegiumAcademicum) vorbei
 
 #### Bildung: Einzugsveranstaltungen für zukünftige Bewohner\*innen
 
-Im Sommer ziehen die ersten Bewohner\*innen in unseren schönen Holz-Neubau und füllen ihn mit Leben. Damit sich alle Einziehenden ins Wohnprojekt einfinden, das CA und seine Strukturen kennenlernen und ihren Platz in der Selbstverwaltung finden, führen wir eine Reihe von Veranstaltungen durch. Am 25. und 26. Juni veranstalteten wir einen Projekttag zum Thema „Das CA als politischer Ort". Dabei gab es auch einen „Dialog der Generationen", bei dem sich ehemalige Mitglieder des „alten CA" aus der Seminarstraße im Rahmen einer Podiumsdiskussion mit zukünftigen Einziehenden und anderen Interessierten austauschten. 
+Im Sommer ziehen die ersten Bewohner\*innen in unseren schönen Holz-Neubau und füllen ihn mit Leben. Damit sich alle Einziehenden ins Wohnprojekt einfinden, das CA und seine Strukturen kennenlernen und ihren Platz in der Selbstverwaltung finden, führen wir eine Reihe von Veranstaltungen durch. Am 25. und 26. Juni veranstalteten wir einen Projekttag zum Thema „Das CA als politischer Ort". Dabei gab es auch einen „Dialog der Generationen", bei dem sich ehemalige Mitglieder des „alten CA" aus der Seminarstraße im Rahmen einer Podiumsdiskussion mit zukünftigen Einziehenden und anderen Interessierten austauschten.
 <div>
 <div style="float: right">
 <img src="/newsletter/03_logo_buergerstiftung.png" width="100%" />
 </div>
 <div>
-Zudem fand ein Workshop zum Thema „Konsensfindung und Moderation" statt - Grundlage für unsere kollektiven Entscheidungsfindungen. Die Freude über die baldige Fertigstellung des Neubaus war spürbar und die Motivation unter den zahlreichen Teilnehmer*innen groß. 
+Zudem fand ein Workshop zum Thema „Konsensfindung und Moderation" statt - Grundlage für unsere kollektiven Entscheidungsfindungen. Die Freude über die baldige Fertigstellung des Neubaus war spürbar und die Motivation unter den zahlreichen Teilnehmer*innen groß.
 </div>
 </div>
 
 
-Viele von ihnen nutzten die Gelegenheit auch, um zukünftige Mitbewohner\*innen kennenzulernen. Einen ausführlichen Bericht sowie einige Bilder zum Auftakt unserer Veranstaltungsreihe rund um den Aufbau einer nachhaltigen Selbstverwaltung finden Sie weiter unten. Wir freuen uns sehr, dass diese Veranstaltung durch die [Bürgerstiftung Heidelberg](http://www.buergerstiftung-heidelberg.de/) gefördert wurde. 
+Viele von ihnen nutzten die Gelegenheit auch, um zukünftige Mitbewohner\*innen kennenzulernen. Einen ausführlichen Bericht sowie einige Bilder zum Auftakt unserer Veranstaltungsreihe rund um den Aufbau einer nachhaltigen Selbstverwaltung finden Sie weiter unten. Wir freuen uns sehr, dass diese Veranstaltung durch die [Bürgerstiftung Heidelberg](http://www.buergerstiftung-heidelberg.de/) gefördert wurde.
 Auch bekamen wir am Freitag, dem 24. Juni, Besuch von der IBA. Durch eine
 Diskussionsrunde ließen wir alles noch einmal Revue passieren und
 konnten einen schönen Rückblick auf den bereits gegangenen Weg mit dem

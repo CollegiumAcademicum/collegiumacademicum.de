@@ -31,10 +31,9 @@ If you would like to share one double room as a couple, please fill out the appl
         </span>
     </div>
 </div>
-<!-- Schutz vor der Benutzung des Formulars mit Computern. Es ist wird nicht angezeigt. -->
+<!-- Prevents the form from being used on computers. It will not be displayed. -->
 <!-- <div class="field extra-field">
-    <label class="label" for="mail">Deine E-Mail-Adresse wird hier nicht
-    abgefragt, trage bitte hier nichts ein.</label>
+    <label class="label" for="mail">Your email address is not requested here; please do not enter anything here.</label>
     <div class="control has-icons-left">
         <input type="email" name="mail" value="" class="input email"
             id="mail" size="55"/>

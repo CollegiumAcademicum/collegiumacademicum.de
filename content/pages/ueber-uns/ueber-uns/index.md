@@ -27,7 +27,7 @@ Bildungsprogramm einen Teil dazu beitragen und Verantwortung
 Die wichtigsten Informationen über unser Projekt haben wir in unserem <a href="/media/2023_Flyer_allgemein_digital.pdf">Flyer</a> zusammengefasst.
 <br><br>
 Viele Menschen haben sich in der Vergangenheit für das CA eingesetzt und stehen
-weiter dem Projekt nahe. 
+weiter dem Projekt nahe.
 <br>
 <br>
 <figure >

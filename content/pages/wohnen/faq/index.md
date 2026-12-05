@@ -78,7 +78,7 @@ Nein, dies hat keinen Einfluss auf die Bewerbungschancen. Der finanzielle Hinter
 Falls du beim Auswahltag eine Zusage bekommen hast, laden wir dich zu einem WG-Findungs-Tag ein, bei dem du die einzelnen WGs kennenlernen kannst, in denen Zimmer frei werden. Danach kannst du eine Rückmeldung geben, welche WGs du dir vorstellen bzw. nicht vorstellen kannst. Ebenso können die WGs Rückmeldungen geben. Wir versuchen, alle Wünsche möglichst gut zu berücksichtigen.
 {{< /accordion >}}
 {{< accordion "Ich habe ein Haustier, darf das mit mir in das CA einziehen?" >}}
-Nein. Im Wohnheim sind grundsätzlich keine Haustiere erlaubt. Die einzige Ausnahme sind Assistenztiere. 
+Nein. Im Wohnheim sind grundsätzlich keine Haustiere erlaubt. Die einzige Ausnahme sind Assistenztiere.
 {{< /accordion >}}
 {{< accordion "Kann ich meine eigenen Möbel mitbringen?" >}}
 Jedes Zimmer wird grundsätzlich möbliert vermietet (Schreibtisch, Schrank, Bett). Es ist aber nach Absprache auch möglich, eigene Möbel mitzubringen.

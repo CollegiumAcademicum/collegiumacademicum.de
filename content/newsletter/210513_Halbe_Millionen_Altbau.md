@@ -82,7 +82,7 @@ unsere [Homepage](https://collegiumacademicum.de/einziehen/) eingereicht werden.
 In den nächsten Wochen werden wir außerdem einzelne Bewohner\*innen auf
 [Instagram](https://www.instagram.com/collegiumacademicum/) vorstellen.
 
-## Arbeiten in Eigenleistung 
+## Arbeiten in Eigenleistung
 
 Unsere AG Eigenleistung läuft aktuell auf Hochtouren. Mittlerweile ist die
 Werkstatt fast jeden Tag in Betrieb. Es wird gefräst, abgeschliffen,
@@ -127,4 +127,3 @@ Mit herzlichen Grüßen
 Ihre Projektgruppe des CA
 
 P.S.: Einblicke in die Arbeit der Projektgruppe finden Sie auch auf [Facebook](https://www.facebook.com/CollegiumAcademicum/) und [Instagram](https://www.instagram.com/collegiumacademicum/).
-

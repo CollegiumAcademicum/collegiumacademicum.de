@@ -7,7 +7,7 @@ novoigl: yes
 <form action="/fuehrungen/send.php" method="post" accept-charset="utf-8">
 <p>Would you like to visit the CA in person? Or would you like to find out what life is like at the CA?
 
-If you answer ‘yes’ to any of these questions, you've come to the right place. We are happy to offer guided tours of the CA on request. We will explain the residential concept of the housing project, how the self-administration works and show you a flat from the inside. 
+If you answer ‘yes’ to any of these questions, you've come to the right place. We are happy to offer guided tours of the CA on request. We will explain the residential concept of the housing project, how the self-administration works and show you a flat from the inside.
 </p>
 
 <h2>Request for a guided tour</h2>
@@ -29,7 +29,7 @@ If you answer ‘yes’ to any of these questions, you've come to the right plac
             <i class="icon-mail-alt"></i>
         </span>
     </div>
-</div> 
+</div>
 <div class="field">
     <label class="label" for="email">Phone</label>
     <div class="control has-icons-left">
@@ -39,8 +39,8 @@ If you answer ‘yes’ to any of these questions, you've come to the right plac
             <i class="icon-phone"></i>
         </span>
     </div>
-</div> 
-<!-- Schutz vor der Benutzung des Formulars mit Computern. Es ist wird nicht angezeigt. -->
+</div>
+<!-- Prevents the form from being used on computers. It will not be displayed. -->
 <div class="field extra-field">
     <label class="label" for="mail">Your e-mail address is not requested here, please do not enter anything.</label>
     <div class="control has-icons-left">
@@ -114,7 +114,7 @@ If you answer ‘yes’ to any of these questions, you've come to the right plac
 </div>
 <script type="module" src="/js/altcha.min.js"></script>
 <p>After submitting, you will receive a confirmation mail to your given address.</p>
-<p>Please note that due to limited capacity, we can currently only offer guided tours to larger groups (10 or more people). 
+<p>Please note that due to limited capacity, we can currently only offer guided tours to larger groups (10 or more people).
 </p>
 <p>We only keep this data until the day of the tour. After that, it will be deleted. Please see our <a href="https://collegiumacademicum.de/datenschutz/">Privacy Policy</a> for further information.</p>
 

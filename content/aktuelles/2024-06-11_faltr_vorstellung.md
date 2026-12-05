@@ -37,7 +37,7 @@ Zuletzt fand ein Rap-Workshop mit der [Who.am.I-Creative Academy](https://whoami
 
 ### Wozu ist der falt*r gut?
 
-Der falt*r macht Mut, die eigenen Kompetenzen in Gemeinschaft zu entdecken: Ob in systemischen Coachings zur Persönlichkeitsentwicklung, kreativen Ausdrucksmöglichkeiten in Theater- oder Rapworkshops, bei handwerklichen Arbeiten im Garten oder der Holzwerkstatt des CA - hier kann vieles ausprobiert und gemeinsam reflektiert werden. Die Kooperation mit Heidelberger Hochschulen und Betrieben gibt den jungen Menschen die Möglichkeit, Seminare und Vorlesungen zu besuchen oder sich in Form von Praktika zu orientieren. Ein pädagogisches Begleitteam steht den Teilnehmenden während der gesamten Orientierungszeit zur Seite. 
+Der falt*r macht Mut, die eigenen Kompetenzen in Gemeinschaft zu entdecken: Ob in systemischen Coachings zur Persönlichkeitsentwicklung, kreativen Ausdrucksmöglichkeiten in Theater- oder Rapworkshops, bei handwerklichen Arbeiten im Garten oder der Holzwerkstatt des CA - hier kann vieles ausprobiert und gemeinsam reflektiert werden. Die Kooperation mit Heidelberger Hochschulen und Betrieben gibt den jungen Menschen die Möglichkeit, Seminare und Vorlesungen zu besuchen oder sich in Form von Praktika zu orientieren. Ein pädagogisches Begleitteam steht den Teilnehmenden während der gesamten Orientierungszeit zur Seite.
 
 ### Weiterleiten und sich bewerben
 

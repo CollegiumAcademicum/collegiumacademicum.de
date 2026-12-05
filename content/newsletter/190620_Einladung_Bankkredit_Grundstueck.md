@@ -7,7 +7,7 @@ Liebe Unterstützer*innen,
 
  <p style="margin:0 auto; padding:20px;width:60%;">
 	„Manchmal muss man seinen Träumen eine Chance geben, hätte ich das nicht getan,
-	wäre ich jetzt nicht Astronaut.“<br /> 
+	wäre ich jetzt nicht Astronaut.“<br />
 	<em>-- Alexander Gerst</em>
  </p>
 Mit diesem passenden Zitat möchten wir uns nach etwas längerer Sendepause bei
@@ -58,7 +58,3 @@ bringen Sie diese einfach mit.
 Mit besten Grüßen,
 
 Ihre Projektgruppe Collegium Academicum
-
-
-
-

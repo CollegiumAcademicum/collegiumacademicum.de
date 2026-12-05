@@ -53,7 +53,7 @@ sehen Sie den Stand der Arbeiten am 04. November:
 
 Sie möchten den aktuellen Stand mit eigenen Augen zu sehen und/ oder uns
 persönlich begegnen? Wir möchten Sie herzlich dazu einladen, uns im Rahmen der
-folgenden Veranstaltungen zu begegnen: 
+folgenden Veranstaltungen zu begegnen:
 
 - __Sonntag, 10.11.__ | 15h | [Ab in den Süden – der Karlstorbahnhof zu Besuch bei uns](https://www.karlstorbahnhof.de/ab-in-den-sueden/zusammen-leben/) | US-Hospital, Rohrbach  
 

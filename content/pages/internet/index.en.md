@@ -6,7 +6,7 @@ slug: "Internet"
 
 # Setup of the WLAN
 
-On this page we explain how to log in to the WLAN.   
+On this page we explain how to log in to the WLAN.  
 First you need your personal access data. You get them at the AG-Mietverwaltung. It is recommended to change the default password. To do this:
 
 1. go to the [Intranet](https://intranet.ca-hd.de/) and log in.
@@ -76,4 +76,3 @@ First you need your personal access data. You get them at the AG-Mietverwaltung.
     - Identity: (you get it from AG IT or with the collection documents)
     - Password: (you will receive it from AG IT or with the collection documents)
     - Click Connect
-

@@ -39,7 +39,7 @@ Allerdings verzögern sich die Abrissarbeiten des alten Krankenhausgebäudes (di
 aus, dass wir im neuen Jahr mit dem Bau starten werden.
 
 Wer Lust hat auf ein persönliches Gespräch, kann uns auf dem alternativen
-Weihnachtsmarkt in der Weststadt am **Sonntag, den 08.12.19 ab 12 Uhr** treffen.   
+Weihnachtsmarkt in der Weststadt am **Sonntag, den 08.12.19 ab 12 Uhr** treffen.  
 Oder wollt ihr die CA Fläche kennenlernen sowie den Fortschritt der Abrissarbeiten begutachten? Dann kommt doch zur Exkursion auf die Fläche eine Woche später
 am **Sonntag, den 15.12.19 um 14 Uhr**. Wir freuen uns auf euch!
 

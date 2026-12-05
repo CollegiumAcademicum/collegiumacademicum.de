@@ -10,4 +10,3 @@ ehemaligen US-Hospitals in Heidelberg-Rohrbach statt.
 Wir möchten euch alle gerne dabei haben. Deswegen haben wir heute eine <a
 href="https://collegiumacademicum.de/spatenstich">Einladung</a> online gestellt.
 Bringt Freund*innen mit. Wir freuen uns sehr auf euch.
-

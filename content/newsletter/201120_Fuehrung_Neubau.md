@@ -21,7 +21,7 @@ bieten, uns kennenzulernen sowie insbesondere den Fortschritt des Holzbaus zu
 bestaunen.
 
 Heutige Themen:
-- Neubau – Der Holzbau hat begonnen! 
+- Neubau – Der Holzbau hat begonnen!
 - Altbauten – Planung geht voran, Finanzierung in Arbeit
 - Termine: digitale Führungen
 
@@ -87,9 +87,9 @@ erhalten Sie auf unserer [Webseite](https://collegiumacademicum.de/) oder
 telefonisch unter 06221 – 7291369.
 
 Beantragen Sie hier unkompliziert die Vertragsunterlagen und unterstützen Sie
-uns mit einem [Direktkredit](https://collegiumacademicum.de/direktkredit-geben/). 
+uns mit einem [Direktkredit](https://collegiumacademicum.de/direktkredit-geben/).
 
-## Termine: digitale Führungen 
+## Termine: digitale Führungen
 
 Sie sind neugierig und haben Lust, sich den Baufortschritt mit eigenen Augen
 anzusehen? Wir laden Sie herzlich zu unseren nächsten digitalen Führungen ein!
@@ -103,7 +103,7 @@ an uns haben, können Sie gerne eine Mail an kontakt@collegiumacademicum.de
 schreiben und wir werden Ihre Frage im Livestream beantworten. Wir freuen uns
 auf Sie!
 
-- So, 22.11. | 14 h | digitaler Spaziergang über das Gelände des zukünftigen CA 
+- So, 22.11. | 14 h | digitaler Spaziergang über das Gelände des zukünftigen CA
 - So, 13.12. | 14 h | digitaler Spaziergang über das Gelände des zukünftigen CA
 
 Trotz der aktuellen Situation möchten wir Ihnen bei Interesse die Möglichkeit

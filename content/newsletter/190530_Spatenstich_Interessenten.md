@@ -29,6 +29,3 @@ Dein Team Collegium Academicum
 P.S.: Entschuldige, falls Du diese Nachricht mehrmals erhältst. Es kann
 vorkommen, dass Du bei uns auf mehreren Listen stehst und deswegen nicht nur
 eine Einladung erhältst, sondern gleich mehrere.
-
-
-

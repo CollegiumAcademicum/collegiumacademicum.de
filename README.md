@@ -6,7 +6,7 @@
 
 This repo contains the code and content of collegiumacademicum.de.
 
-## Commiting workflow
+## Committing workflow
 
 You want to edit the website? _Great_!
 
@@ -50,6 +50,27 @@ git clone https://github.com/CollegiumAcademicum/collegiumacademicum.de
 yarn install
 ```
 
+## Pre-commit hooks
+
+Please install the [pre-commit](https://pre-commit.com) hooks once after cloning. They run automatically on every `git commit` and block commits that contain secrets (via [Betterleaks](https://github.com/betterleaks/betterleaks)), large files, broken TOML/YAML/JSON, merge-conflict markers or whitespace errors. The hooks are defined in [.pre-commit-config.yaml](.pre-commit-config.yaml).
+
+```bash
+pipx install pre-commit   # or: pip install --user pre-commit
+pre-commit install        # run once inside the cloned repo
+```
+
+The first commit afterwards is slow, because pre-commit downloads the hook tools (Betterleaks is built with Go, which pre-commit fetches automatically).
+
+| Command                          | Function                                                    |
+| -------------------------------- | ----------------------------------------------------------- |
+| `pre-commit run --all-files`     | Run all hooks on every file, not only on the staged ones    |
+| `pre-commit autoupdate`          | Update the hook versions in `.pre-commit-config.yaml`       |
+| `git commit --no-verify`         | Skip the hooks. Please don't, especially not for secrets!   |
+
+Some hooks fix files automatically (e.g. trailing whitespace). In that case the commit is aborted: review the changes, `git add` them and commit again.
+
+If a secret was committed by accident, **rotate it immediately**. Removing it from the git history is not enough.
+
 ## Compiling
 
 | Command      | Function                                                             |
@@ -59,7 +80,7 @@ yarn install
 
 ### Audio files
 
-The audio files for the CA Ausstellung are way to big to put them in the Git project. Also having them in the content folder makes hugo considerably slower just because theyre huge. Therefore they have to be put into the web space by hand. Into the `/audio/` folder.
+The audio files for the CA Ausstellung are way to big to put them in the Git project. Also having them in the content folder makes hugo considerably slower just because they are huge. Therefore they have to be put into the web space by hand. Into the `/audio/` folder.
 
 ## Shortcodes
 
@@ -81,7 +102,7 @@ You can use the following custom shortcodes in the content markdown files to get
 Encode videos two times as [recommended by Mozilla](https://developer.mozilla.org/en-US/docs/Web/Media/Formats/Video_codecs):
 
 - One with MP4 and libx264 Video + AAC audio
-  
+
 ```bash
 ffmpeg -i input.mp4 -c:a aac -crf 20 -preset slow -vf scale=-1:1080 output.mp4
 ```

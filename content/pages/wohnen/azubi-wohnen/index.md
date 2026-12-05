@@ -40,7 +40,7 @@ Du kannst die Wohn- und Ausbildungsbegleitung nutzen, wenn du:
 - im **Collegium Academicum** wohnst oder dem Wohnheim verbunden bist,
 - zwischen **16 und 25 Jahren** alt bist.
 
-Besonders willkommen sind internationale Auszubildende, die Unterstützung bei der Integration und beim Spracherwerb brauchen. 
+Besonders willkommen sind internationale Auszubildende, die Unterstützung bei der Integration und beim Spracherwerb brauchen.
 
 ## Interesse? So geht's weiter!
 

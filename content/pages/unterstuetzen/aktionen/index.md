@@ -7,7 +7,7 @@ aliases: [/summerschool/]
 ## Letzte Arbeitseinsätze vor Ostern 🐣
 
 <div style="text-align: justify">
-Endspurt vor Ostern und vor dem nächsten Einzug! 
+Endspurt vor Ostern und vor dem nächsten Einzug!
 Hier findet ihr die nächsten Eigenleistungstermine in unserem Altbau:
 
 - Di, &emsp;&nbsp;&nbsp; 19.03. &emsp; 18 Uhr️ - open end
@@ -20,7 +20,7 @@ Daraufhin machen wir von <strong>Sa, 23.03. bis Fr, 29.03.2024</strong> nochmal 
 <div class="columns">
 
 <div class="column" style="text-align: justify">
-Schwerpunkt liegt auf den letzten Streicharbeiten, dem Anbringen von Fußleisten und der Endreinigung der fertigen Wohnungen. 
+Schwerpunkt liegt auf den letzten Streicharbeiten, dem Anbringen von Fußleisten und der Endreinigung der fertigen Wohnungen.
 <br><br>
 Wir treffen uns am Mendelejewplatz 1 (zwischen Neu- und Altbau), 69126 Heidelberg-Rohrbach. Um dich anzumelden, schicke uns einfach eine formlose Mail an <a href="mailto:kontakt@collegiumacademicum.de">kontakt@collegiumacademicum.de</a> oder ruf kurz an unter +49 (0)6221 652236.
 <br><br>
@@ -221,7 +221,7 @@ Ausbildungsschritt stattfinden <a href="/bildung">Bildung</a>.
 Im Sinne der Selbstverwaltung und um die Baukosten niedrig zu halten, machen wir einen Teil der Arbeit in Eigenleistung.
 Konkret bauen wir zwei Drittel der Möbel selbst. Dazu haben wir eine CNC-Fräse angeschafft, mit der Bauteile vorgefertigt werden können.
 <br><br>
-Bei den partizipativen Baustellen haben wir im Neubau z.B. Schiebewände und Zwischenwände aufgebaut, Wände gestrichen 
+Bei den partizipativen Baustellen haben wir im Neubau z.B. Schiebewände und Zwischenwände aufgebaut, Wände gestrichen
 und Möbel transportiert. Im Altbau haben wir wiederum Wände eingerissen, Kabel abgebaut, Schutt abtransportiert und vieles mehr.
 Außerdem haben wir den Platz vor unserem Altbau neu gepflastert.
 <br><br>
@@ -268,7 +268,7 @@ Hier unsere Ankündigung für die partizipativen Baustellen im Juni, Juli und Au
 
 <p style="text-align: justify">
 Unser härtestes Workcamp fand wohl um den Jahreswechsel 2021/2022 statt.
-Vom 29. Dezember 2021 bis zum 5. Januar 2022 trotzten wir Kälte und Regen und bauten fleißig Betten, führten 
+Vom 29. Dezember 2021 bis zum 5. Januar 2022 trotzten wir Kälte und Regen und bauten fleißig Betten, führten
 Streicharbeiten durch und nahmen die riesige Lieferung an Bodenbelägen entgegen.
 Dutzende 40-Kilo schwere Rollen mussten in Teamarbeit in den Neubau gewuchtet werden.
 Bei diesem Workcamp hatten wir auch ein

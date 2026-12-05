@@ -128,7 +128,7 @@ function check_for_spam($logs, $ip_address) {
     }
     return false;
 }
-    
+
 
 if($form->submit()){
     $lang = $form->post("language");
@@ -160,7 +160,7 @@ if($form->submit()){
         	// just a sanity check, shouldnt happen but if somebody does shenanigans this will cut it down
         	if (mb_strlen($_dat, 'utf8') > 2500) {
             	   $_dat = mb_substr($_dat, 0, 2500, 'utf8');
-        	}	   
+        	}
         $data[$field] = $_dat;
     	}
 

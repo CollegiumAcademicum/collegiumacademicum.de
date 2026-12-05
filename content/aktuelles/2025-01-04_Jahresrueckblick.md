@@ -16,7 +16,7 @@ date: 2024-12-31
 
 *  Weitere Unterstützung durch Direktkredite gesucht
 
-* „Perspektive Rojava“ – Herzliche Einladung zur Tagung am 25. & 26.01 
+* „Perspektive Rojava“ – Herzliche Einladung zur Tagung am 25. & 26.01
 
 * Termine
 
@@ -24,14 +24,14 @@ date: 2024-12-31
 <h3>Gemeinsam Orientierung geben – Erster Jahrgang des Orientierungsjahres falt*r erfolgreich durchgeführt</h3>
 <br>
 
-Mit dem Jahr 2024 begann auch der erste Jahrgang unseres Orientierungsjahres falt\*r. Ganze 11 junge Menschen konnten sich - mit Unterstützung unseres pädagogischen Begleitteams - auf die spannende Suche nach ihrem ganz eigenen Berufs- und Lebensweg machen. Gemeinsam wurden verschiedene Workshops zu Themen wie „Gesundheitsberufe“, „Nachhaltig reisen“ oder „künstlerische und musikalische Berufe“ veranstaltet und besucht. Dank einer Kooperation mit der pädagogischen Hochschule Heidelberg konnten die Teilnehmenden in Seminaren und Vorlesungen erste Hochschulluft schnuppern. Bei den wöchentlich stattfindenden Lebenswegeabenden erzählten interessante Persönlichkeiten von ihren Werdegängen. Dabei waren zum Beispiel die Journalistin Nicole Pollakowsky, die Sozial- und Umweltpsychologin Lenelis Kruse-Graumann oder die Autorin und Direktorin der European Coalition of Cities against Racism (ECAR), Evein Obulor. Vielen Dank an alle, die unsere Teilnehmenden mit ihren Lebensläufen inspiriert und ermutigt haben! 
+Mit dem Jahr 2024 begann auch der erste Jahrgang unseres Orientierungsjahres falt\*r. Ganze 11 junge Menschen konnten sich - mit Unterstützung unseres pädagogischen Begleitteams - auf die spannende Suche nach ihrem ganz eigenen Berufs- und Lebensweg machen. Gemeinsam wurden verschiedene Workshops zu Themen wie „Gesundheitsberufe“, „Nachhaltig reisen“ oder „künstlerische und musikalische Berufe“ veranstaltet und besucht. Dank einer Kooperation mit der pädagogischen Hochschule Heidelberg konnten die Teilnehmenden in Seminaren und Vorlesungen erste Hochschulluft schnuppern. Bei den wöchentlich stattfindenden Lebenswegeabenden erzählten interessante Persönlichkeiten von ihren Werdegängen. Dabei waren zum Beispiel die Journalistin Nicole Pollakowsky, die Sozial- und Umweltpsychologin Lenelis Kruse-Graumann oder die Autorin und Direktorin der European Coalition of Cities against Racism (ECAR), Evein Obulor. Vielen Dank an alle, die unsere Teilnehmenden mit ihren Lebensläufen inspiriert und ermutigt haben!
 
 Das Highlight des ersten Jahrgangs war sicherlich die Berlinfahrt im Sommer, bei der die Teilnehmenden des Orientierungsjahres 10 Tage in Berlin unterwegs waren. Thema: Do and Think - Berlin als nachhaltige Stadt. Die kleine Heidelberger Abordnung aus Teilnehmenden des Orientierungsjahres und Bewohnenden des Wohnheims besuchte verschiedene kleinere zivilgesellschaftliche Initiativen und politische Institutionen. Es wurde mit den Händen geholfen und mit dem Kopf weitergedacht. Unter anderem waren wir eingeladen auf die Woche der Umwelt im Schloss Bellevue und besuchten die Heidelberger Bundestagsabgeordnete jetzt Bundesparteivorsitzende, Franziska Brantner, persönlich im Bundestag.
 
 <figure>
 <img alt="Die Teilnehmenden des Orientierungsjahres falt*r in Berlin" src="/newsletter/Jahresrueckblick24/berlin.png" width="100%" />
 <figcaption style="text-align:center;">
-<p>"Die Teilnehmenden des Orientierungsjahres während ihres "Do and Think Camps" in Berlin (&#169; CA)" 
+<p>"Die Teilnehmenden des Orientierungsjahres während ihres "Do and Think Camps" in Berlin (&#169; CA)"
 </p>
 </figcaption>
 </figure>
@@ -46,7 +46,7 @@ Im Oktober startete dann bereits der zweite Jahrgang, den wir sogar auf 22 Teiln
 * 15.05.2025, 19:00 Uhr
 * 12.06.2025, 19:00 Uhr
 
-Die Anmeldung geht ganz einfach per E-Mail an team@faltr.de. Und wer schon jetzt noch mehr Einblicke in das Orientierungsjahr falt\*r erhalten möchte, kann gerne dem Instagramkanal <a href="https://www.instagram.com/faltr_orientierungsjahr?igsh=c3c0dWVlZDk4Z3Uw">@faltr_orientierungsjahr</a> folgen oder auf unserer Website <a href="faltr.de">www.faltr.de</a> vorbeischauen.</p> 
+Die Anmeldung geht ganz einfach per E-Mail an team@faltr.de. Und wer schon jetzt noch mehr Einblicke in das Orientierungsjahr falt\*r erhalten möchte, kann gerne dem Instagramkanal <a href="https://www.instagram.com/faltr_orientierungsjahr?igsh=c3c0dWVlZDk4Z3Uw">@faltr_orientierungsjahr</a> folgen oder auf unserer Website <a href="faltr.de">www.faltr.de</a> vorbeischauen.</p>
 
 <h3>Der Förderverein sucht Unterstützung </h3>
 
@@ -62,7 +62,7 @@ Daneben sind wie immer auch einmalige Spenden sehr willkommen! Neuerdings sind S
 <h3>Umbau des Pförtnerhäuschens in den Startlöchern</h3>
 
 Auch ist der Förderverein als Pächter des ehemaligen Pförtnerhäuschens ein wichtiger Unterstützer bei dessen Umbau zu einem „Offenen Treffpunkt“. Neben Büroräumen soll dort Raum für Begegnung, zum Beispiel in Form eines „Repair-Cafés“ entstehen.
-Die Baugenehmigung für den geplanten Anbau wurde Ende Oktober erteilt. Auch hierbei legen wir großen Wert auf Nachhaltigkeit, weshalb wir beim Anbau ebenfalls auf eine Holzbauweise setzen, mit Stroh dämmen und mit Lehm verputzen. Um Kosten zu sparen setzen wir auch hier auf Eigenleistung durch die Projektgruppe und so haben wir den Großteil des Pförtnerhäuschens bereits ausgeräumt. 
+Die Baugenehmigung für den geplanten Anbau wurde Ende Oktober erteilt. Auch hierbei legen wir großen Wert auf Nachhaltigkeit, weshalb wir beim Anbau ebenfalls auf eine Holzbauweise setzen, mit Stroh dämmen und mit Lehm verputzen. Um Kosten zu sparen setzen wir auch hier auf Eigenleistung durch die Projektgruppe und so haben wir den Großteil des Pförtnerhäuschens bereits ausgeräumt.
 
 <figure>
 <img alt="Unser Pförtnerhäuschen - Ab 2025 im Umbau (&#169; Myriam Thürigen)" src="/newsletter/Jahresrueckblick24/pfoertnerhaeuschen_(c)_myriam_thuerigen.jpg" width="100%" />
@@ -74,7 +74,7 @@ Die Baugenehmigung für den geplanten Anbau wurde Ende Oktober erteilt. Auch hie
 
 <h3>Sommer voller Freude: Mit Sommerfest zur Fertigstellung des Altbaus</h3>
 
-Während die Arbeiten am ehemaligen Pförtnerhäuschen im kommenden Jahr erst richtig los gehen, konnten wir die Sanierung des Altbaus 2024 abschließen. Neben den Zimmern für das Orientierungsjahr konnte dort Wohnungen für den sozialen Wohnungsbau und weitere WGs bezogen werden. Dies wurde im September mit einem großen Sommerfest gefeiert. Gemeinsam mit allen Beteiligten und Interessierten blickten wir zurück auf die vielen Höhen und Tiefen der Planung und des Umbaus und freuten uns über das neue Leben, das mit den Bewohner\*innen in das alte Gebäude eingezogen ist. Neben Führungen durch den Altbau sorgten Livemusik, Kinderschminken und verschiedenen Aktionsstände für einen lebendigen Sommernachmittag, den wir gemeinsam mit unseren Nachbar\*innen und Freund\*innen des Projektes genießen konnten. 
+Während die Arbeiten am ehemaligen Pförtnerhäuschen im kommenden Jahr erst richtig los gehen, konnten wir die Sanierung des Altbaus 2024 abschließen. Neben den Zimmern für das Orientierungsjahr konnte dort Wohnungen für den sozialen Wohnungsbau und weitere WGs bezogen werden. Dies wurde im September mit einem großen Sommerfest gefeiert. Gemeinsam mit allen Beteiligten und Interessierten blickten wir zurück auf die vielen Höhen und Tiefen der Planung und des Umbaus und freuten uns über das neue Leben, das mit den Bewohner\*innen in das alte Gebäude eingezogen ist. Neben Führungen durch den Altbau sorgten Livemusik, Kinderschminken und verschiedenen Aktionsstände für einen lebendigen Sommernachmittag, den wir gemeinsam mit unseren Nachbar\*innen und Freund\*innen des Projektes genießen konnten.
 
 <figure>
 <img alt="Eröffnungsfeier des Altbaus" src="/newsletter/Jahresrueckblick24/gruppenfoto_eroeffnung_altbau.jpg" width="100%" />
@@ -139,10 +139,10 @@ Noch ein wichtiger  Hinweis zum Schluss: Diese Tagung haben wir vor dem Sturz de
 
 * **18.01.2025, 22:00 bis 05:00 Uhr**: "Im Tunnel Party Vol. 2" in unserer Aula. Mit dabei sind DJ faey, DJ Schleusenputzer und DJ Mantarochen. Tickets gibt es bei <a href="https://rausgegangen.de/locations/aula-des-collegium-academicum/">rausgegangen.de</a>.
 
-* **19.01.2025, 14:00 Uhr**: Öffentliche Führung durch unser Wohnheim. 
+* **19.01.2025, 14:00 Uhr**: Öffentliche Führung durch unser Wohnheim.
 Besichtigt werden sowohl der Neubau mit seiner Holzbauweise inklusive einer der WGs als auch die Gemeinschaftsräume des ökologisch sanierten Altbaus. Wir bitten um vorherige Anmeldung per Mail en <a href="mailto:exkursion@collegiumacademidum.de">exkursion@collegiumacademicum.de</a>.
 
-* **19.01.2025, 17:00 Uhr**: Auch laden wir an diesem Tag wieder zu unserer "**CAntine**" ein, eine **Küche für alle (Küfa)**. Wir kochen für alle, die Lust haben, zu kommen, jede\*r zahlt so viel er\*sie kann oder möchte. 
-Weitere Termine für die Küfa sind: **23. Februar**, **30. März**, **27. April**, ebenfalls jeweils um **17:00 Uhr**. 
+* **19.01.2025, 17:00 Uhr**: Auch laden wir an diesem Tag wieder zu unserer "**CAntine**" ein, eine **Küche für alle (Küfa)**. Wir kochen für alle, die Lust haben, zu kommen, jede\*r zahlt so viel er\*sie kann oder möchte.
+Weitere Termine für die Küfa sind: **23. Februar**, **30. März**, **27. April**, ebenfalls jeweils um **17:00 Uhr**.
 
 * **30.01.2025, 19:00 Uhr**: Nächster Online-Infoabend für das falt\*r-Orientierungsjahr.

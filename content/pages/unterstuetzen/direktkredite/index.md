@@ -62,7 +62,7 @@ Zusammen haben wir bereits Unfassbares geschafft uns bisher jede Hürde gemeiste
 Ihr Kredit kommt ohne Umweg direkt dem Projekt zugute und Sie können sich selbst vor Ort ein Bild davon machen, was mit dem Geld geschieht.
 - Ihr Beitrag ermöglicht Auszubildenden, Studierenden und Promovierenden **dauerhaft bezahlbaren Wohnraum**.
 - Mit Solarenergie vom eigenen Dach, Reparaturmöglichkeiten in der eigenen Werkstatt und einem Gemeinschaftsgarten
-wollen wir vormachen, wie ein **ökologisch nachhaltiges, genügsames und gutes Leben** aussehen kann. 
+wollen wir vormachen, wie ein **ökologisch nachhaltiges, genügsames und gutes Leben** aussehen kann.
 Durch gemeinsame Nutzung von Räumlichkeiten und Gegenständen kommen wir mit relativ geringer Wohnfläche aus.
 - Unsere Werkstatt, unsere Aula und unser sozialer Treffpunkt im Pförtnerhaus sollen nicht nur Bewohner\*innen zur Verfügung stehen, sondern für vielfältige
 **Kultur- und Bildungsveranstaltungen** auch von anderen Gruppen genutzt werden.

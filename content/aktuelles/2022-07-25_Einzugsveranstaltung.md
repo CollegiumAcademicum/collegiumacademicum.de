@@ -3,7 +3,7 @@ title: "Einzugsveranstaltung am 23. und 24. Juli"
 date: 2022-07-25
 ---
 
-Am Wochenende kamen die zukünftigen Bewohner*innen wieder zusammen, um ihr Wohnprojekt besser kennenzulernen und enger zusammenzuwachsen. 
+Am Wochenende kamen die zukünftigen Bewohner*innen wieder zusammen, um ihr Wohnprojekt besser kennenzulernen und enger zusammenzuwachsen.
 
 <figure>
 <center><img src="/aktuelles/Sharepic_Einzugsveranstaltung_Juli_Programm_100dpi.png" alt="Das Programm unserer Juli-Einzugsveranstaltung" title="Das Programm unserer Juli-Einzugsveranstaltung" width="60%"/></center>
@@ -62,9 +62,9 @@ Auch in Zukunft werden viele Arbeiten im Altbau von uns in Eigenleistung gemacht
 Am Sonntag haben wir uns in zwei Gruppen aufgeteilt.
 Die eine Gruppe unternahm einen Ausflug zum [Wandelgarten](https://www.wandelgarten-heidelberg.org/) in Heidelberg-Kirchheim.
 Ein Teil der aktiven Gärtner*innen stellte uns ihren Gemeinschaftsgarten vor. Danach ging es ans Praktische: Wir haben
-die Beete gemulcht, also den offenen Boden mit Grasschnitt bedeckt, damit der Boden kühler bleibt und bei Hitze weniger Feuchtigkeit verliert. 
-Im Anschluss haben wir im angenehmen Schatten der Bäume ein Picknick gemacht mit mitgebrachten Brötchen, Aufstrichen und selbstgemachten Falafeln. 
-Wir halten die Vernetzung mit anderen Projekten in unserer Umgebung für essenziell und freuen uns über den weiteren Austausch mit dem Wandelgarten, 
+die Beete gemulcht, also den offenen Boden mit Grasschnitt bedeckt, damit der Boden kühler bleibt und bei Hitze weniger Feuchtigkeit verliert.
+Im Anschluss haben wir im angenehmen Schatten der Bäume ein Picknick gemacht mit mitgebrachten Brötchen, Aufstrichen und selbstgemachten Falafeln.
+Wir halten die Vernetzung mit anderen Projekten in unserer Umgebung für essenziell und freuen uns über den weiteren Austausch mit dem Wandelgarten,
 wenn unser eigener Gemeinschaftsgarten in Entstehung ist.
 
 Die zweite Gruppe nahm auf der Fläche an einem Antidiskriminierungsworkshop teil, den Halszka von [Mosaik-Deutschland e.V.](https://mosaik-deutschland.de/) leitete.

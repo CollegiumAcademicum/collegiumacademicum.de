@@ -32,11 +32,11 @@ novoigl: yes
 <h2>Conference content and formats</h2>
 
 <div style="text-align: justify">
-The conference invited participants to engage with the history and present situation of the Sahrawi people—their struggles, hopes, and voices. Over three days, a space for listening, exchange, and solidarity was created, in which knowledge, culture, and lived experience entered into dialogue with one another. The program ranged from the historical roots of the conflict over Western Sahara to current political, social, and human issues: How do people live in the camps? What forms of resistance and self-determination arise under occupation? What responsibility does Europe bear—politically, economically, morally? And what avenues are opening up for joint action? 
+The conference invited participants to engage with the history and present situation of the Sahrawi people—their struggles, hopes, and voices. Over three days, a space for listening, exchange, and solidarity was created, in which knowledge, culture, and lived experience entered into dialogue with one another. The program ranged from the historical roots of the conflict over Western Sahara to current political, social, and human issues: How do people live in the camps? What forms of resistance and self-determination arise under occupation? What responsibility does Europe bear—politically, economically, morally? And what avenues are opening up for joint action?
 
 There were various formats and approaches:
 
-- Panels, readings, and discussions opened up perspectives from activists, lawyers, artists, and journalists—from the camps, the occupied territories, and the diaspora.  
+- Panels, readings, and discussions opened up perspectives from activists, lawyers, artists, and journalists—from the camps, the occupied territories, and the diaspora. 
 - Workshops created space for personal engagement and concrete solidarity.
 - Evening cultural program: Film and music brought voices and stories to life in a different way—touching, impressive, and connecting.
 - Shared meals and open discussions invited participants to form relationships and continue the exchange.
@@ -78,7 +78,7 @@ Saturday, 17 January
 <br>
 <b>09:30 - 11:00</b>: Reading with tea ceremony
 
-- With the comic ‘Genug gewartet’ (Enough Waiting), **Fine (author and illustrator)** takes you on a journey to Western Sahara and sheds light on the historical and political background of Africa's last colony. The reading is accompanied by a tea ceremony and offers an introduction to the topics of the weekend. 
+- With the comic ‘Genug gewartet’ (Enough Waiting), **Fine (author and illustrator)** takes you on a journey to Western Sahara and sheds light on the historical and political background of Africa's last colony. The reading is accompanied by a tea ceremony and offers an introduction to the topics of the weekend.
 Afterwards, there will be an opportunity to talk with **Buhari Lehbib**, a representative of the Sahrawi diaspora.
 
 <div class="video-wrapper">
@@ -88,7 +88,7 @@ Afterwards, there will be an opportunity to talk with **Buhari Lehbib**, a repre
 
 <b>11:30 – 13:00</b>: Perspective Resistance: Panel Discussion
 
-- The resistance of the Sahrawi people is diverse, ongoing and everywhere: whether in the occupied territories, the camps or in the diaspora. In a panel discussion, **Saleh Sidmustafa, Fatou Yahya Iaazza and Emma Lehbib** will share their perspectives from different geographical areas of the Sahrawi resistance. 
+- The resistance of the Sahrawi people is diverse, ongoing and everywhere: whether in the occupied territories, the camps or in the diaspora. In a panel discussion, **Saleh Sidmustafa, Fatou Yahya Iaazza and Emma Lehbib** will share their perspectives from different geographical areas of the Sahrawi resistance.
 
 <div class="video-wrapper">
 <iframe width="560" height="315" src="https://www.youtube.com/embed/fED5cvU4Up0?si=hSnKDlSfJcn_G1Pd" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
@@ -113,7 +113,7 @@ Afterwards, there will be an opportunity to talk with **Buhari Lehbib**, a repre
 
 <b>16:00 – 17:00</b>: Workshop phase
 
-- The workshop phase will offer various opportunities to take concrete action, build networks or explore connections to other freedom struggles. 
+- The workshop phase will offer various opportunities to take concrete action, build networks or explore connections to other freedom struggles.
 More information about the planned workshops will follow.
 
 <b>17:30 – 18:30 Uhr</b>: Zine reading
@@ -160,7 +160,7 @@ Sunday, 18 January
 
 <b>11:30 – 13:00</b>: The role of the media – an insight
 
-- From the Moroccan media blockade to the inadequate international and German reporting to the self-empowerment of Sahrawi media from the occupied territories, the camps and the diaspora, the role of the media permeates all levels of resistance and occupation. We will gain insights and input on various aspects, with the opportunity to discuss the role of the German media afterwards (**with contributions from Sahrawi Voice, Equipe Media, Nanna Maarouf, Jörg Tidien and others**). 
+- From the Moroccan media blockade to the inadequate international and German reporting to the self-empowerment of Sahrawi media from the occupied territories, the camps and the diaspora, the role of the media permeates all levels of resistance and occupation. We will gain insights and input on various aspects, with the opportunity to discuss the role of the German media afterwards (**with contributions from Sahrawi Voice, Equipe Media, Nanna Maarouf, Jörg Tidien and others**).
 
 
 <b>13:00-14:00</b>: Joint lunch and official end
@@ -169,7 +169,7 @@ Sunday, 18 January
 
 <b>14:30 onwards</b>: Joint protest
 
-- We're taking what we've learned to the streets! Together, we want to protest in Heidelberg and show that a Heidelberg-based company is also profiting from the occupation of Western Sahara. The protest will start at 14:30 at the Heidelberg main station. 
+- We're taking what we've learned to the streets! Together, we want to protest in Heidelberg and show that a Heidelberg-based company is also profiting from the occupation of Western Sahara. The protest will start at 14:30 at the Heidelberg main station.
 
 
 </div>
@@ -182,7 +182,7 @@ Sunday, 18 January
 <figure>
 <img alt="Portrait Alida Koos" src="/westsahara/Bilder_Kurzbios/speaker_bild_Alida_Koos.jpg" width="100%" style="display:block"/>
     <figcaption>
-        <cite>Foto: © Maria Klenner</cite>
+        <cite>Photo: © Maria Klenner</cite>
     </figcaption>
 </figure>
 <div class="" style="text-align: left">
@@ -196,7 +196,7 @@ Alida Koos is active in Western Sahara Resource Watch (WSRW) Germany and Interna
 <figure>
 <img alt="Portrait Asria Mohamed" src="/westsahara/Bilder_Kurzbios/speaker_bild_Asria_Taleb.jpeg" width="100%" style="display:block"/>
 <figcaption>
-        <cite>Foto: © Maria Klenner</cite>
+        <cite>Photo: © Maria Klenner</cite>
     </figcaption>
 </figure>
 <div class="" style="text-align: left">
@@ -210,7 +210,7 @@ Asria Mohamed is an artist, curator, and multidisciplinary creative whose work e
 <figure>
     <img alt="Portrait Buhari Lehbib" src="/westsahara/Bilder_Kurzbios/speaker_bild_Buhari_Lehbib.jpeg" width="100%" style="display:block"/>
     <figcaption>
-        <cite>Foto: © Maria Klenner</cite>
+        <cite>Photo: © Maria Klenner</cite>
     </figcaption>
 </figure>
     <div class="" style="text-align: left">
@@ -286,7 +286,7 @@ Jörg Tiedjen (born 1964 in Homberg/Duisburg) is editor of the daily newspaper �
 <figure>
 <img alt="Portrait Maria Klenner" src="/westsahara/Bilder_Kurzbios/speaker_bild_Maria_Klenner.jpeg" width="100%" style="display:block"/>
 <figcaption>
-        <cite>Foto: © Rena Effendi</cite>
+        <cite>Photo: © Rena Effendi</cite>
     </figcaption>
 </figure>
 <div class="" style="text-align: left">
@@ -323,7 +323,7 @@ Nina Matzik is active in WSRW Germany since 2023 and is currently studying for a
 <img alt="Portrait Saleh Mustafa" src="/westsahara/Bilder_Kurzbios/speaker_bild_saleh_mustafa.png" width="100%" style="display:block"/>
 </figure>
 <div class="" style="text-align: left">
-Saleh Mustafa was born in the Sahrawi refugee camps in Algeria, where his family found refuge after being expelled from Western Sahara. Until 2014, he was chairman of the Foreign Relations Committee of the Sahrawi Students' Union (UESARIO). 
+Saleh Mustafa was born in the Sahrawi refugee camps in Algeria, where his family found refuge after being expelled from Western Sahara. Until 2014, he was chairman of the Foreign Relations Committee of the Sahrawi Students' Union (UESARIO).
 In 2017, he joined the Polisario Front's representation to the European Union. Since 2023, he has been deputy head of the representation in Germany.
 </div>
 </div>

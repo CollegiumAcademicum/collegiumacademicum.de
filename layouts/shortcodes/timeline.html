@@ -1,7 +1,7 @@
 <div class="timeline is-centered">
   {{ if ne $.Site.LanguagePrefix "" }}
 
-  {{ $data := index .Site.Data .Site.Language.Lang }} 
+  {{ $data := index .Site.Data .Site.Language.Lang }}
   {{ range $data.timeline.timeline }}
   {{ if and (isset . "center") (eq .center true) }}
   <header class="timeline-header">

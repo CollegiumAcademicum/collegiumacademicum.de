@@ -189,4 +189,3 @@ Wir wünschen Ihnen und Ihren Lieben einen guten Rutsch in das neue Jahr!
 Ihre Projektgruppe des CA
 
 P.S.: Weitere Einblicke in unsere Arbeit finden Sie auch auf [Facebook](https://www.facebook.com/CollegiumAcademicum/) und [Instagram](https://www.instagram.com/collegiumacademicum/).
-

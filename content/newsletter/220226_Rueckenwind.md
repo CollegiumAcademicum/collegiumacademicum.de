@@ -14,7 +14,7 @@ Entwicklungen gegeben, über die wir berichten wollen:
 - Neubau: Bauzeitverzögerung
 - Eigenleistung: Silvesterworkcamp
 - Altbau: Ausführungsplanung und Demontage
-- Erstbelegung: Das CA füllt sich mit Leben 
+- Erstbelegung: Das CA füllt sich mit Leben
 - Finanzierung: Ein gelungener Start in das neue Jahr
 - Das CA in den Medien
 - Termine
@@ -60,7 +60,7 @@ Zwischenwänden (Holzständerwände) konnten wir bei Probeaufbauten die Prozesse
 optimieren.
 
 
-## Eigenleistung: Silvesterworkcamp 
+## Eigenleistung: Silvesterworkcamp
 
 Nach den positiven Erfahrungen im Sommer haben wir um den Jahreswechsel ein
 weiteres Workcamp angeboten. Trotz schwieriger Bedingungen bzgl. des Wetters und
@@ -135,7 +135,7 @@ Pförtnerhaus sind (Büro-)Räume für die CA-Verwaltung, das Orientierungsjahr
 sowie eine Beratungsstelle für das
 [Mietshäusersyndikat](https://www.syndikat.org/) angedacht.
 
-## Erstbelegung: Das CA füllt sich mit Leben 
+## Erstbelegung: Das CA füllt sich mit Leben
 
 In den letzten Monaten haben wir weitere sechs Auswahltage veranstaltet, bei
 denen wir insgesamt 59 neue, engagierte Mitbewohner\*innen gefunden haben.
@@ -198,4 +198,3 @@ Herzliche Grüße,
 Ihre Projektgruppe des CA
 
 P.S.: Weitere Einblicke in unsere Arbeit finden Sie auch auf [Facebook](https://www.facebook.com/CollegiumAcademicum/) und [Instagram](https://www.instagram.com/collegiumacademicum/).
-

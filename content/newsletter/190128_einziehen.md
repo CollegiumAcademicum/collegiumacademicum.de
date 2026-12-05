@@ -14,7 +14,7 @@ Der Baubeginn des Wohnheims ist für Mitte 2019 geplant, sodass der Neubau 2020
 bewohnbar sein sollte. Bis dahin gibt es noch einiges zu tun und wir können jede
 helfende Hand gebrauchen.
 
-## Projekttreffen 
+## Projekttreffen
 
 Der Kern des Collegium Academicum ist unsere ca. 30-köpfige Projektgruppe. Wir
 sind junge Menschen, die sich ehrenamtlich für die Verwirklichung des Projekts
@@ -29,7 +29,7 @@ Fragen beantwortet bekommen, die Dir durch den Kopf gehen. Unser nächstes
 Treffen findet am 06. Februar um 17.30 Uhr in der Sandgasse 7 statt. Wir freuen
 uns auf Dich!
 
-## Handwerken 
+## Handwerken
 
 Lust auf ein bisschen Werkeln? Dann halte Dich bereit, denn wir wollen die
 Möblierung der Zimmer selbst in die Hand nehmen! Sobald wir das Grundstück

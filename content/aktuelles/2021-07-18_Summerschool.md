@@ -81,7 +81,7 @@ bereits Studierende und Auszubildende als auch den Altbau als Wohn- und
 Lernstätte für das Orientierungsjahr. Das Orientierungsjahr soll als plurales
 Bildungsprogramm sowohl akademische als auch handwerkliche und lebensweltliche
 Themen umfassen und jungen Menschen nach der Schule Orientierung für ihren
-weiteren Lebensweg geben. 
+weiteren Lebensweg geben.
 
 Dank einer großzügigen Spende konnten wir zwei Stellen für die Konzeption dieses
 besonderen Programms einrichten und besetzen. Wir freuen uns sehr über diese

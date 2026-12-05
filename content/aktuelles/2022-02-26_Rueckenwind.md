@@ -44,7 +44,7 @@ Zwischenwänden (Holzständerwände) konnten wir bei Probeaufbauten die Prozesse
 optimieren.
 
 
-#### Eigenleistung: Silvesterworkcamp 
+#### Eigenleistung: Silvesterworkcamp
 
 Nach den positiven Erfahrungen im Sommer haben wir um den Jahreswechsel ein
 weiteres Workcamp angeboten. Trotz schwieriger Bedingungen bzgl. des Wetters und
@@ -119,7 +119,7 @@ Pförtnerhaus sind (Büro-)Räume für die CA-Verwaltung, das Orientierungsjahr
 sowie eine Beratungsstelle für das
 [Mietshäusersyndikat](https://www.syndikat.org/) angedacht.
 
-#### Erstbelegung: Das CA füllt sich mit Leben 
+#### Erstbelegung: Das CA füllt sich mit Leben
 
 In den letzten Monaten haben wir weitere sechs Auswahltage veranstaltet, bei
 denen wir insgesamt 59 neue, engagierte Mitbewohner\*innen gefunden haben.

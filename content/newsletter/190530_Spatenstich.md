@@ -22,6 +22,3 @@ Programm folgen in Kürze.
 Mit besten Grüßen,
 
 Ihr Team Collegium Academicum
-
-
-

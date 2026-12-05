@@ -2,7 +2,7 @@
 title: "Altbauten des Collegium Academicum"
 date: 2020-07-13
 ---
-In den letzten Jahren lag in unserer Projektarbeit der Fokus überwiegend auf der Planung und Finanzierung des Neubaus. Mit dem Start der Arbeiten auf der Fläche geraten jetzt die zwei Bestandsgebäude zunehmend ins Blickfeld. Als Teil des Gesamtprojekts werden sie einen anderen Schwerpunkt setzen als der Neubau, vor allem mit der Unterbringung eines Orientierungsjahres. Unsere Ideen für das Nutzungs- und Bildungskonzept haben wir in den vergangenen Monaten präzisiert sowie uns damit auseinandergesetzt, wie wir diese erfolgreich in Tat umsetzen können. 
+In den letzten Jahren lag in unserer Projektarbeit der Fokus überwiegend auf der Planung und Finanzierung des Neubaus. Mit dem Start der Arbeiten auf der Fläche geraten jetzt die zwei Bestandsgebäude zunehmend ins Blickfeld. Als Teil des Gesamtprojekts werden sie einen anderen Schwerpunkt setzen als der Neubau, vor allem mit der Unterbringung eines Orientierungsjahres. Unsere Ideen für das Nutzungs- und Bildungskonzept haben wir in den vergangenen Monaten präzisiert sowie uns damit auseinandergesetzt, wie wir diese erfolgreich in Tat umsetzen können.
 
 #### Was sind die Altbauten?
 
