@@ -21,7 +21,7 @@ If you answer ‘yes’ to any of these questions, you've come to the right plac
     </div>
 </div>
 <div class="field">
-    <label class="label" for="email">E-Mail *</label>
+    <label class="label" for="email">E-mail *</label>
     <div class="control has-icons-left">
         <input type="email" name="email" value="" class="input required email"
             id="email" size="55" required/>
@@ -30,9 +30,19 @@ If you answer ‘yes’ to any of these questions, you've come to the right plac
         </span>
     </div>
 </div> 
+<div class="field">
+    <label class="label" for="email">Phone</label>
+    <div class="control has-icons-left">
+        <input type="tel" name="phone" value="" class="input"
+            id="phone" maxlength="20"/>
+        <span class="icon is-small is-left">
+            <i class="icon-phone"></i>
+        </span>
+    </div>
+</div> 
 <!-- Schutz vor der Benutzung des Formulars mit Computern. Es ist wird nicht angezeigt. -->
 <div class="field extra-field">
-    <label class="label" for="mail">Deine E-Mail-Adresse wird hier nicht abgefragt, trage bitte hier nichts ein.</label>
+    <label class="label" for="mail">Your e-mail address is not requested here, please do not enter anything.</label>
     <div class="control has-icons-left">
         <input type="email" name="mail" value="" class="input email"
             id="mail" size="55"/>
@@ -41,25 +51,25 @@ If you answer ‘yes’ to any of these questions, you've come to the right plac
 <div class="field">
     <label class="label" for="number_people">Approximate number of people *</label>
     <div class="control">
-        <input class="label" type="number" id="number_people" name="number_people" value="10" min="10" max="150" required/>
+        <input class="input" type="number" id="number_people" name="number_people" value="10" min="10" max="150" required/>
     </div>
 </div>
 <div class="field">
     <label class="label" for="age">Preferred date *</label>
     <div class="control">
-        <input class="label" type="date" id="date" name="date" max="2030-12-31" required/>
+        <input class="input" type="date" id="date" name="date" max="2030-12-31" required/>
     </div>
     <div class="control">
-        <input class="label" type="time" id="time_start" name="time_start" value="15:00" min="00:00" max="23:59" required/>
+        <input class="input" type="time" id="time_start" name="time_start" value="15:00" min="00:00" max="23:59" required/>
     </div>
 </div>
 <div class="field">
     <label class="label" for="age">Alternative date *</label>
     <div class="control">
-        <input class="label" type="date" id="date_alt" name="date_alt" max="2030-12-31" required/>
+        <input class="input" type="date" id="date_alt" name="date_alt" max="2030-12-31" required/>
     </div>
     <div class="control">
-        <input class="label" type="time" id="time_start_alt" name="time_start_alt" value="15:00" min="00:00" max="23:59" required/>
+        <input class="input" type="time" id="time_start_alt" name="time_start_alt" value="15:00" min="00:00" max="23:59" required/>
     </div>
 </div>
 <div class="field">
@@ -100,11 +110,9 @@ If you answer ‘yes’ to any of these questions, you've come to the right plac
     </div>
 </div>
 <div class="field">
-    <label class="label" for="spam_protection">To make sure you are not a computer, we ask you to answer the following question: What is 2 + 7? </label>
-    <div class="spam_protection">
-        <input class="input" type="text" placeholder="" maxlength="10" name="spam_protection">
-    </div>
+    <altcha-widget challenge="/lib/altcha-challenge.php" auto="onsubmit"></altcha-widget>
 </div>
+<script type="module" src="/js/altcha.min.js"></script>
 <p>After submitting, you will receive a confirmation mail to your given address.</p>
 <p>Please note that due to limited capacity, we can currently only offer guided tours to larger groups (10 or more people). 
 </p>

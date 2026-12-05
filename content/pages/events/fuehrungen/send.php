@@ -10,15 +10,18 @@ require '../../php_libs/PHPMailer/src/SMTP.php';
 require_once '../../php_libs/formr/class.formr.php';
 
 require '../../php_libs/IPLogger/ip-logging.php';
+// HMAC secret for ALTCHA, kept outside the web root (file returns the secret string)
+$altcha_secret = require '../../php_libs/altcha-secret.php';
 $log_file = 'spam-protection.log';
 
 // NOTE:The field mail is a fake field for spam protection
-$fields = ['full_name', 'email', 'mail', 'number_people', 'date', 'time_start', 'date_alt', 'time_start_alt', 'fromWhere', 'interest', 'sonstiges', 'spam_protection'];
+$fields = ['full_name', 'email', 'phone', 'mail', 'number_people', 'date', 'time_start', 'date_alt', 'time_start_alt', 'fromWhere', 'interest', 'sonstiges'];
 
 $i18n = [
     "de" => [
         "full_name" => "Name",
         "email" => "E-mail",
+        "phone" => "Telefon",
         "number_people" => "Anzahl der Personen",
         "date" => "Datum",
         "time_start" => "Uhrzeit",
@@ -39,6 +42,7 @@ $i18n = [
     "en" => [
         "full_name" => "Name",
         "email" => "E-mail",
+        "phone" => "Phone",
         "number_people" => "Number of People",
         "date" => "Date",
         "time_start" => "Time",
@@ -57,6 +61,21 @@ $i18n = [
         "regards" => "Best regards\n\nThe Collegium Academicum",
     ],];
 
+// Verifies the ALTCHA payload (base64 JSON) sent by the widget in the field "altcha"
+function altcha_valid($payload, $secret) {
+    $p = json_decode(base64_decode((string) $payload, true) ?: '', true);
+    if (!is_array($p)) return false;
+    foreach (['algorithm', 'challenge', 'number', 'salt', 'signature'] as $k) {
+        if (!isset($p[$k]) || is_array($p[$k])) return false;
+    }
+    if ($p['algorithm'] !== 'SHA-256') return false;
+    // the salt carries "?expires=<unix time>" and is covered by the signature below
+    parse_str((string) parse_url('?' . (explode('?', $p['salt'], 2)[1] ?? ''), PHP_URL_QUERY), $q);
+    if (!isset($q['expires']) || (int) $q['expires'] < time()) return false;
+    if (!hash_equals(hash_hmac('sha256', $p['challenge'], $secret), (string) $p['signature'])) return false;
+    return hash_equals($p['challenge'], hash('sha256', $p['salt'] . $p['number']));
+}
+
 // Creates the form: command inserts the html form tag
 $form = new Formr();
 
@@ -71,7 +90,7 @@ function send_mail($from, $to, $data, $lang, $with_message) {
         call_user_func_array(array($mail, "addAddress"), $to);
         call_user_func_array(array($mail, "addReplyTo"), $from);
 
-        $mail->Subject = "{$i18n[$lang]['registration']} {$data['full_name']}";
+        $mail->Subject = "{$i18n[$lang]['registration']} | {$data['full_name']}";
         $body = "";
 
         if ($with_message) {
@@ -82,6 +101,8 @@ function send_mail($from, $to, $data, $lang, $with_message) {
         $body .= $hr;
         $body .= "{$i18n[$lang]['with-data']}\n\n";
         foreach ($data as $key => $value) {
+            // do not echo free text back to the (unverified) address
+            if ($with_message && $key === 'sonstiges') continue;
             $_val = wordwrap(str_replace("\n", "\n\t", $value), 60, "\n\t");
             $body .= "{$i18n[$lang][$key]}:\n";
             $body .= "\t{$_val}\n";
@@ -116,6 +137,7 @@ if($form->submit()){
     $lang = $form->post("language");
     if (!in_array($lang, ['de', 'en'])) {
         header('Location:./');
+        exit;
     }
     // log ip address
     $ip_address = get_ip_addr();
@@ -125,16 +147,23 @@ if($form->submit()){
 
     // spam protection
     $spam = check_for_spam($logs, $ip_address);
-    $spam_protection = $form->post("spam_protection");
+    $altcha_ok = altcha_valid($_POST["altcha"] ?? "", $altcha_secret);
     $fake_mail_field = $form->post("mail");
-    if ($spam_protection == 9 and $fake_mail_field == "" and ! $spam ) {
-        $data = ["email" => $form->post('email','Email','valid_email')];
+    // the confirmation mail goes to the address entered, so it must be a real, single address
+    $email = trim((string) $form->post('email'));
+    $email_ok = filter_var($email, FILTER_VALIDATE_EMAIL) !== false && mb_strlen($email) <= 254;
+    if ($altcha_ok and $fake_mail_field === "" and ! $spam and $email_ok) {
+        $data = [];
     	foreach ($fields as $field) {
-            // Skip if the field is "mail" or "spam_protection"
-            if ($field === 'mail' || $field === 'spam_protection') {
+            // Skip the fake honeypot field "mail"
+            if ($field === 'mail') {
                 continue;
             }
-        	$_dat = $form->post($field);
+        	$_dat = ($field === 'email') ? $email : (string) $form->post($field);
+        	// single-line fields must not contain line breaks (header injection) and stay short
+        	if ($field !== 'sonstiges') {
+        	    $_dat = mb_substr(str_replace(["\r", "\n"], ' ', $_dat), 0, 200, 'utf8');
+        	}
         	// just a sanity check, shouldnt happen but if somebody does shenanigans this will cut it down
         	if (mb_strlen($_dat, 'utf8') > 2500) {
             	   $_dat = mb_substr($_dat, 0, 2500, 'utf8');
@@ -155,10 +184,13 @@ if($form->submit()){
     	send_mail($applicant, $contact, $data, $lang, False);
 
     	header("Location:/{$i18n[$lang]["registration-sent"]}");
+    	exit;
     } else {
        header("Location:/{$i18n[$lang]["spam-protection"]}");
+       exit;
     }
 } else {
     header("Location:./");
+    exit;
 }
 ?>
