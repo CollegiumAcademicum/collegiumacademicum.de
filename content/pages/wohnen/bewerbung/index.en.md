@@ -245,12 +245,9 @@ Unfortunately, we can no longer accept applications for the move-in in January 2
     </div>
 </div>
 <div class="field">
-    <label class="label" for="spam_protection">We would like to make sure that
-    your aren't a computer: How much is 5 + 3? </label>
-    <div class="spam_protection">
-        <input class="input" type="text" placeholder="" maxlength="10" name="spam_protection">
-    </div>
+    <altcha-widget challenge="/lib/altcha-challenge.php" auto="onsubmit"></altcha-widget>
 </div>
+<script type="module" src="/js/altcha.min.js"></script>
 <hr>
 <p>After submitting, you will receive a confirmation mail to your given address.</p>
 <p>We are keeping this data only for the duration of your application, after which it will be deleted. Please see our <a href="https://collegiumacademicum.de/datenschutz/">Privacy Policy</a> for further information.</p>
