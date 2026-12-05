@@ -6,9 +6,10 @@ novoigl: yes
 
 <p style="text-align:justify">
 <div class="notification is-primary">
-<!-- You want to move into one of our rooms in the old building in January 2027? Then apply right here until the 8th of November: -->
+<!-- You want to move into one of our rooms in the old building in January 2027? Then apply right here until the 8th of November: 
+</div>-->
 
-<!-->
+<!--
 <div class="buttons is-centered">
     <a href="{{< relref "/bewerbung_oj" >}}" class="button is-medium is-primary">
         <span class="icon">
