@@ -22,7 +22,7 @@
                 <source src="/media/{{ .video }}.mp4" type="video/mp4">
             </video>
             {{ else if isset . "embed_link" }}
-		    <iframe src="{{ .embed_link }}?rel=0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin">
+		    <iframe src="{{ .embed_link }}{{ if in .embed_link "youtube" }}{{ if in .embed_link "?" }}&amp;{{ else }}?{{ end }}rel=0{{ end }}" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin">
             </iframe>
             {{ end }}
         </li>
