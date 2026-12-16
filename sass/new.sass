@@ -83,3 +83,24 @@ li
 .colored-table-blue
     th
         background: rgba(50,172,163,0.3)
+
+// Event programme: time | event rows, equal-width columns for parallel sessions
+.program
+    width: 100%
+    border-collapse: collapse
+    td
+        vertical-align: top
+        padding: 0.5em 0.75em
+        border: none
+    > tbody > tr > td:first-child
+        width: 6.5em
+        white-space: nowrap
+    ul
+        margin-top: 0.5em
+    .parallel
+        table-layout: fixed
+        width: 100%
+        th, td
+            width: 1%
+            vertical-align: top
+            padding: 0.4em 0.75em
