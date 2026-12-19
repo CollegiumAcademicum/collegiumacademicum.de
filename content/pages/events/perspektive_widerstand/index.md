@@ -9,7 +9,7 @@ novoigl: yes
         <div class="columns">
             <div class="column has-text-centered">
                 <div>
-                    <p><a href="{{< relref "/perspektive_namibia" >}}"><img src="/namibia/sharepic_namibia.jpg" alt="Sharepic für Perspektive Namibia" width="500" /></a></p>
+                    <p><a href="{{< relref "/perspektive_namibia" >}}"><img src="/namibia/banner_tagung_namibia.jpg" alt="Sharepic für Perspektive Namibia" width="500" /></a></p>
                     <p><a class="button is-mobile-fullwidth" href="{{< relref "/perspektive_namibia" >}}">2027: Perspektive Namibia</a></p>
                 </div>
             </div>
