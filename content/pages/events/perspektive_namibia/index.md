@@ -7,7 +7,7 @@ novoigl: yes
 <b>Deutsch-Namibische Beziehungen: Zwischen Aufarbeitung und kolonialen Kontinuitäten</b>
 
 <figure>
-<img alt="Sharepic Namibia-Tagung" src="sharepic_namibia.jpg" width="100%" />
+<img alt="Sharepic Namibia-Tagung" src="banner_tagung_namibia.jpg" width="100%" />
 </figure>
 
 
@@ -38,9 +38,6 @@ Wo: COLLEGIUM ACADEMICUM, HEIDELBERG</b>
 href="https://cacloud.ca-hd.de/index.php/apps/forms/s/3Ai9q5DQeJ8LzwtfZXTjAxeS"
 style="font-weight:bold; width:20em">Hier geht's zur Anmeldung</a>
 
-<p style="text-align: justify">
-Für Schlafmöglichkeiten, sowie leckeres Essen wird gesorgt – weitere Infos folgen bald.
-</p>
 
 <h2>Vorläufiges Programm</h2>
 
@@ -97,14 +94,15 @@ Für Schlafmöglichkeiten, sowie leckeres Essen wird gesorgt – weitere Infos f
 </tr>
 <tr>
 <td><b>14:30 Uhr</b></td>
-<td><b>Workshops</b><ul>
-<li><b>Extraktivismus &amp; Grüner Kolonialismus? (DE)</b><br><span style="font-variant: small-caps;">Anne Schröter &amp; Eva Maria Reinwald</span></li>
-<li><b>Die SWAPO: Eine Befreiungsbewegung an der Macht (DE)</b><br><span style="font-variant: small-caps;">Henning Melber</span></li>
-<li><b>Intergenerational Trauma &amp; Healing (EN)</b><br><span style="font-variant: small-caps;">Julia Manek &amp; Marcella Katjijova</span></li>
-<li><b>Restitutions of Ancestors and Cultural Objects in a Transnational Perspective (EN)</b><br><span style="font-variant: small-caps;">Elise Pape &amp; Gwendolyn Gillieron</span></li>
-<li><b>Unfinished Narratives: Art as Testimony and Restorative Practice (EN)</b><br><span style="font-variant: small-caps;">Prince Kamaazengi Marenga</span></li>
-<li><b>Politische Perspektive(n): Was folgt dem Bundesantrag? (DE)</b><br><span style="font-variant: small-caps;">Charlotte Neuhäuser</span></li>
-</ul></td>
+<td><b>Workshops</b>
+<div class="parallel workshops">
+<div class="session"><b>Extraktivismus &amp; Grüner Kolonialismus? (DE)</b><br><span style="font-variant: small-caps;">Anne Schröter &amp; Eva Maria Reinwald</span></div>
+<div class="session"><b>Die SWAPO: Eine Befreiungsbewegung an der Macht (DE)</b><br><span style="font-variant: small-caps;">Henning Melber</span></div>
+<div class="session"><b>Intergenerational Trauma &amp; Healing (EN)</b><br><span style="font-variant: small-caps;">Julia Manek &amp; Marcella Katjijova</span></div>
+<div class="session"><b>Restitutions of Ancestors and Cultural Objects in a Transnational Perspective (EN)</b><br><span style="font-variant: small-caps;">Elise Pape &amp; Gwendolyn Gillieron</span></div>
+<div class="session"><b>Unfinished Narratives: Art as Testimony and Restorative Practice (EN)</b><br><span style="font-variant: small-caps;">Prince Kamaazengi Marenga</span></div>
+<div class="session"><b>Politische Perspektive(n): Was folgt dem Bundesantrag? (DE)</b><br><span style="font-variant: small-caps;">Charlotte Neuhäuser</span></div>
+</div></td>
 </tr>
 <tr>
 <td><b>16:30 Uhr</b></td>
@@ -112,8 +110,11 @@ Für Schlafmöglichkeiten, sowie leckeres Essen wird gesorgt – weitere Infos f
 </tr>
 <tr>
 <td><b>17:00 Uhr</b></td>
-<td><table class="parallel"><thead><tr><th>Fish Bowl</th><th>Get-Together</th><th>Führung</th></tr></thead>
-<tbody><tr><td>Austausch über die Arbeit in den Workshops</td><td>Offenes Zusammenkommen</td><td>durch das Wohnprojekt CA</td></tr></tbody></table></td>
+<td><div class="parallel">
+<div class="session"><b>Fish Bowl</b><br>Austausch über die Arbeit in den Workshops</div>
+<div class="session"><b>Get-Together</b><br>Offenes Zusammenkommen</div>
+<div class="session"><b>Führung</b><br>durch das Wohnprojekt CA</div>
+</div></td>
 </tr>
 <tr>
 <td><b>18:15 Uhr</b></td>
@@ -125,8 +126,10 @@ Für Schlafmöglichkeiten, sowie leckeres Essen wird gesorgt – weitere Infos f
 </tr>
 <tr>
 <td><b>20:00 Uhr</b></td>
-<td><table class="parallel"><thead><tr><th>Get-Together</th><th><b>Film-Screening »Meanwhile in Namibia«</b></th></tr></thead>
-<tbody><tr><td>mit musikalischem Ausklang</td><td>anschließendes Q&amp;A mit dem Regisseur <span style="font-variant: small-caps;">Jonas Spriestersbach</span></td></tr></tbody></table></td>
+<td><div class="parallel">
+<div class="session"><b>Get-Together</b><br>mit musikalischem Ausklang</div>
+<div class="session"><b>Film-Screening »Meanwhile in Namibia«</b><br>anschließendes Q&amp;A mit dem Regisseur <span style="font-variant: small-caps;">Jonas Spriestersbach</span></div>
+</div></td>
 </tr>
 </tbody>
 </table>
@@ -140,8 +143,10 @@ Für Schlafmöglichkeiten, sowie leckeres Essen wird gesorgt – weitere Infos f
 <tbody>
 <tr>
 <td><b>10:00 Uhr</b></td>
-<td><table class="parallel"><thead><tr><th>Analyse der Dokumentation »Meanwhile in Namibia« (DE)</th><th>Vortrag: »Landfrage und Landgrabbing in Namibia« (EN)</th></tr></thead>
-<tbody><tr><td><span style="font-variant: small-caps;">Jonas Spriestersbach</span></td><td><span style="font-variant: small-caps;">Bayron van Wyk</span></td></tr></tbody></table></td>
+<td><div class="parallel">
+<div class="session"><b>Analyse der Dokumentation »Meanwhile in Namibia« (DE)</b><br><span style="font-variant: small-caps;">Jonas Spriestersbach</span></div>
+<div class="session"><b>Vortrag: »Landfrage und Landgrabbing in Namibia« (EN)</b><br><span style="font-variant: small-caps;">Bayron van Wyk</span></div>
+</div></td>
 </tr>
 <tr>
 <td><b>11:30 Uhr</b></td>
