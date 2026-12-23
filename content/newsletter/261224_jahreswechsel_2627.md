@@ -1,6 +1,6 @@
 ---
 title: "Grüße aus dem CA | Jahresrückblick 2026"
-date: 2026-12-24
+date: 2026-12-23
 ---
 ### Liebe Unterstützer:innen,
 
@@ -14,7 +14,8 @@ ein weiteres Jahr neigt sich dem Ende zu und wir möchten die Gelegenheit nutzen
 
 ### 👷‍♀️ Anbau des Pförtnerhäuschens fertiggestellt
 <p style="text-align: justify;">Es ist vollbracht! Vor kurzem konnten wir endlich die Bauarbeiten an unserem dritten und damit letzten Gebäude abschließen. Das Pförtnerhäuschen der ehemals militärisch genutzten Fläche, auf der sich das CA befindet, wurde saniert und bekam einen Anbau. Bald kann es als friedlicher Begegnungsort für unsere Nachbar:innenschaft genutzt werden. Neben dem Anbau befinden sich im historischen Pförtnerhäuschen außerdem zwei Büroräume, die ab sofort gemietet werden können.</p>
-<p style="text-align: justify;">Bei Interesse und Fragen sind wir unter <a href="mailto:pfoertnerhaus@collegiumacademicum.de">pfoertnerhaus@collegiumacademicum.de</a> erreichbar. Im kommenden Jahr planen wir, die Eröffnung des Pförtnerhäuschens gebührend zu feiern. Nähere Infos dazu folgen.</p>
+
+Bei Interesse und Fragen sind wir unter <a href="mailto:pfoertnerhaus@collegiumacademicum.de">pfoertnerhaus@collegiumacademicum.de</a> erreichbar. Im kommenden Jahr planen wir, die Eröffnung des Pförtnerhäuschens gebührend zu feiern. Nähere Infos dazu folgen.
 
 <figure>
 <img src="/newsletter/261224_newsletter_jahreswechsel_2627/pfoertnerhaus_aussen.jpg" alt="Pförtnerhäuschen mit Anbau" title="Pförtnerhäuschen" width="100%" />
@@ -91,7 +92,7 @@ Unter dem Titel „Perspektive Namibia – Deutsch-namibische Beziehungen zwisch
 <p style="text-align: justify;">Im Mittelpunkt stehen der Widerstand der OvaHerero und Nama, der Kampf um historische Gerechtigkeit und die Frage, wie eine wirkliche Aufarbeitung des Genozids aussehen kann. Dabei erwarten Sie und Euch vielfältige Perspektiven: vom Kampf um Land und Ressourcen über Fragen der Restitution und des grünen Kolonialismus bis hin zu intergenerationalen Traumata und Kunst als Form der Erinnerung und Heilung. Mit dabei sind die namibischen Aktivist:innen Sima Luipert und Nandi Mazeingo, beide Nachfahr:innen der Opfer des deutschen Kolonialgenozids, der Historiker Henning Melber sowie viele weitere internationale Gäste aus Wissenschaft, Kunst und Politik.</p>
 <p style="text-align: justify;">Neben spannenden Vorträgen und Workshops erwarten Sie und Euch Filmvorführungen, gemeinsamer Austausch, leckeres Essen und Musik.
 Ob man sich schon lange mit Namibia beschäftigt oder ganz neu ins Thema einsteigen möchte – alle sind herzlich willkommen!
-Informationen zum Programm sowie zur Anmeldung sind auf unserer Website zu finden: <a href="https://collegiumacademicum.de/namibia/">https://collegiumacademicum.de/namibia/</a>
+Informationen zum Programm sowie zur Anmeldung sind auf unserer Website zu finden: <a href="https://collegiumacademicum.de/namibia/">collegiumacademicum.de/namibia/</a>
 <p style="text-align: justify;">Wir freuen uns auf ein gemeinsames Wochenende!</p>
 <br><br>
 
