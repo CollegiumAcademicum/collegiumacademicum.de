@@ -1,1 +1,74 @@
+---
+title: "Grüße aus dem CA | Jahresrückblick 2026"
+date: 2026-12-24
+---
+### Liebe Unterstützer:innen, 
+
+ein weiteres Jahr neigt sich dem Ende zu und wir möchten die Gelegenheit nutzen, um gemeinsam mit Ihnen und Euch auf ein ereignisreiches 2026 zurückzublicken. Denn im CA ist einiges passiert:
+- [Anbau des Pförtnerhäuschens fertiggestellt](#anbau-des-pförtnerhäuschens-fertiggestellt)
+- [Die HuML – Unsere Holz- und Metallwerkstatt – wurde eröffnet](#Die-HuML-–-Unsere-Hol---und-Metallwerkstatt-–wurde-eröffnet)
+- [Teestube - Selbstorganisierter Sprachkurs mit Geflüchteten](#Teestube---Selbstorganisierter-Sprachkurs-mit-Geflüchteten)
+- [HammerCAmp im Oktober: ein voller Erfolg!](#HammerCAmp-im-Oktober-ein-voller-Erfolg!)
+- [Zum Jahresende in die Zukunft investieren: Unterstützt das CA mit einem Direktkredit!](#Zum-Jahresende-in-die-Zukunft-investieren-Unterstützt-das-CA-mit-einem-Direktkredit!)
+- [Einladung: Große Bildungskonferenz im CA: Perspektive Namibia (12.02. 14.02.2027)](#einladung-große-bildungskonferenz-im-ca-perspektive-namibia-1202-14022027)
+  
+## ### 👷‍♀️ Anbau des Pförtnerhäuschens fertiggestellt
+Es ist vollbracht! Vor kurzem konnten wir endlich die Bauarbeiten an unserem dritten und damit letzten Gebäude abschließen. Das Pförtnerhäuschen der ehemals militärisch genutzten Fläche, auf der sich das CA befindet, wurde saniert und bekam einen Anbau. Bald kann es als friedlicher Begegnungsort für unsere Nachbar:innenschaft genutzt werden. Neben dem Anbau befinden sich im historischen Pförtnerhäuschen außerdem zwei Büroräume, die ab sofort gemietet werden können. 
+Bei Interesse und Fragen sind wir unter pfoertnerhaus@collegiumacademicum.de erreichbar.
+Im kommenden Jahr planen wir, die Eröffnung des Pförtnerhäuschens gebührend zu feiern. Nähere Infos dazu folgen.
+
+## ### 🐝 Die HuML – Unsere Holz- und Metall-Lernwerkstatt – wurde eröffnet 
+Bereits eröffnen konnten wir dafür hingegen unsere Holz- und Metall-Lernwerkstatt – kurz HuML. Nachdem unsere Werkstatt seit dem Ersteinzug nur provisorisch im Altbau untergebracht war, konnte unsere Werkstatt-Initiative nun die Fräse sowie unser Werkzeug endlich in den dafür vorgesehenen Raum im Neubau umziehen. 
+Dort fanden in Kooperation mit  bereits erste Schulungen und Workshops für unsere Bewohner:innen statt. So können wir zum Beispiel unsere Holzmöbel selbst reparieren oder eigene Bastelprojekte realisieren. 
+
+Vorerst steht die Werkstatt nur unseren Bewohner:innen offen, doch das soll sich in Zukunft ändern. Nach unserer Testphase wird sie zu einer offenen Werkstatt, die auch von Interessierten außerhalb des CA genutzt werden kann und soll.
+Die HuML wird vom Förderverein Collegium Academicum Heidelberg e. V. organisiert, verwaltet und betreut. 
+
+## ### 🍵 💬 Teestube - Selbstorganisierter Sprachkurs mit Geflüchteten 
+Seit Oktober 2025 findet fast jeden Sonntag die Teestube im Collegium Academicum statt. Die Teestube ist ein selbstorganisierter Deutschkurs mit einem gemeinsamen Mittagessen, bei dem sich Geflüchtete und Bewohner:innen aus dem CA und dem Stadtteil auf Augenhöhe begegnen. Die Teestube verbindet Sprache, Gemeinschaft und Solidarität. Wir lernen gemeinsam Deutsch, kochen zusammen, essen miteinander und verbringen Zeit. Jede Woche kommen etwa 60 Menschen ganz verschiedenen Alters zusammen.
+Die Teestube hat als kleine Initiative begonnen und ist mittlerweile ein eigenständiges Projekt unter dem Dach des Fördervereins Collegium Academicum Heidelberg e.V. Finanziert wird sie daher primär durch Spenden sowie durch erste kleine projektbezogene Förderungen.
+Hier brauchen wir Ihre und Eure Unterstützung! Für Lebensmittel und die wöchentliche Durchführung entstehen derzeit Kosten von etwa 150 € pro Woche, also rund 600 € im Monat. Damit wir langfristig planen und die Teestube zuverlässig jeden Sonntag weiterführen können, möchten wir ein Netzwerk von etwa 120 regelmäßigen Unterstützer:innen aufbauen (aktueller Stand: 23).
+Wer die Teestube unterstützen möchte, kann hier regelmäßig 5 oder 10 € im Monat spenden: [https://teestubehd.com/de/donation-options/](https://teestubehd.com/de/donation-options/). 
+
+Wir freuen uns außerdem, wenn Sie (und Ihr) den Spendenlink mit Freund*innen, Bekannten und anderen Menschen teilen.
+Mehr Informationen, Fotos und vieles mehr gibt es auf der Teestube-Website: [https://teestubehd.com/](https://teestubehd.com/)
+Die nächste Teestube findet am XXX statt. Wir laden herzlich dazu ein, vorbeizukommen.
+
+
+## ### 🛠️ HammerCAmp im Oktober – Ein voller Erfolg
+Im Oktober haben wir eine ganze Woche Programm gestaltet und umgesetzt – sowohl mit neu eingezogenen Menschen als auch mit internationalen Gästen. Es waren dank einer Erasmus+-Förderung junge Menschen aus Belgien und Ungarn zu Besuch, mit welchen wir gemeinsam gekocht, gewerkelt und Ideen ausgetauscht haben. Dabei sind unter anderen eine Paketbox sowie ein Vogelhaus und Gartenmöbel entstanden. Am Ende der Woche fiel uns der Abschied sehr schwer, da die Woche sehr schön war und wie so oft eine gute Gemeinschaft entstanden ist.
+
+## ### 💸 🌱 2027 in die Zukunft investieren – Unterstützt das CA mit einem Direktkredit (DK)
+
+Wir möchten diesen Newsletter auch nutzen, um Ihnen und Euch Danke zu sagen – Danke für jahrelange Unterstützung. Damit das CA mit all seinen tollen Projekten weiterhin funktionieren kann, brauchen wir auch im neuen Jahr Ihre und Eure Unterstützung. 
+Mehrere hundert Menschen haben uns bereits mit einem nachrangigen Darlehen, einem sogenannten Direktkredit, unterstützt. Diese Direktkredite konnten wir als Eigenkapital gegenüber der Bank vorweisen und so neben Spenden und Fördermitteln auch einen Bankkredit erhalten. 
+Unsere Bankkredite laufen über 30 bis 40 Jahre. So lange soll aber niemand sein Geld bei uns lassen müssen. Um gekündigte Direktkredite zurückzuzahlen, brauchen wir immer wieder neue Direktkredite. Was wir darüber hinaus erwirtschaften, können wir so für spätere Renovierungen nutzen oder im Sinne des Solidarprinzips an neue Wohnprojekte weitergeben.
+Doch auch für Sie und euch hat ein DK mehrere Vorteile:	
+- Das Geld fließt direkt zu 100% in das CA	
+- Nach Ablauf einer Mindestlaufzeit von 2 Jahren kann der Direktkredit jederzeit mit einer Frist von 6 Monaten gekündigt werden
+- Die Zinsen werden jährlich ausgezahlt – oder können wieder angelegt werden
+- Maximale Transparenz: Wer will kann zu jeder Zeit selbst sehen, was bei uns mit seinem oder ihrem Geld passiert	
+- Direktkredite ermöglichen ökologisches und bezahlbares Wohnen für über 250 Menschen – Studierende, Auszubildende und Familien sowie vielfältige Angebote über die Bewohner:innenschaft hinaus.	
+Als nachrangiges Darlehen kann es im Falle eines finanziellen Engpasses dazu kommen, dass Direktkredite nicht sofort zurückgezahlt werden und im Extremfall einer Insolvenz werden andere Gläubiger:innen wie die Bank zuerst ausgezahlt.
+ 
+Ein Direktkredit investiert in zwei fertige, vollvermietete Gebäude mit laufenden Mieteinnahmen und über 30 Jahre Erfahrung mit diesem Konzept aus dem Mietshäusersyndikat. 
+Wir freuen uns auch, wenn Sie und Ihr Freund:innen und Bekannten von unserem Projekt und der Möglichkeit, einen Direktkredit zu geben, erzählt – Denn gemeinsam haben wir schon viel geschafft und 2027 schaffen wir zusammen noch viel mehr.
+
+Bei Fragen stehen wir jederzeit gerne zur Verfügung entweder unter [direktkredite@collegiumacademicum.de](mailto:direktkredite@collegiumacademicum.de) oder für ein persönliches Gespräch unter 06221 65 22 36.	
+
+## ### 📅 Einladung: Große Bildungskonferenz im CA - Perspektive Namibia (12.-14.02.)
+Nach unseren Konferenzen zu Rojava und der Westsahara geht unsere Konferenzreihe „Perspektive Widerstand“ in die dritte Runde! Vom 12. bis 14. Februar 2027 laden wir Sie und euch herzlich ins Collegium Academicum nach Heidelberg ein, um uns mit Namibia auseinanderzusetzen. 
+Unter dem Titel „Perspektive Namibia – Deutsch-namibische Beziehungen zwischen Aufarbeitung und kolonialen Kontinuitäten“ widmen wir uns den vielfältigen Facetten der gemeinsamen Geschichte und ihren Auswirkungen bis in die Gegenwart.
+Im Mittelpunkt stehen der Widerstand der OvaHerero und Nama, der Kampf um historische Gerechtigkeit und die Frage, wie eine wirkliche Aufarbeitung des Genozids aussehen kann. Dabei erwarten Sie und euch vielfältige Perspektiven: vom Kampf um Land und Ressourcen über Fragen der Restitution und des grünen Kolonialismus bis hin zu intergenerationalen Traumata und Kunst als Form der Erinnerung und Heilung. Mit dabei sind die namibischen Aktivist:innen Sima Luipert und Nandi Mazeingo, beide Nachfahr:innen der Opfer des deutschen Kolonialgenozids, der Historiker Henning Melber sowie viele weitere internationale Gäste aus Wissenschaft, Kunst und Politik.
+Neben spannenden Vorträgen und Workshops erwarten Sie und euch Filmvorführungen, gemeinsamer Austausch, leckeres Essen und Musik.
+Ob man sich schon lange mit Namibia beschäftigt oder ganz neu ins Thema einsteigen möchtet – alle sind herzlich willkommen!
+Alle Informationen zum Programm sowie die Anmeldung sind auf unserer Website zu finden: [https://collegiumacademicum.de/namibia/](https://collegiumacademicum.de/namibia/)
+Wir freuen uns auf ein gemeinsames Wochenende!
+Bis dahin wünschen wir allen frohe Weihnachten und alles Gute für 2027.
+Ihr und euer CA
+
+
+
+
+
 
