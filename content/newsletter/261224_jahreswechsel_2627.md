@@ -10,7 +10,7 @@ ein weiteres Jahr neigt sich dem Ende zu und wir möchten die Gelegenheit nutzen
 - [Teestube – Gemeinsam kochen, essen und Deutsch lernen](#--teestube--gemeinsam-kochen-essen-und-deutsch-lernen)
 - [HammerCAmp im Oktober – Ein voller Erfolg](#-hammercamp-im-oktober--ein-voller-erfolg)
 - [2027 in die Zukunft investieren – Unterstützt das CA mit einem Direktkredit (DK)](#--2027-in-die-zukunft-investieren--unterstützt-das-ca-mit-einem-direktkredit-dk)
-- [Einladung: Große Bildungskonferenz im CA - Perspektive Namibia (12.-14.02.)](#-einladung-große-bildungskonferenz-im-ca---perspektive-namibia-12-1402)
+- [Einladung: Große Bildungskonferenz im CA - Perspektive Namibia (12.-14.02.)](#-einladung-große-bildungskonferenz-im-ca--perspektive-namibia-12-1402)
 
 ### 👷‍♀️ Anbau des Pförtnerhäuschens fertiggestellt
 <p style="text-align: justify;">Es ist vollbracht! Vor kurzem konnten wir endlich die Bauarbeiten an unserem dritten und damit letzten Gebäude abschließen. Das Pförtnerhäuschen der ehemals militärisch genutzten Fläche, auf der sich das CA befindet, wurde saniert und bekam einen Anbau. Bald kann es als friedlicher Begegnungsort für unsere Nachbar:innenschaft genutzt werden. Neben dem Anbau befinden sich im historischen Pförtnerhäuschen außerdem zwei Büroräume, die ab sofort gemietet werden können.</p>
