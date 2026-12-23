@@ -30,6 +30,13 @@ Bei Interesse und Fragen sind wir unter <a href="mailto:pfoertnerhaus@collegiuma
 
 <p style="text-align: justify;">Vorerst steht die Werkstatt nur unseren Bewohner:innen offen, doch das soll sich in Zukunft ändern. Nach unserer Testphase wird sie zu einer offenen Werkstatt, die auch von Interessierten außerhalb des CA genutzt werden kann und soll. Die HuML wird vom Förderverein Collegium Academicum Heidelberg e. V. organisiert, verwaltet und betreut.</p>
 
+<div style="display: flex; gap: 0.75em; width: 100%;">
+    <img src="/newsletter/261224_newsletter_jahreswechsel_2627/Werkstatt_Eroeffnung_I.jpeg" alt="Werkstatt Eröffnungsfeier I" style="flex: 1 1 0; min-width: 0; width: 50%; aspect-ratio: 4 / 3; object-fit: cover; margin: 0; object-position: center 65%;">
+    <img src="/newsletter/261224_newsletter_jahreswechsel_2627/Werkstatt_Eroeffnung_II.jpeg" alt="Werkstatt Eröffnungsfeier II" style="flex: 1 1 0; min-width: 0; width: 50%; aspect-ratio: 4 / 3; object-fit: cover; margin: 0;">
+</div>
+<p style="text-align: center;">Wir feiern die Eröffnung unserer Werkstatt im Neubau.
+</p>
+
 ### 🍵 💬 Teestube – Gemeinsam kochen, essen und Deutsch lernen
 <p style="text-align: justify;">Seit Oktober 2025 findet fast jeden Sonntag die Teestube im Collegium Academicum statt. Die Teestube ist ein selbstorganisierter Deutschkurs mit einem gemeinsamen Mittagessen, bei dem sich Geflüchtete und Bewohner:innen aus dem CA und dem Stadtteil auf Augenhöhe begegnen. Die Teestube verbindet Sprache, Gemeinschaft und Solidarität. Wir lernen gemeinsam Deutsch, kochen und essen zusammen, und verbringen wertvolle Zeit miteinander. Jede Woche kommen etwa 60 Menschen ganz verschiedenen Alters zusammen.</p>
 
