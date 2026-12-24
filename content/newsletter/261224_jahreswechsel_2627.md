@@ -1,15 +1,15 @@
 ---
 title: "Grüße aus dem CA | Jahresrückblick 2026"
-date: 2026-12-23
+date: 2026-12-24
 ---
 ### Liebe Unterstützer:innen,
 
-ein weiteres Jahr neigt sich dem Ende zu und wir möchten die Gelegenheit nutzen, um gemeinsam mit Ihnen und Euch auf ein ereignisreiches 2026 zurückzublicken. Denn im CA ist einiges passiert:
+ein weiteres Jahr neigt sich dem Ende zu und wir möchten die Gelegenheit nutzen, um gemeinsam mit Ihnen und euch auf ein ereignisreiches 2026 zurückzublicken. Denn im CA ist einiges passiert:
 - [Anbau des Pförtnerhäuschens fertiggestellt](#-anbau-des-pförtnerhäuschens-fertiggestellt)
 - [Die HuML – Unsere Holz- und Metall-Lernwerkstatt – wurde eröffnet](#-die-huml--unsere-holz--und-metall-lernwerkstatt--wurde-eröffnet)
 - [Teestube – Gemeinsam kochen, essen und Deutsch lernen](#--teestube--gemeinsam-kochen-essen-und-deutsch-lernen)
 - [HammerCAmp im Oktober – Ein voller Erfolg](#-hammercamp-im-oktober--ein-voller-erfolg)
-- [2027 in die Zukunft investieren – Unterstützt das CA mit einem Direktkredit (DK)](#--2027-in-die-zukunft-investieren--unterstützt-das-ca-mit-einem-direktkredit-dk)
+- [2027 in die Zukunft investieren – Unterstützt das CA mit einem Direktkredit](#--2027-in-die-zukunft-investieren--unterstützt-das-ca-mit-einem-direktkredit)
 - [Einladung: Große Bildungskonferenz im CA - Perspektive Namibia (12.-14.02.)](#-einladung-große-bildungskonferenz-im-ca--perspektive-namibia-12-1402)
 
 ### 👷‍♀️ Anbau des Pförtnerhäuschens fertiggestellt
@@ -58,12 +58,12 @@ Wir freuen uns außerdem, wenn Sie (und Ihr) den Spendenlink mit Freund:innen, B
 ### 🛠️ HammerCAmp im Oktober – Ein voller Erfolg
 <p style="text-align: justify;">Im Oktober haben wir eine ganze Woche Programm gestaltet und umgesetzt – sowohl mit neu eingezogenen Menschen als auch mit internationalen Gästen. Es waren dank einer Erasmus+-Förderung junge Menschen aus Belgien und Ungarn zu Besuch, mit welchen wir gemeinsam gekocht, gewerkelt und Ideen ausgetauscht haben. Dabei sind unter anderem eine Paketbox sowie ein Vogelhaus und Gartenmöbel entstanden. Am Ende der Woche fiel uns der Abschied sehr schwer, da das Workcamp so schön war und wie so oft eine tolle Gemeinschaft entstanden ist.</p>
 
-### 💸 🌱 2027 in die Zukunft investieren – Unterstützt das CA mit einem Direktkredit (DK)
-<p style="text-align: justify;">Wir möchten diesen Newsletter auch nutzen, um Ihnen und Euch wieder Danke zu sagen – Danke für die jahrelange Unterstützung, die für uns wahnsinnig wichtig ist. Damit das CA mit all seinen tollen Projekten weiterhin funktionieren kann, brauchen wir auch im neuen Jahr Ihre und Eure Unterstützung.
+### 💸 🌱 2027 in die Zukunft investieren – Unterstützt das CA mit einem Direktkredit
+<p style="text-align: justify;">Wir möchten diesen Newsletter auch nutzen, um Ihnen und euch wieder Danke zu sagen – Danke für die jahrelange Unterstützung, die für uns wahnsinnig wichtig ist. Damit das CA mit all seinen tollen Projekten weiterhin funktionieren kann, brauchen wir auch im neuen Jahr Ihre und Eure Unterstützung.
 Mehrere hundert Menschen haben uns bereits mit einem nachrangigen Darlehen, einem sogenannten Direktkredit, unterstützt. Diese Direktkredite konnten wir als Eigenkapital gegenüber der Bank vorweisen und so neben Spenden und Fördermitteln auch einen Bankkredit erhalten.
 Unsere Bankkredite laufen über 30 bis 40 Jahre. So lange soll aber niemand sein Geld bei uns lassen müssen. Um gekündigte Direktkredite zurückzuzahlen, brauchen wir immer wieder neue Direktkredite. Und was wir darüber hinaus erwirtschaften, können wir so für spätere Renovierungen nutzen oder im Sinne des Solidarprinzips an neue Wohnprojekte weitergeben.</p>
 
-Doch auch für Sie und Euch hat ein DK mehrere Vorteile:
+Doch auch für Sie und euch hat ein Direktkredit mehrere Vorteile:
 
 <ul style="text-align: left;">
 <li>Das Geld fließt direkt zu 100% in das CA</li>
@@ -73,17 +73,16 @@ Doch auch für Sie und Euch hat ein DK mehrere Vorteile:
 <li>Direktkredite ermöglichen ökologisches und bezahlbares Wohnen für über 250 Menschen – Studierende, Auszubildende und Familien sowie vielfältige Angebote über die Bewohner:innenschaft hinaus</li>
 </ul>
 
-<p style="text-align: justify;">Als nachrangiges Darlehen kann es im Falle eines finanziellen Engpasses dazu kommen, dass Direktkredite nicht sofort zurückgezahlt werden und im Extremfall einer Insolvenz werden andere Gläubiger:innen wie die Bank zuerst ausgezahlt.</p>
+<p style="text-align: justify;">Direktkredite sind nachrangige Darlehen. Bei einem finanziellen Engpass kann es deshalb passieren, dass sie nicht sofort zurückgezahlt werden. Im Extremfall einer Insolvenz werden zuerst andere Gläubiger:innen wie die Bank ausgezahlt, sodass das angelegte Geld vollständig verloren gehen kann.</p>
 
-<p style="text-align: justify;">Unser Projekt ist allerdings gut aufgestellt. Ein Direktkredit beim CA investiert in zwei fertige, vollvermietete Gebäude mit laufenden Mieteinnahmen und über 30 Jahre Erfahrung mit diesem Konzept aus dem Mietshäusersyndikat.</p>
+<p style="text-align: justify;">Beim CA fließt ein Direktkredit in zwei fertige, vollvermietete Gebäude mit laufenden Mieteinnahmen. Mit dem Finanzierungskonzept hat das Mietshäusersyndikat, zu dem auch wir gehören, bereits über 30 Jahre Erfahrung.</p>
 
-<p style="text-align: justify;">
-Wir freuen uns auch, wenn Sie und Ihr Freund:innen und Bekannten von unserem Projekt und der Möglichkeit, einen Direktkredit zu geben, erzählen – Denn gemeinsam haben wir schon viel geschafft und 2027 schaffen wir zusammen noch viel mehr.</p>
+<p style="text-align: justify;">Wir freuen uns auch, wenn Sie und ihr Freund:innen und Bekannten von unserem Projekt und der Möglichkeit, einen Direktkredit zu geben, erzählt – denn gemeinsam haben wir schon viel geschafft, und 2027 schaffen wir noch viel mehr.</p>
 
 Bei Fragen stehen wir jederzeit gerne zur Verfügung entweder unter <a href="mailto:direktkredite@collegiumacademicum.de">direktkredite@collegiumacademicum.de</a> oder für ein persönliches Gespräch unter 06221 65 22 36.
 
 ### 📅 Einladung: Große Bildungskonferenz im CA – Perspektive Namibia (12.-14.02.)
-<p style="text-align: justify;">Nach unseren Konferenzen zu Rojava und der Westsahara geht unsere Konferenzreihe „Perspektive Widerstand“ in die dritte Runde! Vom 12. bis 14. Februar 2027 laden wir Sie und Euch herzlich ins Collegium Academicum nach Heidelberg ein, um uns mit Namibia auseinanderzusetzen.
+<p style="text-align: justify;">Nach unseren Konferenzen zu Rojava und der Westsahara geht unsere Konferenzreihe „Perspektive Widerstand“ in die dritte Runde! Vom 12. bis 14. Februar 2027 laden wir Sie und euch herzlich ins Collegium Academicum nach Heidelberg ein, um uns mit Namibia auseinanderzusetzen.
 Unter dem Titel „Perspektive Namibia – Deutsch-namibische Beziehungen zwischen Aufarbeitung und kolonialen Kontinuitäten“ widmen wir uns den vielfältigen Facetten der gemeinsamen Geschichte und ihren Auswirkungen bis in die Gegenwart.</p>
 
  <figure>
@@ -93,8 +92,8 @@ Unter dem Titel „Perspektive Namibia – Deutsch-namibische Beziehungen zwisch
 </figcaption>
 </figure>
 
-<p style="text-align: justify;">Im Mittelpunkt stehen der Widerstand der OvaHerero und Nama, der Kampf um historische Gerechtigkeit und die Frage, wie eine wirkliche Aufarbeitung des Genozids aussehen kann. Dabei erwarten Sie und Euch vielfältige Perspektiven: vom Kampf um Land und Ressourcen über Fragen der Restitution und des grünen Kolonialismus bis hin zu intergenerationalen Traumata und Kunst als Form der Erinnerung und Heilung. Mit dabei sind die namibischen Aktivist:innen Sima Luipert und Nandi Mazeingo, beide Nachfahr:innen der Opfer des deutschen Kolonialgenozids, der Historiker Henning Melber sowie viele weitere internationale Gäste aus Wissenschaft, Kunst und Politik.</p>
-<p style="text-align: justify;">Neben spannenden Vorträgen und Workshops erwarten Sie und Euch Filmvorführungen, gemeinsamer Austausch, leckeres Essen und Musik.
+<p style="text-align: justify;">Im Mittelpunkt stehen der Widerstand der OvaHerero und Nama, der Kampf um historische Gerechtigkeit und die Frage, wie eine wirkliche Aufarbeitung des Genozids aussehen kann. Dabei erwarten Sie und euch vielfältige Perspektiven: vom Kampf um Land und Ressourcen über Fragen der Restitution und des grünen Kolonialismus bis hin zu intergenerationalen Traumata und Kunst als Form der Erinnerung und Heilung. Mit dabei sind die namibischen Aktivist:innen Sima Luipert und Nandi Mazeingo, beide Nachfahr:innen der Opfer des deutschen Kolonialgenozids, der Historiker Henning Melber sowie viele weitere internationale Gäste aus Wissenschaft, Kunst und Politik.</p>
+<p style="text-align: justify;">Neben spannenden Vorträgen und Workshops erwarten Sie und euch Filmvorführungen, gemeinsamer Austausch, leckeres Essen und Musik.
 Ob man sich schon lange mit Namibia beschäftigt oder ganz neu ins Thema einsteigen möchte – alle sind herzlich willkommen!
 Informationen zum Programm sowie zur Anmeldung sind auf unserer Website zu finden: <a href="https://collegiumacademicum.de/namibia/">collegiumacademicum.de/namibia/</a></p>
 <p style="text-align: justify;">Wir freuen uns auf ein gemeinsames Wochenende!</p>
