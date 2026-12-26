@@ -47,7 +47,15 @@ And you need [Yarn](https://yarnpkg.com/lang/en/docs/install)
 
 ```bash
 git clone https://github.com/CollegiumAcademicum/collegiumacademicum.de
+cd collegiumacademicum.de
 yarn install
+```
+
+Then, you can use `hugo` commands (here shown for hugo v0.123): 
+
+```bash
+hugo server  # live preview; build and serve to localhost; saved changes can be seen almost instantly 
+hugo -d build  # build site and write to folder "build" 
 ```
 
 ## Pre-commit hooks
