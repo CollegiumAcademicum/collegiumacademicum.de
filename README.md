@@ -47,7 +47,15 @@ And you need [Yarn](https://yarnpkg.com/lang/en/docs/install)
 
 ```bash
 git clone https://github.com/CollegiumAcademicum/collegiumacademicum.de
+cd collegiumacademicum
 yarn install
+```
+
+Once installed, you can use `hugo` commands, e.g.:
+
+```bash
+hugo server  # live preview; build and serve to localhost; changes updated near instantly
+hugo build -d upload  # build to folder "upload" 
 ```
 
 ## Pre-commit hooks
