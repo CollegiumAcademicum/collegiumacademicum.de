@@ -158,3 +158,18 @@ style="font-weight:bold; width:20em">Registration</a>
 </table>
 
 </div>
+
+<h3>Organiser and Sponsors</h3>
+
+<p style="text-align: justify">
+The conference is an event of the Förderverein Collegium Academicum Heidelberg e.V. It is made possible by the organisation Brot für die Welt and by the Syndikatstiftung.
+</p>
+
+<figure>
+<table>
+ <tr>
+  <td><img src="/namibia/Credits_Bread_for_the_World.jpg" width="2000px"/>
+  <td><img src="/namibia/Logo-Syndikatstiftung.svg" width="2000px"/>
+ </tr>
+</table>
+</figure>

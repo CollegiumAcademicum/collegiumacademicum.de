@@ -160,3 +160,18 @@ style="font-weight:bold; width:20em">Hier geht's zur Anmeldung</a>
 </table>
 
 </div>
+
+<h3>Veranstalter und Förderung</h3>
+
+<p style="text-align: justify">
+Die Konferenz "Perspektive Namibia" ist eine Veranstaltung des Fördervereins Collegium Academicum Heidelberg e.V. Die Veranstaltung wird ermöglicht durch Förderungen von Brot für die Welt und von der Syndikatstiftung.
+</p>
+
+<figure>
+<table>
+ <tr>
+  <td><img src="/namibia/Logo_Foerderung_Entw_Dienst_RGB.png" width="2000px"/>
+  <td><img src="/namibia/Logo-Syndikatstiftung.svg" width="2000px"/>
+ </tr>
+</table>
+</figure>
